@@ -1428,5 +1428,89 @@
   "tipo": "place",
   "nombre": "564, Congreso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
   "precision": "exacta"
+ },
+ "{\"p\":\"Atuel, Santa Rosa\"}": {
+  "lat": -36.6413813,
+  "lon": -64.278689,
+  "tipo": "neighbourhood",
+  "nombre": "Atuel, Colonia Escalante, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "barrio"
+ },
+ "{\"x\":[\"Mitre\",\"San Jorge\"]}": {
+  "lat": -36.6188041,
+  "lon": -64.2786921,
+  "tipo": "esquina",
+  "nombre": "Mitre y San Jorge",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Hilario Lagos 636\"}": {
+  "lat": -36.6188762,
+  "lon": -64.2829118,
+  "tipo": "place",
+  "nombre": "636, Hilario Lagos, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Lope de Vega\",\"Pío XII\"]}": {
+  "lat": -36.6330302,
+  "lon": -64.2914956,
+  "tipo": "esquina",
+  "nombre": "Lope de Vega y Pío XII",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Pío XII 400\"}": {
+  "lat": -36.6275762,
+  "lon": -64.2983237,
+  "tipo": "place",
+  "nombre": "400, Pío XII, Fonavi 27, Villa Santillán Oeste, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Joaquín Ferro 629\"}": {
+  "lat": -36.6110912,
+  "lon": -64.288603,
+  "tipo": "place",
+  "nombre": "629, Joaquín Ferro, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"González 600\"}": {
+  "lat": -36.6229635,
+  "lon": -64.29651,
+  "tipo": "place",
+  "nombre": "600, Joaquín González, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Curcci\",\"Lectoure\"]}": {
+  "lat": -36.6101972,
+  "lon": -64.2650163,
+  "tipo": "esquina",
+  "nombre": "Curcci y Lectoure",
+  "precision": "esquina"
+ },
+ "{\"a\":\"San Martín Oeste 234\"}": {
+  "lat": -36.6208668,
+  "lon": -64.2942786,
+  "tipo": "place",
+  "nombre": "234, Avenida General San Martín Oeste, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Santiago Ortiz 300\"}": {
+  "lat": -36.6093166,
+  "lon": -64.2773963,
+  "tipo": "place",
+  "nombre": "300, Santiago Ortiz, Villa Alonso Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Márquez\",\"Médici\"]}": {
+  "lat": -36.6302432,
+  "lon": -64.2784794,
+  "tipo": "esquina",
+  "nombre": "Márquez y Médici",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Borges 625\"}": {
+  "lat": -36.6399251,
+  "lon": -64.3175955,
+  "tipo": "living_street",
+  "nombre": "Jorge Luis Borges, Inti Hue, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6302, Argentina",
+  "precision": "calle"
  }
 }
