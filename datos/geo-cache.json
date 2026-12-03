@@ -1512,5 +1512,103 @@
   "tipo": "living_street",
   "nombre": "Jorge Luis Borges, Inti Hue, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6302, Argentina",
   "precision": "calle"
+ },
+ "{\"a\":\"Congreso 594\"}": {
+  "lat": -36.6293387,
+  "lon": -64.274627,
+  "tipo": "place",
+  "nombre": "594, Congreso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Emilio Civit 573\"}": {
+  "lat": -36.6289866,
+  "lon": -64.288243,
+  "tipo": "place",
+  "nombre": "573, Emilio Civit, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Delfín Gallo 815\"}": {
+  "lat": -36.6285284,
+  "lon": -64.2911932,
+  "tipo": "place",
+  "nombre": "815, Delfín Gallo, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Paladino 485\"}": {
+  "lat": -36.612196,
+  "lon": -64.274516,
+  "tipo": "place",
+  "nombre": "485, Mario Paladino, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Pueyrredón 615\"}": {
+  "lat": -36.6167076,
+  "lon": -64.2728187,
+  "tipo": "place",
+  "nombre": "615, Pueyrredón, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Italia 745, Toay\"}": {
+  "lat": -36.671763,
+  "lon": -64.3722619,
+  "tipo": "place",
+  "nombre": "745, Italia, Centro, Toay, Municipio de Toay, Departamento Toay, La Pampa, L6303, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Pestalozzi 1106\"}": {
+  "lat": -36.6361467,
+  "lon": -64.2898892,
+  "tipo": "place",
+  "nombre": "1106, José Pestalozzi, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Lordi 1795\"}": {
+  "lat": -36.6375454,
+  "lon": -64.2928277,
+  "tipo": "residential",
+  "nombre": "Víctor Lordi, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"x\":[\"Roger\",\"Duarte\"]}": {
+  "lat": -36.6083182,
+  "lon": -64.2725634,
+  "tipo": "esquina",
+  "nombre": "Roger y Duarte",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Leguizamón 1306\"}": {
+  "lat": -36.6309127,
+  "lon": -64.2848002,
+  "tipo": "place",
+  "nombre": "1306, Onésimo Leguizamón, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Alem 234\"}": {
+  "lat": -36.6231281,
+  "lon": -64.2881487,
+  "tipo": "place",
+  "nombre": "234, Alem, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Mitre 370, Toay\"}": {
+  "lat": -36.6757138,
+  "lon": -64.3785539,
+  "tipo": "place",
+  "nombre": "370, Mitre, Profesionales, ARA General Belgrano, Toay, Municipio de Toay, Departamento Toay, La Pampa, 6303, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Salveire 1715\"}": {
+  "lat": -36.5852469,
+  "lon": -64.2839899,
+  "tipo": "residential",
+  "nombre": "Padre Jorge Salveire, Malvinas Argentinas, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"La Rioja 330\"}": {
+  "lat": -36.6137861,
+  "lon": -64.2910714,
+  "tipo": "place",
+  "nombre": "330, La Rioja, Tomás Mason Sur, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
  }
 }

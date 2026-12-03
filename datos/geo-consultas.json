@@ -41,7 +41,7 @@
  "DfFkQbCG3xJ": {
   "a": "Córdoba 329"
  },
- "DfFPPg-GxH-": {
+ "DgaGglwGxRL": {
   "a": "José Luro 576"
  },
  "De-UKIym3sd": {
@@ -167,7 +167,7 @@
    "Entre Ríos"
   ]
  },
- "DfFnKJvD-Ua": {
+ "DgaiAKhj387": {
   "x": [
    "Pasteur",
    "Mármol"
@@ -218,7 +218,7 @@
  "Dfj-Rn-kdQc": {
   "a": "Roque Sáenz Peña 1368"
  },
- "DecFvakkU_r": {
+ "DgYAHO0jxEw": {
   "x": [
    "Independencia",
    "Constituyentes"
@@ -344,10 +344,10 @@
  "DewzzXijqxY-2": {
   "a": "Santa Cruz 85"
  },
- "DfXz3DymNvu": {
+ "DgaDm2snHFm": {
   "a": "O'Higgins 156"
  },
- "DfXz3DymNvu-2": {
+ "DgaDm2snHFm-2": {
   "a": "Guevara 1180"
  },
  "DeJ29x9FY7G": {
@@ -521,7 +521,7 @@
  "Dee5b6flPHA": {
   "a": "Santiago Álvarez 2295"
  },
- "DfXVRcSlKgY": {
+ "DgaOMWjkT67": {
   "x": [
    "Coronel Gil",
    "Alvear"
@@ -861,7 +861,7 @@
   "a": "José Luro 138"
  },
  "hist-marusich-9": {
-  "a": "Congreso 564"
+  "a": "Congreso 594"
  },
  "hist-torres-2": {
   "p": "Butaló, Santa Rosa"
@@ -926,25 +926,85 @@
  "DgK9XawEUmW": {
   "a": "Santiago Ortiz 300"
  },
- "la3": {
+ "Dgad04Eidpr": {
+  "a": "Delfín Gallo 1451"
+ },
+ "DgYNoQ_AUcy": {
+  "a": "Emilio Civit 573"
+ },
+ "Dgax9-Lks6t": {
+  "a": "Delfín Gallo 815"
+ },
+ "DgbHfsII686": {
+  "a": "Rivadavia 555"
+ },
+ "DgXeLQbmhPC": {
+  "a": "Paladino 485"
+ },
+ "hist-gardon-1": {
+  "a": "Pueyrredón 615"
+ },
+ "DgdKdFvo_90": {
+  "a": "Italia 745, Toay"
+ },
+ "DgdKIGPI55R": {
+  "a": "Pestalozzi 1106"
+ },
+ "DgaOV7RnbOr": {
+  "a": "Lordi 1795"
+ },
+ "DgYDtiNj2gJ": {
+  "x": [
+   "Roger",
+   "Duarte"
+  ]
+ },
+ "Dgc4UHVjcLo": {
+  "a": "Leguizamón 1306"
+ },
+ "DgYAhrLhFSD": {
+  "x": [
+   "9 de Julio",
+   "Villegas"
+  ]
+ },
+ "hist-normavilla-1": {
+  "a": "Alem 234"
+ },
+ "hist-normavilla-2": {
+  "a": "Mitre 370, Toay"
+ },
+ "hist-ferrari-5": {
+  "a": "Salveire 1715"
+ },
+ "la2": {
+  "a": "La Rioja 330"
+ },
+ "la5": {
+  "x": [
+   "Padre Buodo",
+   "Belgrano"
+  ]
+ },
+ "la7": {
   "x": [
    "Márquez",
    "Médici"
   ]
  },
- "la4": {
+ "la8": {
   "a": "Avenida Luro 1600"
  },
- "la5": {
+ "la10": {
   "a": "Borges 625"
  },
- "la8": {
-  "a": "José Ingenieros 1248"
+ "la13": {
+  "a": "Rivadavia 335"
  },
- "la9": {
+ "la15": {
   "p": "Plan Vial, Santa Rosa"
  },
- "la10": {
+ "la16": {
   "x": [
    "Quintana",
    "Ayala"
