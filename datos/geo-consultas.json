@@ -32,9 +32,6 @@
  "DfsrZTqSaxT": {
   "a": "Hilario Lagos 344"
  },
- "DgOCeGVmMBG": {
-  "a": "Don Bosco 330"
- },
  "DeU6N4KEcsv": {
   "a": "Alem 64"
  },
@@ -46,9 +43,6 @@
  },
  "De-UKIym3sd": {
   "p": "Plan Vial, Santa Rosa"
- },
- "DdTnbGAmwSS": {
-  "a": "Almirante Brown 140"
  },
  "DehFUljEThl": {
   "a": "Valerga 836"
@@ -452,9 +446,6 @@
  "DfcZuv5IFI_": {
   "a": "Médici 195"
  },
- "DfcaVqtlSdY": {
-  "a": "Rivadavia 335"
- },
  "DfaCdxVFYtR": {
   "a": "Raúl B. Díaz 1750"
  },
@@ -809,12 +800,6 @@
  "Df2YZnoFOt3": {
   "a": "Neuquén 245"
  },
- "Df7G-g5EVN6": {
-  "x": [
-   "Rivera",
-   "Falucho"
-  ]
- },
  "Df5McPuj9Ld": {
   "x": [
    "Andrada",
@@ -1009,5 +994,62 @@
    "Quintana",
    "Ayala"
   ]
+ },
+ "DgdeLWCkUBE": {
+  "a": "Don Bosco 330"
+ },
+ "DgfWLXSFa2p": {
+  "a": "Rivadavia 335"
+ },
+ "DghllcBGx25": {
+  "a": "Almirante Brown 140"
+ },
+ "DghrQPvEZxO": {
+  "x": [
+   "Rivera",
+   "Falucho"
+  ]
+ },
+ "Dgfm1nrpc8l": {
+  "a": "Giachino 2172"
+ },
+ "DghrHJNkaYA": {
+  "x": [
+   "Chaco",
+   "Catamarca"
+  ]
+ },
+ "DgfRmRgEfUP": {
+  "x": [
+   "Pasteur",
+   "Mármol"
+  ]
+ },
+ "DggG8-VpStF": {
+  "x": [
+   "Neuquén",
+   "Tomás Mason"
+  ]
+ },
+ "DggBvY6Ec1W": {
+  "x": [
+   "Churrinche",
+   "Jilguero"
+  ]
+ },
+ "DggPO88s51q": {
+  "p": "Villa Alonso, Santa Rosa"
+ },
+ "DgflB7HI7Sy": {
+  "a": "Ameghino 954"
+ },
+ "DgfaU8yIxZP": {
+  "x": [
+   "Kardec",
+   "Congreso"
+  ]
+ },
+ "DgfTymko-VJ": {
+  "a": "San Juan 550, Toay"
  }
 }

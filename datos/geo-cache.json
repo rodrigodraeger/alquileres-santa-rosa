@@ -1610,5 +1610,47 @@
   "tipo": "place",
   "nombre": "330, La Rioja, Tomás Mason Sur, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
   "precision": "exacta"
+ },
+ "{\"a\":\"Giachino 2172\"}": {
+  "lat": -36.5977016,
+  "lon": -64.2886574,
+  "tipo": "residential",
+  "nombre": "Capitán Giachino, Villa Elisa, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"x\":[\"Neuquén\",\"Tomás Mason\"]}": {
+  "lat": -36.6102968,
+  "lon": -64.2846434,
+  "tipo": "esquina",
+  "nombre": "Neuquén y Tomás Mason",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Churrinche\",\"Jilguero\"]}": {
+  "lat": -36.6325215,
+  "lon": -64.2733227,
+  "tipo": "esquina",
+  "nombre": "Churrinche y Jilguero",
+  "precision": "esquina"
+ },
+ "{\"p\":\"Villa Alonso, Santa Rosa\"}": {
+  "lat": -36.6148194,
+  "lon": -64.275743,
+  "tipo": "suburb",
+  "nombre": "Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "barrio"
+ },
+ "{\"a\":\"Ameghino 954\"}": {
+  "lat": -36.6257896,
+  "lon": -64.2882341,
+  "tipo": "secondary",
+  "nombre": "Avenida Ameghino, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"x\":[\"Kardec\",\"Congreso\"]}": {
+  "lat": -36.6292958,
+  "lon": -64.2790699,
+  "tipo": "esquina",
+  "nombre": "Kardec y Congreso",
+  "precision": "esquina"
  }
 }
