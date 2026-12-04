@@ -1652,5 +1652,12 @@
   "tipo": "esquina",
   "nombre": "Kardec y Congreso",
   "precision": "esquina"
+ },
+ "{\"a\":\"Oliver 310\"}": {
+  "lat": -36.6200154,
+  "lon": -64.2834958,
+  "tipo": "place",
+  "nombre": "310, Oliver, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
  }
 }
