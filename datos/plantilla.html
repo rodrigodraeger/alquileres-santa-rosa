@@ -201,6 +201,7 @@ function popup(f) {
     <p>${f.dorm ? f.dorm + ' dormitorio' + (f.dorm > 1 ? 's' : '') : 'Dormitorios sin dato'}, ${esc(f.tipo)}</p>
     <p>${esc(f.direccion || 'Sin dirección')}${f.localidad === 'Toay' ? ' (Toay)' : ''}</p>
     ${f.detalle ? `<p>${esc(f.detalle)}</p>` : ''}
+    ${f.sospecha ? `<p><strong>Sospecha de alquilado:</strong> ${esc(f.sospecha)}.</p>` : ''}
     <p>${esc(f.cuenta)}, publicado el ${fechaTxt(f.fecha)}${f.web === 'figura' ? '<br>Sigue publicado en la web de la inmobiliaria' : ''}${f.contacto && f.contacto !== '[FALTA DATO]' ? `<br>Contacto: ${esc(f.contacto)}` : ''}</p>
     ${f.precision && f.precision !== 'exacta' ? `<p>Ubicación aproximada (${f.precision === 'esquina' ? 'por esquina' : f.precision === 'calle' ? 'sobre la calle' : 'por barrio'})</p>` : ''}
     ${f.duplicadoDe ? `<p>Es el mismo aviso que publica otra inmobiliaria.</p>` : ''}
@@ -274,7 +275,7 @@ function dibujar() {
     return `<div class="fila" data-id="${esc(f.id)}">
       ${f.foto ? `<img src="${esc(f.foto)}" alt="" loading="lazy">` : `<div class="sinfoto">${f.fuente === 'La Arena' ? 'Aviso de diario' : 'Sin foto'}</div>`}
       <div>
-        <div><span class="etq ${f.dorm === 2 ? 'd2' : f.dorm === 1 ? 'd1' : ''}">${f.dorm ? f.dorm + ' dorm.' : 'Dorm. s/d'}</span><span class="etq">${esc(f.tipo)}</span>${f.lat == null ? '<span class="etq">Sin mapa</span>' : ''}</div>
+        <div><span class="etq ${f.dorm === 2 ? 'd2' : f.dorm === 1 ? 'd1' : ''}">${f.dorm ? f.dorm + ' dorm.' : 'Dorm. s/d'}</span><span class="etq">${esc(f.tipo)}</span>${f.lat == null ? '<span class="etq">Sin mapa</span>' : ''}${f.sospecha ? '<span class="etq">Sospecha de alquilado</span>' : ''}</div>
         <div class="precio">${m ? pesos(m) : 'Sin precio'}</div>
         ${extra ? `<div class="total">${extra}</div>` : ''}
         <div class="dir">${esc(f.direccion || 'Sin dirección')}${f.localidad === 'Toay' ? ', Toay' : ''}</div>
@@ -311,10 +312,10 @@ function dibujarRegistro() {
   const num = v => v === '' || v == null ? null : +v;
   const filas = [...ALQUILADOS].sort((a, b) => b.detectado.localeCompare(a.detectado));
   const cuantos = e => filas.filter(r => r.estado === e).length;
-  $('#registro').innerHTML = `<h2>Alquilados y reservados (${cuantos('alquilado')} alquilados, ${cuantos('reservado')} reservados, ${cuantos('retirado')} fuera de la web)</h2>
-    <p>Cuando una inmobiliaria marca un aviso como alquilado o reservado (en el posteo, en un comentario o en una historia), sale del mapa y queda acá con la fecha del relevamiento en que se lo vio así, no la del contrato. También sale si la inmobiliaria tiene web con alquileres publicados y ese aviso ya no está ahí. Si una reserva se cae o el aviso vuelve a aparecer, regresa al mapa.</p>
+  $('#registro').innerHTML = `<h2>Alquilados y reservados (${cuantos('alquilado')} alquilados, ${cuantos('reservado')} reservados, ${cuantos('retirado')} fuera de la web, ${cuantos('sospecha')} con sospecha de alquilado)</h2>
+    <p>Cuando una inmobiliaria marca un aviso como alquilado o reservado (en el posteo, en un comentario o en una historia), sale del mapa y queda acá con la fecha del relevamiento en que se lo vio así, no la del contrato. También sale si la inmobiliaria tiene web con alquileres publicados y ese aviso ya no está ahí. Los clasificados de La Arena que no se volvieron a publicar figuran como sospecha de alquilado. Si una reserva se cae o el aviso vuelve a aparecer, regresa al mapa.</p>
     <table><thead><tr><th>Estado</th><th>Visto</th><th>Zona</th><th>Dorm.</th><th>Alquiler</th><th>Con gastos</th><th>Dirección</th></tr></thead><tbody>
-    ${filas.map(r => `<tr><td>${{ reservado: 'Reservado', retirado: 'Ya no está en su web' }[r.estado] || 'Alquilado'}</td><td>${fechaTxt(r.detectado)}</td><td>${esc(r.zona)}</td><td>${esc(r.dormitorios || '?')}</td><td>${num(r.alquiler) ? pesos(num(r.alquiler)) : 'sin precio'}</td><td>${num(r.gastos) ? pesos(num(r.total)) : ''}</td><td><a href="${esc(r.enlace)}" target="_blank" rel="noopener">${esc(r.direccion || 'sin dirección')}</a><br><small>${esc(r.inmobiliaria)}, ${esc(r.tipo)}</small></td></tr>`).join('')}
+    ${filas.map(r => `<tr><td>${{ reservado: 'Reservado', retirado: 'Ya no está en su web', sospecha: 'Sospecha de alquilado' }[r.estado] || 'Alquilado'}</td><td>${fechaTxt(r.detectado)}</td><td>${esc(r.zona)}</td><td>${esc(r.dormitorios || '?')}</td><td>${num(r.alquiler) ? pesos(num(r.alquiler)) : 'sin precio'}</td><td>${num(r.gastos) ? pesos(num(r.total)) : ''}</td><td><a href="${esc(r.enlace)}" target="_blank" rel="noopener">${esc(r.direccion || 'sin dirección')}</a><br><small>${esc(r.inmobiliaria)}, ${esc(r.tipo)}</small></td></tr>`).join('')}
     </tbody></table>`;
 }
 
