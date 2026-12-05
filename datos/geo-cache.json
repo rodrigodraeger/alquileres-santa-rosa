@@ -1730,5 +1730,40 @@
   "tipo": "place",
   "nombre": "156, Salvador Pérez, Villa Alonso Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
   "precision": "exacta"
+ },
+ "{\"a\":\"Joaquín Ferro 1400\"}": {
+  "lat": -36.60402,
+  "lon": -64.2884268,
+  "tipo": "place",
+  "nombre": "1400, Joaquín Ferro, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Entre Ríos 577\"}": {
+  "lat": -36.6148989,
+  "lon": -64.2761685,
+  "tipo": "place",
+  "nombre": "577, Entre Ríos, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Garibaldi 741\"}": {
+  "lat": -36.6246972,
+  "lon": -64.284662,
+  "tipo": "place",
+  "nombre": "741, Garibaldi, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Leguizamón 856\"}": {
+  "lat": -36.6273237,
+  "lon": -64.2891118,
+  "tipo": "place",
+  "nombre": "856, Onésimo Leguizamón, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"General Pico 258\"}": {
+  "lat": -36.6193849,
+  "lon": -64.2938837,
+  "tipo": "place",
+  "nombre": "258, General Pico, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
  }
 }
