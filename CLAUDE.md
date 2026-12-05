@@ -16,14 +16,18 @@ Cada vez que se actualiza el mapa se revisan **todas** estas fuentes, no solo lo
    - Si un aviso de la web no está en Instagram, se carga igual como aviso nuevo de esa cuenta, con `"origen":"web"`, `"web":"figura"` y `"url"` apuntando al listado.
    - El campo `cruce` de `webs.json` dice qué webs sirven para dar de baja: `sí` (completa y al día), `parcial` (solo para confirmar, no para dar de baja por ausencia), `no` (desactualizada o ilegible). Revisar todas las páginas del listado antes de marcar `no_figura`.
    - Si una web marca un aviso como ALQUILADO, se pone `estado: alquilado` directamente.
-5. **Clasificados de La Arena**.
+5. **Clasificados de La Arena**. Cada aviso lleva `primera_vez` y `ultima_vez` (fechas de relevamiento en que salió). El archivo nuevo se arma copiando el anterior: a los que siguen publicados se les actualiza `ultima_vez`; los que no aparecen se dejan con `"estado":"sospecha"` (salen del mapa y quedan en `alquilados.csv` como "Sospecha de alquilado"); si uno vuelve a aparecer, se le saca el estado. Los avisos se reconocen por teléfono, dirección, dormitorios y tipo.
+6. **Listados mensuales** (Torres, Marusich y otras cuentas que publican "Alquileres disponibles" con varias propiedades en un solo posteo): cada mes sale un posteo nuevo. Hay que buscarlo en la grilla y cruzarlo con las filas del listado anterior: lo que sigue va con `"url"` al posteo nuevo y `"visto"` con su fecha; lo que desaparece del listado nuevo se da por alquilado; lo que aparece se carga. También pueden editar el texto y agregar "ALQUILADO" a un renglón.
+
+**Sospecha de alquilado en cuentas sin web.** Si la cuenta no tiene web en `webs.json` y pasaron más de dos meses desde el posteo o desde la última vez que la inmobiliaria lo volvió a mostrar, `armar.js` le pone la etiqueta "Sospecha de alquilado" pero lo deja en el mapa. Cada vez que el aviso reaparece en una historia, una destacada, un listado mensual o una republicación, se pone `"visto":"AAAA-MM-DD"` en la fila y la sospecha se va.
 
 Si algo marcado `retirado` vuelve a aparecer en la web o en Instagram como disponible, se le saca el `"web":"no_figura"` y `armar.js` lo devuelve al mapa.
 
 ## Datos
 
 - `datos/ig-AAAA-MM-DD.jsonl`: un aviso por línea (`cuenta`, `sc`, `fecha`, `tipo`, `dorm`, `precio`, `precio_nota`, `direccion`, `estado`, `detalle`, `contacto`, opcionales `origen`, `web`, `excluir`).
-- `estado`: `disponible`, `reservado`, `alquilado`. `retirado` lo pone `armar.js` a partir de `web`.
+- `estado`: `disponible`, `reservado`, `alquilado`. `retirado` lo pone `armar.js` a partir de `web`. En La Arena, además, `sospecha`.
+- `visto`: última fecha en que la inmobiliaria volvió a mostrar el aviso (historia, destacada, listado o republicación).
 - `datos/alquilados.csv`: registro histórico de lo que salió del mapa. Lo mantiene `armar.js`; no se edita a mano.
 - Direcciones nuevas: `NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt node datos/geocodificar.js` antes de armar (en la nube, Node necesita esas variables para salir por el proxy; si Nominatim devuelve un error, reintentar). Correcciones a mano en `geo-correcciones.json`.
 - Al cambiar de fecha de relevamiento, actualizar `FECHA`, los nombres de archivo y el texto de fecha en `armar.js`.

@@ -10,9 +10,12 @@ const leer = f => fs.readFileSync(path.join(DIR, f), 'utf8');
 const consultas = JSON.parse(leer('geo-consultas.json'));
 const cache = JSON.parse(leer('geo-cache.json'));
 const fotos = new Set(fs.readdirSync(path.join(DIR, '..', 'fotos')));
+const webs = JSON.parse(leer('webs.json'));
+const diasHasta = f => Math.round((Date.parse(FECHA) - Date.parse(f)) / 86400000);
+const fechaCorta = f => f.split('-').reverse().slice(0, 2).join('/');
 
 // Avisos repetidos entre inmobiliarias: el segundo se marca como duplicado del primero
-const DUPLICADOS = { 'DfDbmH-lhLY': 'DfAhthxltb6', 'Dfj-Rn-kdQc': 'DebzFlGEfbd', 'DghllcBGx25': 'dest-trenel-1-3', 'DerhiWcFi1R': 'DezYCOcFO5C', 'DfsSRKKI9TF': 'DfpsjdqGAfo' };
+const DUPLICADOS = { 'DfDbmH-lhLY': 'DfAhthxltb6', 'Dfj-Rn-kdQc': 'DebzFlGEfbd', 'DghllcBGx25': 'dest-trenel-1-3', 'DerhiWcFi1R': 'DezYCOcFO5C', 'DfsSRKKI9TF': 'DfpsjdqGAfo', 'hist-rohwain-1': 'DgKsnhmFbao', 'hist-rohwain-2': 'Dd_r1k1EbPl' };
 
 const B64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
 function fechaDeCodigo(sc) {
@@ -59,11 +62,19 @@ for (const l of leer('ig-2026-12-04.jsonl').split('\n').filter(x => x.trim())) {
   vistos[id] = (vistos[id] || 0) + 1;
   if (vistos[id] > 1) id += '-' + vistos[id];
   const esPosteo = !r.origen;
-  filas.push({ ...r, id, fuente: 'Instagram', fecha: r.fecha || fechaDeCodigo(r.sc),
+  const fecha = r.fecha || fechaDeCodigo(r.sc);
+  // Sin web propia no hay dónde confirmar que siga disponible: si pasaron dos meses desde el posteo o desde la última vez
+  // que la inmobiliaria lo volvió a mostrar (campo visto: historia o republicación), se lo marca, pero sigue en el mapa
+  const ultimo = r.visto && r.visto > fecha ? r.visto : fecha;
+  const sospecha = r.estado === 'disponible' && !webs[r.cuenta]?.web && diasHasta(ultimo) > 60
+    ? `la inmobiliaria lo mostró por última vez el ${fechaCorta(ultimo)}, hace más de dos meses, y la inmobiliaria no tiene web donde confirmar que siga disponible` : null;
+  filas.push({ ...r, id, fuente: 'Instagram', fecha, sospecha,
     link: r.url ? r.url : esPosteo ? `https://www.instagram.com/p/${r.sc}/` : `https://www.instagram.com/${r.cuenta}/`, foto: fotos.has(`alq_${r.cuenta}_${r.sc}.jpg`) ? `fotos/alq_${r.cuenta}_${r.sc}.jpg` : null });
 }
 JSON.parse(leer('laarena-2026-12-04.json')).forEach((r, i) => {
-  filas.push({ ...r, id: 'la' + i, cuenta: r.anunciante, fuente: 'La Arena', fecha: FECHA, estado: 'disponible',
+  // Un clasificado que no se volvió a publicar trae estado 'sospecha' y sale al registro; la clave lo reconoce entre relevamientos
+  const clave = [(r.contacto || '').replace(/D/g, '').slice(-6), r.direccion || '', r.dorm ?? '', r.tipo].join('|');
+  filas.push({ ...r, id: 'la' + i, clave: 'La Arena/' + clave, cuenta: r.anunciante, fuente: 'La Arena', fecha: r.primera_vez || FECHA, estado: r.estado || 'disponible',
     detalle: r.texto, link: 'https://www.laarena.com.ar/clasificados', foto: null });
 });
 
@@ -100,7 +111,7 @@ function zona(f) {
 
 // Lo alquilado o reservado sale del mapa y queda en alquilados.csv con la fecha en que se lo vio así por primera vez.
 // Un duplicado de un aviso que salió es la misma unidad, así que también sale.
-const SALEN = ['alquilado', 'reservado', 'retirado'];
+const SALEN = ['alquilado', 'reservado', 'retirado', 'sospecha'];
 const fuera = new Set(filas.filter(f => SALEN.includes(f.estado)).map(f => f.id));
 const disponibles = filas.filter(f => !fuera.has(f.id) && !fuera.has(f.duplicadoDe));
 
@@ -127,17 +138,18 @@ function leerCsv(texto) {
 }
 const leido = fs.existsSync(csvPath) ? leerCsv(fs.readFileSync(csvPath, 'utf8')) : [];
 for (const r of leido) r.estado = r.estado || 'alquilado';
-const porClave = new Map(filas.filter(f => !f.duplicadoDe).map(f => [`${f.cuenta}/${f.id}`, f]));
+const claveRegistro = f => f.clave || `${f.cuenta}/${f.id}`;
+const porClave = new Map(filas.filter(f => !f.duplicadoDe).map(f => [claveRegistro(f), f]));
 // Una reserva que se cayó o un aviso que volvió a su web (el aviso está disponible otra vez) sale del registro;
 // una reserva o un retiro que pasó a alquilado se actualiza
-const provisorio = r => r.estado === 'reservado' || r.estado === 'retirado';
+const provisorio = r => ['reservado', 'retirado', 'sospecha'].includes(r.estado);
 const caidas = leido.filter(r => provisorio(r) && porClave.get(r.id)?.estado === 'disponible');
 const registro = leido.filter(r => !caidas.includes(r));
 const confirmadas = registro.filter(r => provisorio(r) && porClave.get(r.id)?.estado === 'alquilado');
 for (const r of confirmadas) { r.estado = 'alquilado'; r.detectado = FECHA; }
 const yaRegistrados = new Set(registro.map(r => r.id));
-const nuevos = filas.filter(f => fuera.has(f.id) && !f.duplicadoDe && !yaRegistrados.has(`${f.cuenta}/${f.id}`)).map(f => ({
-  id: `${f.cuenta}/${f.id}`, estado: f.estado, detectado: FECHA, publicado: f.fecha, inmobiliaria: f.cuenta, tipo: f.tipo, dormitorios: f.dorm ?? '',
+const nuevos = filas.filter(f => fuera.has(f.id) && !f.duplicadoDe && !yaRegistrados.has(claveRegistro(f))).map(f => ({
+  id: claveRegistro(f), estado: f.estado, detectado: FECHA, publicado: f.fecha, inmobiliaria: f.cuenta, tipo: f.tipo, dormitorios: f.dorm ?? '',
   direccion: f.direccion || '', localidad: f.localidad, zona: zona(f), metros_plaza: f.metros ?? '',
   alquiler: f.precio ?? '', gastos: f.gastos || '', total: f.total ?? '', enlace: f.link
 }));
@@ -158,5 +170,6 @@ for (const r of confirmadas) console.log(`pasó a alquilado: ${r.direccion} (${r
 for (const r of caidas) console.log(`vuelve al mapa: ${r.direccion} (${r.inmobiliaria})`);
 const cuenta = e => registro.filter(r => r.estado === e).length;
 console.log(`alquilados.csv: ${cuenta('alquilado')} alquilados, ${cuenta('reservado')} reservados, ${cuenta('retirado')} que ya no figuran en la web de su inmobiliaria`);
+console.log(`${cuenta('sospecha')} clasificados que no se volvieron a publicar; ${disponibles.filter(f => f.sospecha).length} disponibles con más de dos meses y sin web`);
 const enWeb = disponibles.filter(f => f.web === 'figura').length;
 console.log(`${enWeb} de ${n} disponibles confirmados en la web de su inmobiliaria`);
