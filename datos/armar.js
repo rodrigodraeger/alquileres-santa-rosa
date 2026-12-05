@@ -53,12 +53,14 @@ const vistos = {};
 for (const l of leer('ig-2026-12-04.jsonl').split('\n').filter(x => x.trim())) {
   const r = JSON.parse(l);
   if (r.excluir || r.tipo === 'revisar' || r.tipo === 'video') continue;
+  // Cruce con la web de la inmobiliaria: si su web lista alquileres y este no está, se da por no disponible
+  if (r.web === 'no_figura' && r.estado === 'disponible') r.estado = 'retirado';
   let id = r.sc;
   vistos[id] = (vistos[id] || 0) + 1;
   if (vistos[id] > 1) id += '-' + vistos[id];
   const esPosteo = !r.origen;
   filas.push({ ...r, id, fuente: 'Instagram', fecha: r.fecha || fechaDeCodigo(r.sc),
-    link: esPosteo ? `https://www.instagram.com/p/${r.sc}/` : `https://www.instagram.com/${r.cuenta}/`, foto: fotos.has(`alq_${r.cuenta}_${r.sc}.jpg`) ? `fotos/alq_${r.cuenta}_${r.sc}.jpg` : null });
+    link: r.url ? r.url : esPosteo ? `https://www.instagram.com/p/${r.sc}/` : `https://www.instagram.com/${r.cuenta}/`, foto: fotos.has(`alq_${r.cuenta}_${r.sc}.jpg`) ? `fotos/alq_${r.cuenta}_${r.sc}.jpg` : null });
 }
 JSON.parse(leer('laarena-2026-12-04.json')).forEach((r, i) => {
   filas.push({ ...r, id: 'la' + i, cuenta: r.anunciante, fuente: 'La Arena', fecha: FECHA, estado: 'disponible',
@@ -98,7 +100,8 @@ function zona(f) {
 
 // Lo alquilado o reservado sale del mapa y queda en alquilados.csv con la fecha en que se lo vio así por primera vez.
 // Un duplicado de un aviso que salió es la misma unidad, así que también sale.
-const fuera = new Set(filas.filter(f => f.estado === 'alquilado' || f.estado === 'reservado').map(f => f.id));
+const SALEN = ['alquilado', 'reservado', 'retirado'];
+const fuera = new Set(filas.filter(f => SALEN.includes(f.estado)).map(f => f.id));
 const disponibles = filas.filter(f => !fuera.has(f.id) && !fuera.has(f.duplicadoDe));
 
 const COLUMNAS = ['id', 'estado', 'detectado', 'publicado', 'inmobiliaria', 'tipo', 'dormitorios', 'direccion', 'localidad', 'zona', 'metros_plaza', 'alquiler', 'gastos', 'total', 'enlace'];
@@ -125,10 +128,12 @@ function leerCsv(texto) {
 const leido = fs.existsSync(csvPath) ? leerCsv(fs.readFileSync(csvPath, 'utf8')) : [];
 for (const r of leido) r.estado = r.estado || 'alquilado';
 const porClave = new Map(filas.filter(f => !f.duplicadoDe).map(f => [`${f.cuenta}/${f.id}`, f]));
-// Una reserva que se cayó (el aviso volvió a disponible) sale del registro; una reserva que pasó a alquilado se actualiza
-const caidas = leido.filter(r => r.estado === 'reservado' && porClave.get(r.id)?.estado === 'disponible');
+// Una reserva que se cayó o un aviso que volvió a su web (el aviso está disponible otra vez) sale del registro;
+// una reserva o un retiro que pasó a alquilado se actualiza
+const provisorio = r => r.estado === 'reservado' || r.estado === 'retirado';
+const caidas = leido.filter(r => provisorio(r) && porClave.get(r.id)?.estado === 'disponible');
 const registro = leido.filter(r => !caidas.includes(r));
-const confirmadas = registro.filter(r => r.estado === 'reservado' && porClave.get(r.id)?.estado === 'alquilado');
+const confirmadas = registro.filter(r => provisorio(r) && porClave.get(r.id)?.estado === 'alquilado');
 for (const r of confirmadas) { r.estado = 'alquilado'; r.detectado = FECHA; }
 const yaRegistrados = new Set(registro.map(r => r.id));
 const nuevos = filas.filter(f => fuera.has(f.id) && !f.duplicadoDe && !yaRegistrados.has(`${f.cuenta}/${f.id}`)).map(f => ({
@@ -149,6 +154,9 @@ fs.writeFileSync(path.join(DIR, '..', 'alquileres.html'), html);
 const n = disponibles.length, ubic = disponibles.filter(f => f.lat).length;
 console.log(`${n} avisos disponibles, ${ubic} en el mapa, ${n - ubic} sin ubicación, ${disponibles.filter(f => f.foto).length} con foto`);
 for (const r of nuevos) console.log(`nuevo ${r.estado}: ${r.direccion || 'sin dirección'} (${r.inmobiliaria}), ${r.zona}, ${r.alquiler || 'sin precio'}`);
-for (const r of confirmadas) console.log(`reservado que pasó a alquilado: ${r.direccion} (${r.inmobiliaria})`);
-for (const r of caidas) console.log(`reserva caída, vuelve al mapa: ${r.direccion} (${r.inmobiliaria})`);
-console.log(`alquilados.csv: ${registro.filter(r => r.estado === 'alquilado').length} alquilados y ${registro.filter(r => r.estado === 'reservado').length} reservados`);
+for (const r of confirmadas) console.log(`pasó a alquilado: ${r.direccion} (${r.inmobiliaria})`);
+for (const r of caidas) console.log(`vuelve al mapa: ${r.direccion} (${r.inmobiliaria})`);
+const cuenta = e => registro.filter(r => r.estado === e).length;
+console.log(`alquilados.csv: ${cuenta('alquilado')} alquilados, ${cuenta('reservado')} reservados, ${cuenta('retirado')} que ya no figuran en la web de su inmobiliaria`);
+const enWeb = disponibles.filter(f => f.web === 'figura').length;
+console.log(`${enWeb} de ${n} disponibles confirmados en la web de su inmobiliaria`);

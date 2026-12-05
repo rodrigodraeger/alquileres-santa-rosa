@@ -1659,5 +1659,76 @@
   "tipo": "place",
   "nombre": "310, Oliver, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
   "precision": "exacta"
+ },
+ "{\"a\":\"Barrio Jardín\"}": null,
+ "{\"a\":\"Victoria 445\"}": {
+  "lat": -36.6162537,
+  "lon": -64.2773582,
+  "tipo": "place",
+  "nombre": "445, Victoria, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Juan XXIII 819\"}": {
+  "lat": -36.6300807,
+  "lon": -64.2930803,
+  "tipo": "place",
+  "nombre": "819, Juan XXIII, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Pedro Luro 1213\"}": {
+  "lat": -36.6294886,
+  "lon": -64.2813039,
+  "tipo": "place",
+  "nombre": "1213, Avenida Pedro Luro, Congreso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Sarmiento 428\"}": {
+  "lat": -36.617749,
+  "lon": -64.2967977,
+  "tipo": "place",
+  "nombre": "428, Sarmiento, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Quintana 450\"}": {
+  "lat": -36.6187698,
+  "lon": -64.2970101,
+  "tipo": "place",
+  "nombre": "450, Quintana, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Escalante 465\"}": {
+  "lat": -36.6231422,
+  "lon": -64.2972233,
+  "tipo": "place",
+  "nombre": "465, Escalante, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Chaco 1122\"}": {
+  "lat": -36.6147765,
+  "lon": -64.2833714,
+  "tipo": "residential",
+  "nombre": "Chaco, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Edison 1400\"}": {
+  "lat": -36.6345057,
+  "lon": -64.2823493,
+  "tipo": "secondary",
+  "nombre": "Boulevard Tomás Edison, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Urquiza 417\"}": {
+  "lat": -36.6212446,
+  "lon": -64.2820881,
+  "tipo": "place",
+  "nombre": "417, Urquiza, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Salvador Pérez 156\"}": {
+  "lat": -36.6112547,
+  "lon": -64.2790625,
+  "tipo": "place",
+  "nombre": "156, Salvador Pérez, Villa Alonso Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
  }
 }
