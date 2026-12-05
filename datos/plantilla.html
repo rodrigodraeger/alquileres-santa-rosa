@@ -201,7 +201,7 @@ function popup(f) {
     <p>${f.dorm ? f.dorm + ' dormitorio' + (f.dorm > 1 ? 's' : '') : 'Dormitorios sin dato'}, ${esc(f.tipo)}</p>
     <p>${esc(f.direccion || 'Sin dirección')}${f.localidad === 'Toay' ? ' (Toay)' : ''}</p>
     ${f.detalle ? `<p>${esc(f.detalle)}</p>` : ''}
-    <p>${esc(f.cuenta)}, publicado el ${fechaTxt(f.fecha)}${f.contacto && f.contacto !== '[FALTA DATO]' ? `<br>Contacto: ${esc(f.contacto)}` : ''}</p>
+    <p>${esc(f.cuenta)}, publicado el ${fechaTxt(f.fecha)}${f.web === 'figura' ? '<br>Sigue publicado en la web de la inmobiliaria' : ''}${f.contacto && f.contacto !== '[FALTA DATO]' ? `<br>Contacto: ${esc(f.contacto)}` : ''}</p>
     ${f.precision && f.precision !== 'exacta' ? `<p>Ubicación aproximada (${f.precision === 'esquina' ? 'por esquina' : f.precision === 'calle' ? 'sobre la calle' : 'por barrio'})</p>` : ''}
     ${f.duplicadoDe ? `<p>Es el mismo aviso que publica otra inmobiliaria.</p>` : ''}
     <p><a href="${esc(f.link)}" target="_blank" rel="noopener">${f.fuente === 'La Arena' ? 'Ver clasificados de La Arena' : f.origen ? `Ver perfil (salió en ${f.origen === 'historia' ? 'una historia' : 'una destacada'})` : 'Ver publicación en Instagram'}</a></p>
@@ -310,11 +310,11 @@ function dibujarComparacion() {
 function dibujarRegistro() {
   const num = v => v === '' || v == null ? null : +v;
   const filas = [...ALQUILADOS].sort((a, b) => b.detectado.localeCompare(a.detectado));
-  const reservados = filas.filter(r => r.estado === 'reservado').length;
-  $('#registro').innerHTML = `<h2>Alquilados y reservados (${filas.length - reservados} alquilados, ${reservados} reservados)</h2>
-    <p>Cuando una inmobiliaria marca un aviso como alquilado o reservado (en el posteo, en un comentario o en una historia), sale del mapa y queda acá con la fecha del relevamiento en que se lo vio así, no la del contrato. Si una reserva se cae y el aviso vuelve a estar disponible, regresa al mapa.</p>
+  const cuantos = e => filas.filter(r => r.estado === e).length;
+  $('#registro').innerHTML = `<h2>Alquilados y reservados (${cuantos('alquilado')} alquilados, ${cuantos('reservado')} reservados, ${cuantos('retirado')} fuera de la web)</h2>
+    <p>Cuando una inmobiliaria marca un aviso como alquilado o reservado (en el posteo, en un comentario o en una historia), sale del mapa y queda acá con la fecha del relevamiento en que se lo vio así, no la del contrato. También sale si la inmobiliaria tiene web con alquileres publicados y ese aviso ya no está ahí. Si una reserva se cae o el aviso vuelve a aparecer, regresa al mapa.</p>
     <table><thead><tr><th>Estado</th><th>Visto</th><th>Zona</th><th>Dorm.</th><th>Alquiler</th><th>Con gastos</th><th>Dirección</th></tr></thead><tbody>
-    ${filas.map(r => `<tr><td>${r.estado === 'reservado' ? 'Reservado' : 'Alquilado'}</td><td>${fechaTxt(r.detectado)}</td><td>${esc(r.zona)}</td><td>${esc(r.dormitorios || '?')}</td><td>${num(r.alquiler) ? pesos(num(r.alquiler)) : 'sin precio'}</td><td>${num(r.gastos) ? pesos(num(r.total)) : ''}</td><td><a href="${esc(r.enlace)}" target="_blank" rel="noopener">${esc(r.direccion || 'sin dirección')}</a><br><small>${esc(r.inmobiliaria)}, ${esc(r.tipo)}</small></td></tr>`).join('')}
+    ${filas.map(r => `<tr><td>${{ reservado: 'Reservado', retirado: 'Ya no está en su web' }[r.estado] || 'Alquilado'}</td><td>${fechaTxt(r.detectado)}</td><td>${esc(r.zona)}</td><td>${esc(r.dormitorios || '?')}</td><td>${num(r.alquiler) ? pesos(num(r.alquiler)) : 'sin precio'}</td><td>${num(r.gastos) ? pesos(num(r.total)) : ''}</td><td><a href="${esc(r.enlace)}" target="_blank" rel="noopener">${esc(r.direccion || 'sin dirección')}</a><br><small>${esc(r.inmobiliaria)}, ${esc(r.tipo)}</small></td></tr>`).join('')}
     </tbody></table>`;
 }
 
