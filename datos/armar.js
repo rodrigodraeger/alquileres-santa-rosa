@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 
 const DIR = __dirname;
-const FECHA = '2026-12-04';
+const FECHA = '2026-12-05';
 const PLAZA = { lat: -36.62030, lon: -64.29060 }; // Plaza San Martín
 
 const leer = f => fs.readFileSync(path.join(DIR, f), 'utf8');
@@ -53,7 +53,7 @@ function distancia(a, b) {
 
 const filas = [];
 const vistos = {};
-for (const l of leer('ig-2026-12-04.jsonl').split('\n').filter(x => x.trim())) {
+for (const l of leer('ig-2026-12-05.jsonl').split('\n').filter(x => x.trim())) {
   const r = JSON.parse(l);
   if (r.excluir || r.tipo === 'revisar' || r.tipo === 'video') continue;
   // Cruce con la web de la inmobiliaria: si su web lista alquileres y este no está, se da por no disponible
@@ -71,7 +71,7 @@ for (const l of leer('ig-2026-12-04.jsonl').split('\n').filter(x => x.trim())) {
   filas.push({ ...r, id, fuente: 'Instagram', fecha, sospecha,
     link: r.url ? r.url : esPosteo ? `https://www.instagram.com/p/${r.sc}/` : `https://www.instagram.com/${r.cuenta}/`, foto: fotos.has(`alq_${r.cuenta}_${r.sc}.jpg`) ? `fotos/alq_${r.cuenta}_${r.sc}.jpg` : null });
 }
-JSON.parse(leer('laarena-2026-12-04.json')).forEach((r, i) => {
+JSON.parse(leer('laarena-2026-12-05.json')).forEach((r, i) => {
   // Un clasificado que no se volvió a publicar trae estado 'sospecha' y sale al registro; la clave lo reconoce entre relevamientos
   const clave = [(r.contacto || '').replace(/D/g, '').slice(-6), r.direccion || '', r.dorm ?? '', r.tipo].join('|');
   filas.push({ ...r, id: 'la' + i, clave: 'La Arena/' + clave, cuenta: r.anunciante, fuente: 'La Arena', fecha: r.primera_vez || FECHA, estado: r.estado || 'disponible',
@@ -160,7 +160,7 @@ const html = leer('plantilla.html')
   .replace('/*DATOS*/[]', JSON.stringify(disponibles))
   .replace('/*ALQUILADOS*/[]', JSON.stringify(registro))
   .replace('/*PLAZA*/{}', JSON.stringify(PLAZA))
-  .replace(/__FECHA__/g, '4 de diciembre de 2026');
+  .replace(/__FECHA__/g, '5 de diciembre de 2026');
 fs.writeFileSync(path.join(DIR, '..', 'alquileres.html'), html);
 
 const n = disponibles.length, ubic = disponibles.filter(f => f.lat).length;
