@@ -1765,5 +1765,12 @@
   "tipo": "place",
   "nombre": "258, General Pico, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
   "precision": "exacta"
+ },
+ "{\"a\":\"Santiago del Estero 627\"}": {
+  "lat": -36.6020463,
+  "lon": -64.2923585,
+  "tipo": "residential",
+  "nombre": "Santiago del Estero, Tomás Mason Norte, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
  }
 }
