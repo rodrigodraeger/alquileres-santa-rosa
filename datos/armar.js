@@ -84,7 +84,7 @@ JSON.parse(leer('laarena-2026-12-07.json')).forEach((r, i) => {
 JSON.parse(leer('marketplace-2026-12-07.json')).forEach(r => {
   const fecha = r.publicado || r.primera_vez;
   const estado = r.estado || (diasHasta(fecha) > 30 ? 'sospecha' : 'disponible');
-  filas.push({ ...r, id: 'mp' + r.id, clave: 'Marketplace/' + r.id, cuenta: r.anunciante, fuente: 'Marketplace', fecha, estado,
+  filas.push({ ...r, id: 'mp' + r.id, clave: 'Marketplace/' + r.id, cuenta: r.anunciante, fuente: 'Marketplace', fecha, estado, fechaVista: !r.publicado,
     link: `https://www.facebook.com/marketplace/item/${r.id}/`, foto: fotos.has(`alq_marketplace_${r.id}.jpg`) ? `fotos/alq_marketplace_${r.id}.jpg` : null });
 });
 

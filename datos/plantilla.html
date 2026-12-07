@@ -205,7 +205,7 @@ function popup(f) {
     <p>${esc(f.direccion || 'Sin dirección')}${f.localidad === 'Toay' ? ' (Toay)' : ''}</p>
     ${f.detalle ? `<p>${esc(f.detalle)}</p>` : ''}
     ${f.sospecha ? `<p><strong>Sospecha de alquilado:</strong> ${esc(f.sospecha)}.</p>` : ''}
-    <p>${esc(f.cuenta)}, publicado el ${fechaTxt(f.fecha)}${f.web === 'figura' ? '<br>Sigue publicado en la web de la inmobiliaria' : ''}${f.contacto && f.contacto !== '[FALTA DATO]' ? `<br>Contacto: ${esc(f.contacto)}` : ''}</p>
+    <p>${esc(f.cuenta)}, ${f.fechaVista ? 'visto por primera vez el' : 'publicado el'} ${fechaTxt(f.fecha)}${f.web === 'figura' ? '<br>Sigue publicado en la web de la inmobiliaria' : ''}${f.contacto && f.contacto !== '[FALTA DATO]' ? `<br>Contacto: ${esc(f.contacto)}` : ''}</p>
     ${f.precision && f.precision !== 'exacta' ? `<p>Ubicación aproximada (${f.precision === 'esquina' ? 'por esquina' : f.precision === 'calle' ? 'sobre la calle' : 'por barrio'})</p>` : ''}
     ${f.duplicadoDe ? `<p>Es el mismo aviso que publica otra inmobiliaria.</p>` : ''}
     <p><a href="${esc(f.link)}" target="_blank" rel="noopener">${f.fuente === 'La Arena' ? 'Ver clasificados de La Arena' : f.fuente === 'Marketplace' ? 'Ver aviso en Marketplace' : f.origen ? `Ver perfil (salió en ${f.origen === 'historia' ? 'una historia' : 'una destacada'})` : 'Ver publicación en Instagram'}</a></p>
