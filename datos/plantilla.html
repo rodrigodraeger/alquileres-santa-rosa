@@ -73,6 +73,7 @@
   .pin.d1 { background: #fff; color: var(--azul); border: 2px solid var(--azul); }
   .pin.dx { background: #fff; color: var(--tinta); border: 2px solid var(--tinta); }
   .pin.arena { border-style: dashed; }
+  .pin.mp { border-style: dotted; }
   .pin.aprox { opacity: .8; }
   .pin.activo { outline: 3px solid var(--tinta); z-index: 1000; }
   .leaflet-div-icon { background: none; border: 0; }
@@ -104,7 +105,7 @@
 <body>
 <header class="barra">
   <h1>Alquileres en Santa Rosa</h1>
-  <p>Relevado el __FECHA__ en 40 cuentas de Instagram de inmobiliarias y los clasificados de La Arena. Publicaciones desde el 15 de septiembre.</p>
+  <p>Relevado el __FECHA__ en 40 cuentas de Instagram de inmobiliarias, los clasificados de La Arena y Marketplace de Facebook. Publicaciones desde el 15 de septiembre.</p>
 </header>
 <main class="app">
   <section class="panel">
@@ -122,6 +123,7 @@
       <div class="grupo"><span>Fuente</span>
         <label class="op"><input type="checkbox" name="fuente" value="Instagram" checked>Instagram</label>
         <label class="op"><input type="checkbox" name="fuente" value="La Arena" checked>Clasificados La Arena</label>
+        <label class="op"><input type="checkbox" name="fuente" value="Marketplace" checked>Marketplace</label>
       </div>
       <div class="grupo"><span>Incluir</span>
         <label class="op"><input type="checkbox" id="verToay" checked>Toay</label>
@@ -181,7 +183,8 @@ leyenda.onAdd = () => {
   const d = L.DomUtil.create('div', 'leyenda');
   d.innerHTML = `<div><span class="pin d2">2D</span>2 dormitorios</div>
     <div><span class="pin d1">1D</span>1 dormitorio</div>
-    <div><span class="pin d1 arena">LA</span>borde punteado: La Arena</div>`;
+    <div><span class="pin d1 arena">LA</span>borde de rayas: La Arena</div>
+    <div><span class="pin d1 mp">MP</span>borde de puntos: Marketplace</div>`;
   return d;
 };
 leyenda.addTo(mapa);
@@ -205,7 +208,7 @@ function popup(f) {
     <p>${esc(f.cuenta)}, publicado el ${fechaTxt(f.fecha)}${f.web === 'figura' ? '<br>Sigue publicado en la web de la inmobiliaria' : ''}${f.contacto && f.contacto !== '[FALTA DATO]' ? `<br>Contacto: ${esc(f.contacto)}` : ''}</p>
     ${f.precision && f.precision !== 'exacta' ? `<p>Ubicación aproximada (${f.precision === 'esquina' ? 'por esquina' : f.precision === 'calle' ? 'sobre la calle' : 'por barrio'})</p>` : ''}
     ${f.duplicadoDe ? `<p>Es el mismo aviso que publica otra inmobiliaria.</p>` : ''}
-    <p><a href="${esc(f.link)}" target="_blank" rel="noopener">${f.fuente === 'La Arena' ? 'Ver clasificados de La Arena' : f.origen ? `Ver perfil (salió en ${f.origen === 'historia' ? 'una historia' : 'una destacada'})` : 'Ver publicación en Instagram'}</a></p>
+    <p><a href="${esc(f.link)}" target="_blank" rel="noopener">${f.fuente === 'La Arena' ? 'Ver clasificados de La Arena' : f.fuente === 'Marketplace' ? 'Ver aviso en Marketplace' : f.origen ? `Ver perfil (salió en ${f.origen === 'historia' ? 'una historia' : 'una destacada'})` : 'Ver publicación en Instagram'}</a></p>
   </div>`;
 }
 
@@ -255,8 +258,8 @@ function dibujar() {
   for (const f of sel) {
     if (f.lat == null || f.duplicadoDe) continue;
     const m = monto(f);
-    const txt = `${f.fuente === 'La Arena' ? 'LA ' : ''}${etiquetaDorm(f)} ${m ? corto(m) : 's/p'}`;
-    const cls = `pin ${claseDorm(f)}${f.fuente === 'La Arena' ? ' arena' : ''}${f.precision === 'barrio' ? ' aprox' : ''}`;
+    const txt = `${f.fuente === 'La Arena' ? 'LA ' : f.fuente === 'Marketplace' ? 'MP ' : ''}${etiquetaDorm(f)} ${m ? corto(m) : 's/p'}`;
+    const cls = `pin ${claseDorm(f)}${f.fuente === 'La Arena' ? ' arena' : f.fuente === 'Marketplace' ? ' mp' : ''}${f.precision === 'barrio' ? ' aprox' : ''}`;
     const chico = f.dorm || '?';
     const mk = L.marker([f.lat, f.lon], { icon: L.divIcon({ html: `<div class="${cls}"><span class="largo">${txt}</span><span class="corto">${chico}</span></div>`, iconSize: [0, 0] }), riseOnHover: true })
       .bindPopup(() => popup(f), { maxWidth: 300 });
@@ -313,9 +316,9 @@ function dibujarRegistro() {
   const filas = [...ALQUILADOS].sort((a, b) => b.detectado.localeCompare(a.detectado));
   const cuantos = e => filas.filter(r => r.estado === e).length;
   $('#registro').innerHTML = `<h2>Alquilados y reservados (${cuantos('alquilado')} alquilados, ${cuantos('reservado')} reservados, ${cuantos('retirado')} fuera de la web, ${cuantos('sospecha')} con sospecha de alquilado)</h2>
-    <p>Cuando una inmobiliaria marca un aviso como alquilado o reservado (en el posteo, en un comentario o en una historia), sale del mapa y queda acá con la fecha del relevamiento en que se lo vio así, no la del contrato. También sale si la inmobiliaria tiene web con alquileres publicados y ese aviso ya no está ahí. Los clasificados de La Arena que no se volvieron a publicar figuran como sospecha de alquilado. Si una reserva se cae o el aviso vuelve a aparecer, regresa al mapa.</p>
+    <p>Cuando una inmobiliaria marca un aviso como alquilado o reservado (en el posteo, en un comentario o en una historia), sale del mapa y queda acá con la fecha del relevamiento en que se lo vio así, no la del contrato. También sale si la inmobiliaria tiene web con alquileres publicados y ese aviso ya no está ahí. Los clasificados de La Arena que no se volvieron a publicar figuran como sospecha de alquilado, igual que los avisos de Marketplace con más de un mes. Un aviso de Marketplace que se da de baja figura como "Ya no está en Marketplace". Si una reserva se cae o el aviso vuelve a aparecer, regresa al mapa.</p>
     <table><thead><tr><th>Estado</th><th>Visto</th><th>Zona</th><th>Dorm.</th><th>Alquiler</th><th>Con gastos</th><th>Dirección</th></tr></thead><tbody>
-    ${filas.map(r => `<tr><td>${{ reservado: 'Reservado', retirado: 'Ya no está en su web', sospecha: 'Sospecha de alquilado' }[r.estado] || 'Alquilado'}</td><td>${fechaTxt(r.detectado)}</td><td>${esc(r.zona)}</td><td>${esc(r.dormitorios || '?')}</td><td>${num(r.alquiler) ? pesos(num(r.alquiler)) : 'sin precio'}</td><td>${num(r.gastos) ? pesos(num(r.total)) : ''}</td><td><a href="${esc(r.enlace)}" target="_blank" rel="noopener">${esc(r.direccion || 'sin dirección')}</a><br><small>${esc(r.inmobiliaria)}, ${esc(r.tipo)}</small></td></tr>`).join('')}
+    ${filas.map(r => `<tr><td>${r.estado === 'retirado' && r.id.startsWith('Marketplace/') ? 'Ya no está en Marketplace' : { reservado: 'Reservado', retirado: 'Ya no está en su web', sospecha: 'Sospecha de alquilado' }[r.estado] || 'Alquilado'}</td><td>${fechaTxt(r.detectado)}</td><td>${esc(r.zona)}</td><td>${esc(r.dormitorios || '?')}</td><td>${num(r.alquiler) ? pesos(num(r.alquiler)) : 'sin precio'}</td><td>${num(r.gastos) ? pesos(num(r.total)) : ''}</td><td><a href="${esc(r.enlace)}" target="_blank" rel="noopener">${esc(r.direccion || 'sin dirección')}</a><br><small>${esc(r.inmobiliaria)}, ${esc(r.tipo)}</small></td></tr>`).join('')}
     </tbody></table>`;
 }
 

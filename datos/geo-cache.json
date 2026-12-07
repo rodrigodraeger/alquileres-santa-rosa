@@ -1779,5 +1779,127 @@
   "tipo": "residential",
   "nombre": "San Jorge, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
   "precision": "calle"
- }
+ },
+ "{\"x\":[\"Médici\",\"Luther King\"]}": {
+  "lat": -36.6302775,
+  "lon": -64.2744393,
+  "tipo": "esquina",
+  "nombre": "Médici y Luther King",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Chacabuco 838\"}": {
+  "lat": -36.6097433,
+  "lon": -64.2987301,
+  "tipo": "place",
+  "nombre": "838, Chacabuco, Zona Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Congreso 332\"}": {
+  "lat": -36.6293157,
+  "lon": -64.2775298,
+  "tipo": "place",
+  "nombre": "332, Congreso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Comisario Valerga 1441\"}": {
+  "lat": -36.6370592,
+  "lon": -64.2900459,
+  "tipo": "place",
+  "nombre": "1441, Comisario Valerga, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Alberdi 1700\"}": {
+  "lat": -36.6363302,
+  "lon": -64.2995315,
+  "tipo": "place",
+  "nombre": "1700, Juan Bautista Alberdi, 26 de Septiembre, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Córdoba\",\"Berutti\"]}": {
+  "lat": -36.6177645,
+  "lon": -64.2745342,
+  "tipo": "esquina",
+  "nombre": "Córdoba y Berutti",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Rivero 1591\"}": {
+  "lat": -36.6477204,
+  "lon": -64.2890986,
+  "tipo": "residential",
+  "nombre": "Edmundo Rivero, Sur, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"x\":[\"Río Negro\",\"Santiago del Estero\"]}": {
+  "lat": -36.6096475,
+  "lon": -64.2924062,
+  "tipo": "esquina",
+  "nombre": "Río Negro y Santiago del Estero",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Don Bosco 55\"}": {
+  "lat": -36.6242065,
+  "lon": -64.2919405,
+  "tipo": "place",
+  "nombre": "55, Don Bosco, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Pico\",\"9 de Julio\"]}": {
+  "lat": -36.619846,
+  "lon": -64.2937702,
+  "tipo": "esquina",
+  "nombre": "Pico y 9 de Julio",
+  "precision": "esquina"
+ },
+ "{\"p\":\"Plan 5000, Santa Rosa\"}": {
+  "lat": -36.6388045,
+  "lon": -64.2675645,
+  "tipo": "suburb",
+  "nombre": "Plan Vial, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "barrio"
+ },
+ "{\"a\":\"Avellaneda 237\"}": {
+  "lat": -36.6192298,
+  "lon": -64.2911522,
+  "tipo": "place",
+  "nombre": "237, Avellaneda, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"San Luis 1320\"}": {
+  "lat": -36.6387818,
+  "lon": -64.2986789,
+  "tipo": "residential",
+  "nombre": "San Luis, 26 de Septiembre, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"x\":[\"Bonet\",\"Donati\"]}": null,
+ "{\"a\":\"Allan Kardec 2570\"}": {
+  "lat": -36.6428771,
+  "lon": -64.2793655,
+  "tipo": "place",
+  "nombre": "2570, Allan Kardec, Colonia Escalante, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Cavero 630\"}": {
+  "lat": -36.6396548,
+  "lon": -64.2741174,
+  "tipo": "place",
+  "nombre": "630, A. Cavero, Colonia Escalante, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Mitre\",\"Escalante\"]}": {
+  "lat": -36.6230703,
+  "lon": -64.2911987,
+  "tipo": "esquina",
+  "nombre": "Mitre y Escalante",
+  "precision": "esquina"
+ },
+ "{\"p\":\"Barrio 26 de Septiembre, Santa Rosa\"}": null,
+ "{\"a\":\"Junco 1609\"}": {
+  "lat": -36.5958996,
+  "lon": -64.2987712,
+  "tipo": "residential",
+  "nombre": "Sebastián Junco, San Cayetano, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"x\":[\"Smith\",\"Gentili\"]}": null
 }

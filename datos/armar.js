@@ -1,4 +1,4 @@
-// Uso: node armar.js  (junta La Arena + Instagram + geo-cache.json y escribe ../alquileres.html)
+// Uso: node armar.js  (junta La Arena + Instagram + Marketplace + geo-cache.json y escribe ../alquileres.html)
 const fs = require('fs');
 const path = require('path');
 
@@ -78,6 +78,16 @@ JSON.parse(leer('laarena-2026-12-07.json')).forEach((r, i) => {
     detalle: r.texto, link: 'https://www.laarena.com.ar/clasificados', foto: null });
 });
 
+// Marketplace no muestra la fecha de publicación de los alquileres: se cuenta desde la que figure en el aviso o, si no
+// figura, desde la primera vez que lo vio el relevamiento. Un aviso que lleva más de un mes sale como sospecha de alquilado;
+// uno que ya no está publicado viene con estado 'retirado'
+JSON.parse(leer('marketplace-2026-12-07.json')).forEach(r => {
+  const fecha = r.publicado || r.primera_vez;
+  const estado = r.estado || (diasHasta(fecha) > 30 ? 'sospecha' : 'disponible');
+  filas.push({ ...r, id: 'mp' + r.id, clave: 'Marketplace/' + r.id, cuenta: r.anunciante, fuente: 'Marketplace', fecha, estado,
+    link: `https://www.facebook.com/marketplace/item/${r.id}/`, foto: fotos.has(`alq_marketplace_${r.id}.jpg`) ? `fotos/alq_marketplace_${r.id}.jpg` : null });
+});
+
 // Ubicaciones corregidas a mano: pisan lo que devolvió el geocodificador (null = sin ubicación)
 const correcciones = JSON.parse(leer('geo-correcciones.json'));
 
@@ -98,7 +108,7 @@ for (const f of filas) {
   f.total = f.precio ? f.precio + gs.monto : null;
   f.duplicadoDe = DUPLICADOS[f.id] || null;
   f.tipo = { depto: 'Depto', casa: 'Casa', duplex: 'Dúplex' }[f.tipo] || f.tipo;
-  for (const k of ['sc', 'texto', 'anunciante', 'dup_sc', 'pendientes', 'video', 'barrio']) delete f[k];
+  for (const k of ['sc', 'texto', 'anunciante', 'dup_sc', 'pendientes', 'video', 'barrio', 'publicado', 'primera_vez', 'ultima_vez']) delete f[k];
 }
 
 function zona(f) {
@@ -170,6 +180,6 @@ for (const r of confirmadas) console.log(`pasó a alquilado: ${r.direccion} (${r
 for (const r of caidas) console.log(`vuelve al mapa: ${r.direccion} (${r.inmobiliaria})`);
 const cuenta = e => registro.filter(r => r.estado === e).length;
 console.log(`alquilados.csv: ${cuenta('alquilado')} alquilados, ${cuenta('reservado')} reservados, ${cuenta('retirado')} que ya no figuran en la web de su inmobiliaria`);
-console.log(`${cuenta('sospecha')} clasificados que no se volvieron a publicar; ${disponibles.filter(f => f.sospecha).length} disponibles con más de dos meses y sin web`);
+console.log(`${cuenta('sospecha')} con sospecha de alquilado (clasificados que no se volvieron a publicar y avisos de Marketplace con más de un mes); ${disponibles.filter(f => f.sospecha).length} disponibles con más de dos meses y sin web`);
 const enWeb = disponibles.filter(f => f.web === 'figura').length;
 console.log(`${enWeb} de ${n} disponibles confirmados en la web de su inmobiliaria`);
