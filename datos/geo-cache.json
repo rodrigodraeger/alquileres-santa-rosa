@@ -1772,5 +1772,12 @@
   "tipo": "residential",
   "nombre": "Santiago del Estero, Tomás Mason Norte, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
   "precision": "calle"
+ },
+ "{\"a\":\"San Jorge 670\"}": {
+  "lat": -36.6162457,
+  "lon": -64.2786559,
+  "tipo": "residential",
+  "nombre": "San Jorge, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
  }
 }
