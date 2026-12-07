@@ -73,7 +73,7 @@ for (const l of leer('ig-2026-12-07.jsonl').split('\n').filter(x => x.trim())) {
 }
 JSON.parse(leer('laarena-2026-12-07.json')).forEach((r, i) => {
   // Un clasificado que no se volvió a publicar trae estado 'sospecha' y sale al registro; la clave lo reconoce entre relevamientos
-  const clave = [(r.contacto || '').replace(/D/g, '').slice(-6), r.direccion || '', r.dorm ?? '', r.tipo].join('|');
+  const clave = [(r.contacto || '').replace(/\D/g, '').slice(-6), r.direccion || '', r.dorm ?? '', r.tipo].join('|');
   filas.push({ ...r, id: 'la' + i, clave: 'La Arena/' + clave, cuenta: r.anunciante, fuente: 'La Arena', fecha: r.primera_vez || FECHA, estado: r.estado || 'disponible',
     detalle: r.texto, link: 'https://www.laarena.com.ar/clasificados', foto: null });
 });
