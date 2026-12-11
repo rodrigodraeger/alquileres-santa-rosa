@@ -10,7 +10,8 @@
   "texto": "Casa, 2 habitaciones, con garage y patio.",
   "contacto": "2954-399864 / 813304",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-07",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -22,7 +23,8 @@
   "texto": "A persona sola o estudiante. Amoblado, comedor amplio, dormitorio, patio, parrilla.",
   "contacto": "2954-618008",
   "primera_vez": "2026-11-29",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-07",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -34,7 +36,7 @@
   "texto": "Departamento interno.",
   "contacto": "2954-653515",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-11"
  },
  {
   "fuente": "La Arena",
@@ -46,7 +48,8 @@
   "texto": "Dormitorio, cocina comedor y baño. Sin mascotas.",
   "contacto": "2954683130",
   "primera_vez": "2026-11-07",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-07",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -59,7 +62,8 @@
   "texto": "Departamento céntrico, 1 dormitorio, planta alta, 45 m². Sin depósito.",
   "contacto": "2954-581865",
   "primera_vez": "2026-11-07",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-07",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -72,7 +76,8 @@
   "texto": "Depto 2 dormitorios, balcón.",
   "contacto": "2954-581865",
   "primera_vez": "2026-11-07",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-07",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -84,7 +89,8 @@
   "texto": "Dormitorio, cocina y baño, para persona sola o pareja sola, sin mascotas.",
   "contacto": "2954 325566",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-07",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -96,7 +102,8 @@
   "texto": "1 dormitorio con placard, living comedor, cocina, lavadero, patio. Sin mascotas, máximo 2 adultos.",
   "contacto": "2954-575477",
   "primera_vez": "2026-11-29",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-07",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -108,7 +115,7 @@
   "texto": "1 dormitorio, cocina-comedor, aire acondicionado, terraza, sin mascotas.",
   "contacto": "2954-529495",
   "primera_vez": "2026-11-02",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-11"
  },
  {
   "fuente": "La Arena",
@@ -120,7 +127,7 @@
   "texto": "A estudiantes: 2 ambientes, baño, cocina y patio.",
   "contacto": "2954-723499",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-11"
  },
  {
   "fuente": "La Arena",
@@ -132,7 +139,8 @@
   "texto": "Entre Guatraché y Telén.",
   "contacto": "2954-564654 / 2954-15509448",
   "primera_vez": "2026-11-29",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-07",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -145,7 +153,8 @@
   "texto": "Pleno centro, 2 dormitorios, amplio y luminoso.",
   "contacto": "2954-235159",
   "primera_vez": "2026-11-13",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-07",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -157,7 +166,8 @@
   "texto": "1 dormitorio, cocina comedor amplios con barra, pasillo, baño y patio interno privado con lavadero, rejas y alarma.",
   "contacto": "2954-556175",
   "primera_vez": "2026-11-02",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-07",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -169,7 +179,8 @@
   "texto": "1 dormitorio, baño, cocina comedor. Solo WhatsApp.",
   "contacto": "2954-625085",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-07",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -181,7 +192,7 @@
   "texto": "1 dormitorio a 8 cuadras de plaza San Martín, luminoso, placard, comedor, cocina, cochera opcional.",
   "contacto": "2954-469014",
   "primera_vez": "2026-11-19",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-11"
  },
  {
   "fuente": "La Arena",
@@ -194,7 +205,8 @@
   "texto": "2 dormitorios, comedor, balcón.",
   "contacto": "389371 / 15-543026 (9 a 13 h)",
   "primera_vez": "2026-11-02",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-07",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -207,7 +219,8 @@
   "texto": "1 dormitorio, dúplex, terraza.",
   "contacto": "428923 / 15-543026 (9 a 13 h)",
   "primera_vez": "2026-11-02",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-07",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -220,7 +233,8 @@
   "texto": "1 habitación, con patio.",
   "contacto": "2954-399864 / 813304",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-07",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -232,7 +246,7 @@
   "texto": "Semipiso, 1 dormitorio, living comedor, cocina, lavadero y cochera.",
   "contacto": "2954-565555",
   "primera_vez": "2026-11-19",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-11"
  },
  {
   "fuente": "La Arena",
@@ -244,7 +258,7 @@
   "texto": "Semipiso, 1 dormitorio con placard, living comedor, cocina y cochera cubierta.",
   "contacto": "2954-565555",
   "primera_vez": "2026-11-19",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-11"
  },
  {
   "fuente": "La Arena",
@@ -295,9 +309,8 @@
   "direccion": null,
   "texto": "Dormitorio, cocina y baño, patio con salida independiente, sin niños ni mascotas, a persona o pareja.",
   "contacto": "2954 412829 / 2954 271215",
-  "estado": "sospecha",
   "primera_vez": "2026-11-07",
-  "ultima_vez": "2026-11-20"
+  "ultima_vez": "2026-12-11"
  },
  {
   "fuente": "La Arena",
@@ -427,9 +440,8 @@
   "direccion": "Raúl B. Díaz",
   "texto": "1 dormitorio, cocina comedor, baño y balcón, con ascensor.",
   "contacto": "2954-326676",
-  "estado": "sospecha",
   "primera_vez": "2026-11-07",
-  "ultima_vez": "2026-11-16"
+  "ultima_vez": "2026-12-11"
  },
  {
   "fuente": "La Arena",
@@ -668,5 +680,79 @@
   "estado": "sospecha",
   "primera_vez": "2026-11-02",
   "ultima_vez": "2026-11-02"
+ },
+ {
+  "fuente": "La Arena",
+  "anunciante": "Dueño",
+  "tipo": "casa",
+  "dorm": 2,
+  "precio": 970000,
+  "direccion": "1ro de Mayo al 300",
+  "texto": "2 dormitorios, 1 baño, estar, cocina comedor con amoblamiento, patio.",
+  "contacto": "2954-554340",
+  "primera_vez": "2026-12-11",
+  "ultima_vez": "2026-12-11"
+ },
+ {
+  "fuente": "La Arena",
+  "anunciante": "Dueño",
+  "tipo": "casa",
+  "dorm": 2,
+  "precio": null,
+  "direccion": "Wilde al 1300",
+  "texto": "2 dormitorios, living comedor, cocina, garage, patio grande.",
+  "contacto": "2954-364947",
+  "primera_vez": "2026-12-11",
+  "ultima_vez": "2026-12-11"
+ },
+ {
+  "fuente": "La Arena",
+  "anunciante": "Particular",
+  "tipo": "depto",
+  "dorm": 1,
+  "precio": 380000,
+  "precio_nota": "$380.000 + expensas + impuestos",
+  "direccion": null,
+  "texto": "Ideal estudiante o persona sola, buena ubicación, 1 dormitorio, estar y cocina con balcón.",
+  "contacto": "2954-589630",
+  "primera_vez": "2026-12-11",
+  "ultima_vez": "2026-12-11"
+ },
+ {
+  "fuente": "La Arena",
+  "anunciante": "Dueño",
+  "tipo": "depto",
+  "dorm": 1,
+  "precio": null,
+  "direccion": "Sobre Ayala",
+  "texto": "Departamento 1 habitación.",
+  "contacto": "2396513091",
+  "primera_vez": "2026-12-11",
+  "ultima_vez": "2026-12-11"
+ },
+ {
+  "fuente": "La Arena",
+  "anunciante": "Dueño",
+  "tipo": "depto",
+  "dorm": 1,
+  "precio": 450000,
+  "precio_nota": "$450.000, incluye gas e impuestos",
+  "direccion": "Téllez 825",
+  "texto": "Departamento 1 dormitorio, incluye gas e impuestos.",
+  "contacto": "2954 292271",
+  "primera_vez": "2026-12-11",
+  "ultima_vez": "2026-12-11"
+ },
+ {
+  "fuente": "La Arena",
+  "anunciante": "Particular",
+  "tipo": "duplex",
+  "dorm": 2,
+  "precio": 1200000,
+  "direccion": "Edison 843, 1er piso",
+  "texto": "Dúplex: living, comedor, cocina, 2 dormitorios, 2 baños, terraza, cochera. Sin mascotas.",
+  "contacto": "02954-15660755",
+  "primera_vez": "2026-12-11",
+  "ultima_vez": "2026-12-11"
  }
 ]

@@ -41,9 +41,6 @@
  "DgaGglwGxRL": {
   "a": "José Luro 576"
  },
- "De-UKIym3sd": {
-  "p": "Plan Vial, Santa Rosa"
- },
  "DehFUljEThl": {
   "a": "Valerga 836"
  },
@@ -794,9 +791,6 @@
  "Df5a9WtjBBJ": {
   "a": "Pasaje Los Cactus 5"
  },
- "Df2IWJqFUM-": {
-  "a": "Aconcagua 556"
- },
  "Df2YZnoFOt3": {
   "a": "Neuquén 245"
  },
@@ -1183,5 +1177,68 @@
    "Smith",
    "Gentili"
   ]
+ },
+ "DgxbQF5GWaR": {
+  "a": "9 de Julio 451"
+ },
+ "DgvtZQ6j_p1": {
+  "a": "Errecalde 675"
+ },
+ "DgxRK-gEQBH": {
+  "a": "9 de Julio 265"
+ },
+ "DgvZ20FmNlD": {
+  "a": "Independencia, Toay"
+ },
+ "DgvYeLyGFYu": {
+  "a": "Sarmiento 141, Toay"
+ },
+ "Dgu0ANmDvQb": {
+  "a": "Pío XII 745"
+ },
+ "DgxgmMjFb1W": {
+  "a": "La Rioja 315"
+ },
+ "Dgxshvno0jU": {
+  "a": "Tomás Mason 145"
+ },
+ "DgxTmVQCb8L-2": {
+  "a": "Córdoba 177"
+ },
+ "DgxTmVQCb8L-3": {
+  "a": "Córdoba 230"
+ },
+ "DguvU3TGA5p": {
+  "a": "Molas 245"
+ },
+ "mp1842232536952829": {
+  "p": "Villa del Busto, Santa Rosa"
+ },
+ "mp2030123031227309": {
+  "p": "Inti Hue, Santa Rosa"
+ },
+ "mp2221664208396333": {
+  "a": "Chaco 1042"
+ },
+ "DgxszfSG1DR": {
+  "p": "Plan Vial, Santa Rosa"
+ },
+ "DgxP-45Fbl8": {
+  "a": "Aconcagua 556"
+ },
+ "la52": {
+  "a": "1° de Mayo 300"
+ },
+ "la53": {
+  "a": "Wilde 1300"
+ },
+ "la55": {
+  "a": "Ayala"
+ },
+ "la56": {
+  "a": "Téllez 825"
+ },
+ "la57": {
+  "a": "Edison 843"
  }
 }

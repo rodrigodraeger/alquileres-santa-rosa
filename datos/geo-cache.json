@@ -1901,5 +1901,118 @@
   "nombre": "Sebastián Junco, San Cayetano, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
   "precision": "calle"
  },
- "{\"x\":[\"Smith\",\"Gentili\"]}": null
+ "{\"x\":[\"Smith\",\"Gentili\"]}": null,
+ "{\"a\":\"9 de Julio 451\"}": {
+  "lat": -36.619945,
+  "lon": -64.2970441,
+  "tipo": "place",
+  "nombre": "451, 9 de Julio, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Errecalde 675\"}": {
+  "lat": -36.5924868,
+  "lon": -64.2905041,
+  "tipo": "place",
+  "nombre": "675, Doctor Errecalde, Villa Germinal, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Sarmiento 141, Toay\"}": {
+  "lat": -36.6781193,
+  "lon": -64.3772834,
+  "tipo": "place",
+  "nombre": "141, Sarmiento, Profesionales, ARA General Belgrano, Toay, Municipio de Toay, Departamento Toay, La Pampa, 6303, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Pío XII 745\"}": {
+  "lat": -36.6302122,
+  "lon": -64.2948156,
+  "tipo": "place",
+  "nombre": "745, Pío XII, Fonavi 27, Parque Fitte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"La Rioja 315\"}": {
+  "lat": -36.6139139,
+  "lon": -64.2912014,
+  "tipo": "place",
+  "nombre": "315, La Rioja, Tomás Mason Sur, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Tomás Mason 145\"}": {
+  "lat": -36.6151578,
+  "lon": -64.2847658,
+  "tipo": "place",
+  "nombre": "145, Tomás Mason, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Córdoba 177\"}": {
+  "lat": -36.6177434,
+  "lon": -64.279058,
+  "tipo": "place",
+  "nombre": "177, Córdoba, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Córdoba 230\"}": {
+  "lat": -36.6178353,
+  "lon": -64.2782948,
+  "tipo": "place",
+  "nombre": "230, Córdoba, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Martín Molas 245\"}": null,
+ "{\"p\":\"Villa del Busto, Santa Rosa\"}": {
+  "lat": -36.6094765,
+  "lon": -64.2856577,
+  "tipo": "suburb",
+  "nombre": "Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "barrio"
+ },
+ "{\"p\":\"Inti Hue, Santa Rosa\"}": {
+  "lat": -36.6436645,
+  "lon": -64.3185655,
+  "tipo": "suburb",
+  "nombre": "Inti Hue, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "barrio"
+ },
+ "{\"a\":\"Chaco 1042\"}": {
+  "lat": -36.6077617,
+  "lon": -64.2833469,
+  "tipo": "residential",
+  "nombre": "Chaco, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Molas 245\"}": {
+  "lat": -36.6102876,
+  "lon": -64.2780298,
+  "tipo": "place",
+  "nombre": "245, Marcos Molas, Villa Alonso Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"1° de Mayo 300\"}": {
+  "lat": -36.6155667,
+  "lon": -64.2858095,
+  "tipo": "place",
+  "nombre": "300, 1 de Mayo, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Wilde 1300\"}": {
+  "lat": -36.6365068,
+  "lon": -64.292249,
+  "tipo": "place",
+  "nombre": "1300, Eduardo Wilde, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Ayala\"}": {
+  "lat": -36.6230816,
+  "lon": -64.3002839,
+  "tipo": "residential",
+  "nombre": "Ayala, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Téllez 825\"}": {
+  "lat": -36.6331046,
+  "lon": -64.2714179,
+  "tipo": "place",
+  "nombre": "825, Baldomero Téllez, Los Caldenes, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ }
 }
