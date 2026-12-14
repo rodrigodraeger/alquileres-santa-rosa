@@ -18,13 +18,13 @@
   "anunciante": "Particular",
   "tipo": "depto",
   "dorm": 1,
-  "precio": 580000,
+  "precio": 550000,
   "direccion": "Villa Santillán oeste",
-  "texto": "A persona sola o estudiante. Amoblado, comedor amplio, dormitorio, patio, parrilla.",
+  "texto": "Comedor, dormitorio, patio con parrilla. Persona sola o estudiante.",
   "contacto": "2954-618008",
   "primera_vez": "2026-11-29",
-  "ultima_vez": "2026-12-07",
-  "estado": "sospecha"
+  "ultima_vez": "2026-12-14",
+  "precio_nota": "$550.000 + municipales; con muebles y electrodomésticos $620.000"
  },
  {
   "fuente": "La Arena",
@@ -36,7 +36,7 @@
   "texto": "Departamento interno.",
   "contacto": "2954-653515",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-11"
+  "ultima_vez": "2026-12-14"
  },
  {
   "fuente": "La Arena",
@@ -115,7 +115,7 @@
   "texto": "1 dormitorio, cocina-comedor, aire acondicionado, terraza, sin mascotas.",
   "contacto": "2954-529495",
   "primera_vez": "2026-11-02",
-  "ultima_vez": "2026-12-11"
+  "ultima_vez": "2026-12-14"
  },
  {
   "fuente": "La Arena",
@@ -127,7 +127,7 @@
   "texto": "A estudiantes: 2 ambientes, baño, cocina y patio.",
   "contacto": "2954-723499",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-11"
+  "ultima_vez": "2026-12-14"
  },
  {
   "fuente": "La Arena",
@@ -192,7 +192,7 @@
   "texto": "1 dormitorio a 8 cuadras de plaza San Martín, luminoso, placard, comedor, cocina, cochera opcional.",
   "contacto": "2954-469014",
   "primera_vez": "2026-11-19",
-  "ultima_vez": "2026-12-11"
+  "ultima_vez": "2026-12-14"
  },
  {
   "fuente": "La Arena",
@@ -246,7 +246,7 @@
   "texto": "Semipiso, 1 dormitorio, living comedor, cocina, lavadero y cochera.",
   "contacto": "2954-565555",
   "primera_vez": "2026-11-19",
-  "ultima_vez": "2026-12-11"
+  "ultima_vez": "2026-12-14"
  },
  {
   "fuente": "La Arena",
@@ -258,7 +258,7 @@
   "texto": "Semipiso, 1 dormitorio con placard, living comedor, cocina y cochera cubierta.",
   "contacto": "2954-565555",
   "primera_vez": "2026-11-19",
-  "ultima_vez": "2026-12-11"
+  "ultima_vez": "2026-12-14"
  },
  {
   "fuente": "La Arena",
@@ -310,7 +310,8 @@
   "texto": "Dormitorio, cocina y baño, patio con salida independiente, sin niños ni mascotas, a persona o pareja.",
   "contacto": "2954 412829 / 2954 271215",
   "primera_vez": "2026-11-07",
-  "ultima_vez": "2026-12-11"
+  "ultima_vez": "2026-12-11",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -441,7 +442,8 @@
   "texto": "1 dormitorio, cocina comedor, baño y balcón, con ascensor.",
   "contacto": "2954-326676",
   "primera_vez": "2026-11-07",
-  "ultima_vez": "2026-12-11"
+  "ultima_vez": "2026-12-11",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -691,7 +693,7 @@
   "texto": "2 dormitorios, 1 baño, estar, cocina comedor con amoblamiento, patio.",
   "contacto": "2954-554340",
   "primera_vez": "2026-12-11",
-  "ultima_vez": "2026-12-11"
+  "ultima_vez": "2026-12-14"
  },
  {
   "fuente": "La Arena",
@@ -703,7 +705,7 @@
   "texto": "2 dormitorios, living comedor, cocina, garage, patio grande.",
   "contacto": "2954-364947",
   "primera_vez": "2026-12-11",
-  "ultima_vez": "2026-12-11"
+  "ultima_vez": "2026-12-14"
  },
  {
   "fuente": "La Arena",
@@ -716,7 +718,8 @@
   "texto": "Ideal estudiante o persona sola, buena ubicación, 1 dormitorio, estar y cocina con balcón.",
   "contacto": "2954-589630",
   "primera_vez": "2026-12-11",
-  "ultima_vez": "2026-12-11"
+  "ultima_vez": "2026-12-11",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -728,7 +731,8 @@
   "texto": "Departamento 1 habitación.",
   "contacto": "2396513091",
   "primera_vez": "2026-12-11",
-  "ultima_vez": "2026-12-11"
+  "ultima_vez": "2026-12-11",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -741,7 +745,8 @@
   "texto": "Departamento 1 dormitorio, incluye gas e impuestos.",
   "contacto": "2954 292271",
   "primera_vez": "2026-12-11",
-  "ultima_vez": "2026-12-11"
+  "ultima_vez": "2026-12-11",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -753,6 +758,6 @@
   "texto": "Dúplex: living, comedor, cocina, 2 dormitorios, 2 baños, terraza, cochera. Sin mascotas.",
   "contacto": "02954-15660755",
   "primera_vez": "2026-12-11",
-  "ultima_vez": "2026-12-11"
+  "ultima_vez": "2026-12-14"
  }
 ]

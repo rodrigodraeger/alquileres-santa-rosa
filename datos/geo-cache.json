@@ -2014,5 +2014,68 @@
   "tipo": "place",
   "nombre": "825, Baldomero Téllez, Los Caldenes, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
   "precision": "exacta"
+ },
+ "{\"a\":\"Torroba 760\"}": {
+  "lat": -36.611194,
+  "lon": -64.2707189,
+  "tipo": "place",
+  "nombre": "760, Juan Pedro Torroba, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Padre Buodo 247\"}": {
+  "lat": -36.6221544,
+  "lon": -64.2785513,
+  "tipo": "primary",
+  "nombre": "Padre Buodo, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Oliver 660\"}": {
+  "lat": -36.6221109,
+  "lon": -64.2827287,
+  "tipo": "place",
+  "nombre": "660, Oliver, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Pío XII 428\"}": {
+  "lat": -36.6278897,
+  "lon": -64.2979235,
+  "tipo": "place",
+  "nombre": "428, Pío XII, Fonavi 27, Parque Fitte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"General Pico 459\"}": {
+  "lat": -36.6215915,
+  "lon": -64.2937646,
+  "tipo": "place",
+  "nombre": "459, General Pico, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Delfín Gallo 1070\"}": {
+  "lat": -36.6305157,
+  "lon": -64.2891104,
+  "tipo": "place",
+  "nombre": "1070, Delfín Gallo, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Santa Cruz 526\"}": {
+  "lat": -36.6084529,
+  "lon": -64.2889249,
+  "tipo": "place",
+  "nombre": "526, Santa Cruz, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"p\":\"Villa Elvina, Santa Rosa\"}": {
+  "lat": -36.6231374,
+  "lon": -64.2764992,
+  "tipo": "suburb",
+  "nombre": "Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "barrio"
+ },
+ "{\"x\":[\"Salta\",\"Santa Cruz\"]}": {
+  "lat": -36.6089203,
+  "lon": -64.2943652,
+  "tipo": "esquina",
+  "nombre": "Salta y Santa Cruz",
+  "precision": "esquina"
  }
 }
