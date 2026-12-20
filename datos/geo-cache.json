@@ -2077,5 +2077,124 @@
   "tipo": "esquina",
   "nombre": "Salta y Santa Cruz",
   "precision": "esquina"
+ },
+ "{\"a\":\"Pueyrredón 329\"}": {
+  "lat": -36.6166741,
+  "lon": -64.2769897,
+  "tipo": "place",
+  "nombre": "329, Pueyrredón, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Padre Buodo 126\"}": {
+  "lat": -36.6221769,
+  "lon": -64.2739776,
+  "tipo": "residential",
+  "nombre": "Padre Buodo, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Toscano 500\"}": {
+  "lat": -36.621876,
+  "lon": -64.2618075,
+  "tipo": "place",
+  "nombre": "500, Nicolás Toscano, Villa Amalia, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Centeno 320\"}": {
+  "lat": -36.6201278,
+  "lon": -64.2990803,
+  "tipo": "place",
+  "nombre": "320, Centeno, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Brasil 1421\"}": {
+  "lat": -36.6313537,
+  "lon": -64.3007852,
+  "tipo": "place",
+  "nombre": "1421, Brasil, Villa Santillán Oeste, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Avenida San Martín 380\"}": {
+  "lat": -36.6210495,
+  "lon": -64.2863835,
+  "tipo": "place",
+  "nombre": "380, Avenida San Martín, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Lher\",\"Vendramini\"]}": {
+  "lat": -36.6800304,
+  "lon": -64.3723257,
+  "tipo": "esquina",
+  "nombre": "Lher y Vendramini",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Aconcagua\",\"Giachino\"]}": {
+  "lat": -36.5951844,
+  "lon": -64.2886307,
+  "tipo": "esquina",
+  "nombre": "Aconcagua y Giachino",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Pavón\",\"Yapeyú\"]}": {
+  "lat": -36.6084398,
+  "lon": -64.3001101,
+  "tipo": "esquina",
+  "nombre": "Pavón y Yapeyú",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Harris\",\"Grassi\"]}": {
+  "lat": -36.6285199,
+  "lon": -64.2605319,
+  "tipo": "esquina",
+  "nombre": "Harris y Grassi",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Alvear\",\"Urquiza\"]}": {
+  "lat": -36.6167065,
+  "lon": -64.2820776,
+  "tipo": "esquina",
+  "nombre": "Alvear y Urquiza",
+  "precision": "esquina"
+ },
+ "{\"a\":\"General Pico 260\"}": {
+  "lat": -36.6194014,
+  "lon": -64.2938839,
+  "tipo": "place",
+  "nombre": "260, General Pico, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Mariano Rosas 180\"}": {
+  "lat": -36.6226757,
+  "lon": -64.27954,
+  "tipo": "place",
+  "nombre": "180, Cacique Mariano Rosas, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Comisario Valerga 829\"}": {
+  "lat": -36.6324285,
+  "lon": -64.2958574,
+  "tipo": "place",
+  "nombre": "829, Comisario Valerga, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Constituyentes 2100\"}": {
+  "lat": -36.6376215,
+  "lon": -64.2757633,
+  "tipo": "place",
+  "nombre": "2100, Constituyentes, Colonia Escalante, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Emilio Zola\",\"José Ingenieros\"]}": {
+  "lat": -36.6346049,
+  "lon": -64.2858582,
+  "tipo": "esquina",
+  "nombre": "Emilio Zola y José Ingenieros",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"25 de Mayo\",\"San Martín\"]}": {
+  "lat": -36.620892,
+  "lon": -64.2885815,
+  "tipo": "esquina",
+  "nombre": "25 de Mayo y San Martín",
+  "precision": "esquina"
  }
 }

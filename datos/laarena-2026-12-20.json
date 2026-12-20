@@ -24,7 +24,8 @@
   "contacto": "2954-618008",
   "primera_vez": "2026-11-29",
   "ultima_vez": "2026-12-14",
-  "precio_nota": "$550.000 + municipales; con muebles y electrodomésticos $620.000"
+  "precio_nota": "$550.000 + municipales; con muebles y electrodomésticos $620.000",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -36,7 +37,8 @@
   "texto": "Departamento interno.",
   "contacto": "2954-653515",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-14"
+  "ultima_vez": "2026-12-14",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -62,8 +64,7 @@
   "texto": "Departamento céntrico, 1 dormitorio, planta alta, 45 m². Sin depósito.",
   "contacto": "2954-581865",
   "primera_vez": "2026-11-07",
-  "ultima_vez": "2026-12-07",
-  "estado": "sospecha"
+  "ultima_vez": "2026-12-20"
  },
  {
   "fuente": "La Arena",
@@ -89,8 +90,7 @@
   "texto": "Dormitorio, cocina y baño, para persona sola o pareja sola, sin mascotas.",
   "contacto": "2954 325566",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-07",
-  "estado": "sospecha"
+  "ultima_vez": "2026-12-20"
  },
  {
   "fuente": "La Arena",
@@ -102,8 +102,7 @@
   "texto": "1 dormitorio con placard, living comedor, cocina, lavadero, patio. Sin mascotas, máximo 2 adultos.",
   "contacto": "2954-575477",
   "primera_vez": "2026-11-29",
-  "ultima_vez": "2026-12-07",
-  "estado": "sospecha"
+  "ultima_vez": "2026-12-20"
  },
  {
   "fuente": "La Arena",
@@ -115,7 +114,7 @@
   "texto": "1 dormitorio, cocina-comedor, aire acondicionado, terraza, sin mascotas.",
   "contacto": "2954-529495",
   "primera_vez": "2026-11-02",
-  "ultima_vez": "2026-12-14"
+  "ultima_vez": "2026-12-20"
  },
  {
   "fuente": "La Arena",
@@ -124,10 +123,10 @@
   "dorm": 1,
   "precio": null,
   "direccion": "Cerca de las facultades",
-  "texto": "A estudiantes: 2 ambientes, baño, cocina y patio.",
+  "texto": "A estudiantes: 2 ambientes, baño, cocina y patio. El 20/12 sale como: departamento céntrico para estudiantes, 1 dormitorio, living comedor, cocina, baño y patio, Cel. 2954 623499",
   "contacto": "2954-723499",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-14"
+  "ultima_vez": "2026-12-20"
  },
  {
   "fuente": "La Arena",
@@ -179,8 +178,7 @@
   "texto": "1 dormitorio, baño, cocina comedor. Solo WhatsApp.",
   "contacto": "2954-625085",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-07",
-  "estado": "sospecha"
+  "ultima_vez": "2026-12-20"
  },
  {
   "fuente": "La Arena",
@@ -192,7 +190,7 @@
   "texto": "1 dormitorio a 8 cuadras de plaza San Martín, luminoso, placard, comedor, cocina, cochera opcional.",
   "contacto": "2954-469014",
   "primera_vez": "2026-11-19",
-  "ultima_vez": "2026-12-14"
+  "ultima_vez": "2026-12-20"
  },
  {
   "fuente": "La Arena",
@@ -219,8 +217,7 @@
   "texto": "1 dormitorio, dúplex, terraza.",
   "contacto": "428923 / 15-543026 (9 a 13 h)",
   "primera_vez": "2026-11-02",
-  "ultima_vez": "2026-12-07",
-  "estado": "sospecha"
+  "ultima_vez": "2026-12-20"
  },
  {
   "fuente": "La Arena",
@@ -246,7 +243,8 @@
   "texto": "Semipiso, 1 dormitorio, living comedor, cocina, lavadero y cochera.",
   "contacto": "2954-565555",
   "primera_vez": "2026-11-19",
-  "ultima_vez": "2026-12-14"
+  "ultima_vez": "2026-12-14",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -258,7 +256,8 @@
   "texto": "Semipiso, 1 dormitorio con placard, living comedor, cocina y cochera cubierta.",
   "contacto": "2954-565555",
   "primera_vez": "2026-11-19",
-  "ultima_vez": "2026-12-14"
+  "ultima_vez": "2026-12-14",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -330,14 +329,13 @@
   "fuente": "La Arena",
   "anunciante": "Dueño",
   "tipo": "depto",
-  "dorm": null,
+  "dorm": 1,
   "precio": null,
-  "direccion": "A 1 cuadra de la Facultad de Ciencias Económicas",
-  "texto": "Depto ideal estudiante.",
+  "direccion": "25 de Mayo y San Martín",
+  "texto": "Depto ideal estudiante. El 20/12 sale como: Dueña, excelente ubicación, 25 de Mayo y San Martín, depto., cocina, baño, living, habitación",
   "contacto": "2954-550446",
-  "estado": "sospecha",
   "primera_vez": "2026-11-19",
-  "ultima_vez": "2026-11-20"
+  "ultima_vez": "2026-12-20"
  },
  {
   "fuente": "La Arena",
@@ -442,8 +440,7 @@
   "texto": "1 dormitorio, cocina comedor, baño y balcón, con ascensor.",
   "contacto": "2954-326676",
   "primera_vez": "2026-11-07",
-  "ultima_vez": "2026-12-11",
-  "estado": "sospecha"
+  "ultima_vez": "2026-12-20"
  },
  {
   "fuente": "La Arena",
@@ -494,9 +491,8 @@
   "direccion": "Sobre Pío XII",
   "texto": "1 dormitorio. $540.000.",
   "contacto": "2954 15474874",
-  "estado": "sospecha",
   "primera_vez": "2026-11-13",
-  "ultima_vez": "2026-11-14"
+  "ultima_vez": "2026-12-20"
  },
  {
   "fuente": "La Arena",
@@ -534,9 +530,8 @@
   "direccion": "Pasteur al 1000",
   "texto": "Dúplex: living comedor, cocina, 2 dormitorios. $550.000.",
   "contacto": "2954-666030",
-  "estado": "sospecha",
   "primera_vez": "2026-11-13",
-  "ultima_vez": "2026-11-14"
+  "ultima_vez": "2026-12-20"
  },
  {
   "fuente": "La Arena",
@@ -693,7 +688,8 @@
   "texto": "2 dormitorios, 1 baño, estar, cocina comedor con amoblamiento, patio.",
   "contacto": "2954-554340",
   "primera_vez": "2026-12-11",
-  "ultima_vez": "2026-12-14"
+  "ultima_vez": "2026-12-14",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -705,7 +701,8 @@
   "texto": "2 dormitorios, living comedor, cocina, garage, patio grande.",
   "contacto": "2954-364947",
   "primera_vez": "2026-12-11",
-  "ultima_vez": "2026-12-14"
+  "ultima_vez": "2026-12-14",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -758,6 +755,59 @@
   "texto": "Dúplex: living, comedor, cocina, 2 dormitorios, 2 baños, terraza, cochera. Sin mascotas.",
   "contacto": "02954-15660755",
   "primera_vez": "2026-12-11",
-  "ultima_vez": "2026-12-14"
+  "ultima_vez": "2026-12-14",
+  "estado": "sospecha"
+ },
+ {
+  "fuente": "La Arena",
+  "primera_vez": "2026-12-20",
+  "ultima_vez": "2026-12-20",
+  "anunciante": "Dueño",
+  "tipo": "depto",
+  "dorm": 1,
+  "precio": null,
+  "precio_nota": null,
+  "direccion": "Constituyentes 2100",
+  "texto": "Cocina, comedor, dormitorio, baño, entrada para auto, sin mascotas",
+  "contacto": "2954-375429"
+ },
+ {
+  "fuente": "La Arena",
+  "primera_vez": "2026-12-20",
+  "ultima_vez": "2026-12-20",
+  "anunciante": "GH Inmobiliaria",
+  "tipo": "depto",
+  "dorm": 1,
+  "precio": 500000,
+  "precio_nota": null,
+  "direccion": "Sobre Ameghino",
+  "texto": "1 dormitorio, baño, cocina-comedor",
+  "contacto": "15474874 / 154436400"
+ },
+ {
+  "fuente": "La Arena",
+  "primera_vez": "2026-12-20",
+  "ultima_vez": "2026-12-20",
+  "anunciante": "GH Inmobiliaria",
+  "tipo": "depto",
+  "dorm": 1,
+  "precio": 500000,
+  "precio_nota": null,
+  "direccion": "Emilio Zola y José Ingenieros",
+  "texto": "Departamento interno, 1 dormitorio, baño, cocina-comedor, patio y entrada para auto",
+  "contacto": "2954 15474874"
+ },
+ {
+  "fuente": "La Arena",
+  "primera_vez": "2026-12-20",
+  "ultima_vez": "2026-12-20",
+  "anunciante": "Particular",
+  "tipo": "depto",
+  "dorm": 1,
+  "precio": 650000,
+  "precio_nota": "+ expensas + impuestos municipales",
+  "direccion": "Microcentro",
+  "texto": "Cocina, comedor, baño, dormitorio con placard y balcón a la calle",
+  "contacto": "2954 600670"
  }
 ]

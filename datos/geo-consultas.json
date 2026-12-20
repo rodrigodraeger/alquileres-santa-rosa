@@ -1256,9 +1256,6 @@
  "Dg70UTkhJtz": {
   "a": "Delfín Gallo 1070"
  },
- "web-ascheribienesraices-13": {
-  "a": "Santa Cruz 526"
- },
  "mp1811847696683681": {
   "p": "Villa Elvina, Santa Rosa"
  },
@@ -1270,5 +1267,110 @@
    "Salta",
    "Santa Cruz"
   ]
+ },
+ "mp1164248169582389": {
+  "p": "Toay"
+ },
+ "Dg9-o6WAKcU": {
+  "a": "Santa Cruz 526"
+ },
+ "DhJQ2wBk-8M": {
+  "a": "Pueyrredón 329"
+ },
+ "DhDZZ37gGK0": {
+  "a": "Alem 354"
+ },
+ "DhA5X-YoOLg": {
+  "a": "Villegas 260"
+ },
+ "Dg-qOeNiWXi": {
+  "p": "Río Atuel, Santa Rosa"
+ },
+ "DhIQFavlJ7x": {
+  "a": "Padre Buodo 126"
+ },
+ "DhEK1MglGDF": {
+  "a": "Toscano 500"
+ },
+ "DhEIgwqFTur": {
+  "a": "Centeno 320"
+ },
+ "DhGSPDwo6_t": {
+  "a": "Brasil 1421"
+ },
+ "Dg-kRqtowK_": {
+  "a": "Avenida San Martín 380"
+ },
+ "Dg8OHQVI4yn": {
+  "a": "25 de Mayo 65"
+ },
+ "DhF3Z1ppCtH": {
+  "x": [
+   "Lher",
+   "Vendramini"
+  ]
+ },
+ "DhDSiQwnswK": {
+  "x": [
+   "Aconcagua",
+   "Giachino"
+  ]
+ },
+ "DhDPMARnlaD": {
+  "x": [
+   "Pavón",
+   "Yapeyú"
+  ]
+ },
+ "DhA5RvZEdMi": {
+  "x": [
+   "Harris",
+   "Grassi"
+  ]
+ },
+ "Dg-iyGOEbvP": {
+  "x": [
+   "Alvear",
+   "Urquiza"
+  ]
+ },
+ "Dg-hVcokaK3": {
+  "x": [
+   "Alvear",
+   "Urquiza"
+  ]
+ },
+ "DhGnYFCCtgd": {
+  "a": "General Pico 260"
+ },
+ "DhBZO2zli8I": {
+  "a": "Mariano Rosas 180"
+ },
+ "DhGB7ClEdEr": {
+  "a": "Comisario Valerga 829"
+ },
+ "Dg-V4jZlU8Z": {
+  "a": "Pío XII 428"
+ },
+ "DhBl9mRFRAi": {
+  "a": "Tomás Mason 148"
+ },
+ "la58": {
+  "a": "Constituyentes 2100"
+ },
+ "la60": {
+  "x": [
+   "Emilio Zola",
+   "José Ingenieros"
+  ]
+ },
+ "la25": {
+  "x": [
+   "25 de Mayo",
+   "San Martín"
+  ]
+ },
+ "mp1787915645832550": {
+  "p": "Toay"
  }
 }
