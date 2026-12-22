@@ -2196,5 +2196,84 @@
   "tipo": "esquina",
   "nombre": "25 de Mayo y San Martín",
   "precision": "esquina"
- }
+ },
+ "{\"a\":\"Sarmiento 267, Toay\"}": {
+  "lat": -36.6771889,
+  "lon": -64.3784517,
+  "tipo": "place",
+  "nombre": "267, Sarmiento, Profesionales, ARA General Belgrano, Toay, Municipio de Toay, Departamento Toay, La Pampa, 6303, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Brasil 1122\"}": {
+  "lat": -36.6292507,
+  "lon": -64.2984523,
+  "tipo": "place",
+  "nombre": "1122, Brasil, Villa Santillán Oeste, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Pampa 154\"}": {
+  "lat": -36.6146354,
+  "lon": -64.2793099,
+  "tipo": "place",
+  "nombre": "154, Pampa, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Santiago Marzo Este 164\"}": {
+  "lat": -36.6133898,
+  "lon": -64.2697018,
+  "tipo": "amenity",
+  "nombre": "Pampa24, Colectora Santiago Marzo Este, Procrear, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Tucumán 246\"}": {
+  "lat": -36.6137058,
+  "lon": -64.2780778,
+  "tipo": "place",
+  "nombre": "246, Tucumán, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Padre Buodo 44\"}": {
+  "lat": -36.6221544,
+  "lon": -64.2785513,
+  "tipo": "primary",
+  "nombre": "Padre Buodo, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Santiago Álvarez 2074\"}": {
+  "lat": -36.6455992,
+  "lon": -64.2866814,
+  "tipo": "residential",
+  "nombre": "Santiago Álvarez, Sur, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Joaquín Ferro 766\"}": {
+  "lat": -36.6097297,
+  "lon": -64.2884668,
+  "tipo": "place",
+  "nombre": "766, Joaquín Ferro, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"p\":\"Villa del Busto\"}": {
+  "lat": -36.6094765,
+  "lon": -64.2856577,
+  "tipo": "suburb",
+  "nombre": "Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "barrio"
+ },
+ "{\"a\":\"Pasaje Real 86\"}": null,
+ "{\"a\":\"Liberato Rosas\"}": {
+  "lat": -36.6368469,
+  "lon": -64.2687659,
+  "tipo": "tertiary",
+  "nombre": "Liberato Rosas, Plan Vial, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"p\":\"Plan 5000\"}": {
+  "lat": -36.6388045,
+  "lon": -64.2675645,
+  "tipo": "suburb",
+  "nombre": "Plan Vial, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "barrio"
+ },
+ "{\"a\":\"Lorusso 629\"}": null
 }

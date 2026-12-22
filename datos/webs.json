@@ -124,14 +124,16 @@
  "dominguezdai": {
   "nombre": "Daiana Domínguez Negocios Inmobiliarios",
   "web": "https://www.ddnegociosinmobiliarios.com/",
-  "listado_alquiler": null,
+  "listado_alquiler": "https://www.ddnegociosinmobiliarios.com/Alquiler",
   "portal": null,
   "alquileres_vistos": null,
   "direcciones": [
    "Unanue 906 esq. Alberdi (local, $300.000)",
    "Tupac Amaru 115 (casa quinta, $1.600.000)"
   ],
-  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (San Martín 390). Las categorías siguen el patrón /inicio/cat/sale/<tipo>; no se encontró la URL de la categoría de alquiler. Los avisos de alquiler indexados tienen la forma /index.php/Inicio/propiedad/<id>/Alquiler_..."
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (San Martín 390). Las categorías siguen el patrón /inicio/cat/sale/<tipo>; no se encontró la URL de la categoría de alquiler. Los avisos de alquiler indexados tienen la forma /index.php/Inicio/propiedad/<id>/Alquiler_...",
+  "cruce": "parcial",
+  "nota_cruce": "Tokko. Listado de alquileres completo a la vista; la ficha puede traer un precio viejo en la descripción. (revisado 21/12/2026)"
  },
  "echeveste.inmobiliaria": {
   "nombre": "Echeveste Inmobiliaria",
