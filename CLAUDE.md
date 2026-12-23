@@ -33,7 +33,7 @@ Si algo marcado `retirado` vuelve a aparecer en la web o en Instagram como dispo
 
 ## Cuentas nuevas en prueba
 
-`datos/cuentas-nuevas.txt` tiene cuentas de Instagram de matriculados del padrón del Colegio de Martilleros que todavía no se revisaron (cuenta, localidad, grado de seguridad y web, si apareció). En cada relevamiento, además de `datos/cuentas.txt`, se abren **hasta 15** de esa lista, de arriba hacia abajo y con pausas entre perfil y perfil:
+`datos/cuentas-nuevas.txt` tiene cuentas de Instagram de matriculados del padrón del Colegio de Martilleros que todavía no se revisaron (cuenta, localidad, grado de seguridad y web, si apareció). A partir del 24 de diciembre de 2026 (antes corre la limpieza de seguidores en el mismo usuario de Instagram), en cada relevamiento, además de `datos/cuentas.txt`, se abren **hasta 15** de esa lista, de arriba hacia abajo y con pausas entre perfil y perfil:
 
 - si la cuenta es de la firma y publica alquileres en Santa Rosa o Toay, se cargan los avisos, pasa a `datos/cuentas.txt` y se suma su entrada en `webs.json`;
 - si no publica alquileres, es de otra firma o es una cuenta personal, se borra de `cuentas-nuevas.txt` y se anota en `datos/cuentas-descartadas.txt` con el motivo en pocas palabras;
