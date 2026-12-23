@@ -31,6 +31,14 @@ Cada vez que se actualiza el mapa se revisan **todas** estas fuentes, no solo lo
 
 Si algo marcado `retirado` vuelve a aparecer en la web o en Instagram como disponible, se le saca el `"web":"no_figura"` y `armar.js` lo devuelve al mapa.
 
+## Cuentas nuevas en prueba
+
+`datos/cuentas-nuevas.txt` tiene cuentas de Instagram de matriculados del padrón del Colegio de Martilleros que todavía no se revisaron (cuenta, localidad, grado de seguridad y web, si apareció). En cada relevamiento, además de `datos/cuentas.txt`, se abren **hasta 15** de esa lista, de arriba hacia abajo y con pausas entre perfil y perfil:
+
+- si la cuenta es de la firma y publica alquileres en Santa Rosa o Toay, se cargan los avisos, pasa a `datos/cuentas.txt` y se suma su entrada en `webs.json`;
+- si no publica alquileres, es de otra firma o es una cuenta personal, se borra de `cuentas-nuevas.txt` y se anota en `datos/cuentas-descartadas.txt` con el motivo en pocas palabras;
+- si Instagram pide frenar o muestra un aviso de actividad inusual, se corta la revisión de cuentas nuevas y queda para el día siguiente.
+
 ## Datos
 
 - `datos/ig-AAAA-MM-DD.jsonl`: un aviso por línea (`cuenta`, `sc`, `fecha`, `tipo`, `dorm`, `precio`, `precio_nota`, `direccion`, `estado`, `detalle`, `contacto`, opcionales `origen`, `web`, `excluir`).
