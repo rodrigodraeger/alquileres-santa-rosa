@@ -2297,5 +2297,167 @@
   "tipo": "residential",
   "nombre": "Tupungato, San Cayetano, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
   "precision": "calle"
+ },
+ "{\"a\":\"Urquiza 545\"}": {
+  "lat": -36.6225234,
+  "lon": -64.2821063,
+  "tipo": "place",
+  "nombre": "545, Urquiza, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Zola 382\"}": {
+  "lat": -36.6313093,
+  "lon": -64.2819486,
+  "tipo": "place",
+  "nombre": "382, Emilio Zola, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Oliver 668\"}": {
+  "lat": -36.6221112,
+  "lon": -64.2826483,
+  "tipo": "place",
+  "nombre": "668, Oliver, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"O'Higgins 154\"}": {
+  "lat": -36.6241849,
+  "lon": -64.2892703,
+  "tipo": "place",
+  "nombre": "154, O'Higgins, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Blanco Encalada\",\"El Corralero\"]}": null,
+ "{\"x\":[\"Tierra del Fuego\",\"Ferro\"]}": {
+  "lat": -36.6076288,
+  "lon": -64.2885062,
+  "tipo": "esquina",
+  "nombre": "Tierra del Fuego y Ferro",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Andrada 116\"}": {
+  "lat": -36.6321182,
+  "lon": -64.2799962,
+  "tipo": "place",
+  "nombre": "116, Clemente José Andrada, Congreso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Juan B. Justo 594\"}": {
+  "lat": -36.622066,
+  "lon": -64.2923143,
+  "tipo": "highway",
+  "nombre": "Juan B. Justo & Pellegrini, Juan Bautista Justo, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"El Fortín 143\"}": {
+  "lat": -36.6177436,
+  "lon": -64.3002629,
+  "tipo": "residential",
+  "nombre": "El Fortín, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Misiones 78\"}": {
+  "lat": -36.6062175,
+  "lon": -64.2829482,
+  "tipo": "place",
+  "nombre": "78, Misiones, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Santa Fe 520\"}": {
+  "lat": -36.615415,
+  "lon": -64.2800308,
+  "tipo": "place",
+  "nombre": "520, Santa Fe, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Rey 860\"}": {
+  "lat": -36.6087071,
+  "lon": -64.275763,
+  "tipo": "place",
+  "nombre": "860, Onofre Rey, Villa Alonso Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Avellaneda 278\"}": {
+  "lat": -36.6195629,
+  "lon": -64.2912802,
+  "tipo": "place",
+  "nombre": "278, Avellaneda, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"p\":\"Churrinche, Santa Rosa\"}": {
+  "lat": -36.6313152,
+  "lon": -64.2732341,
+  "tipo": "living_street",
+  "nombre": "Churrinche, Congreso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "barrio"
+ },
+ "{\"a\":\"Pueyrredón 75\"}": {
+  "lat": -36.6166851,
+  "lon": -64.2803672,
+  "tipo": "place",
+  "nombre": "75, Pueyrredón, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Edison\",\"Zola\"]}": {
+  "lat": -36.6330341,
+  "lon": -64.2839016,
+  "tipo": "esquina",
+  "nombre": "Edison y Zola",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Schmidt\",\"Palacios\"]}": {
+  "lat": -36.6256521,
+  "lon": -64.2591492,
+  "tipo": "esquina",
+  "nombre": "Schmidt y Palacios",
+  "precision": "esquina"
+ },
+ "{\"a\":\"25 de Mayo 345\"}": {
+  "lat": -36.6203499,
+  "lon": -64.2885612,
+  "tipo": "place",
+  "nombre": "345, 25 de Mayo, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Villegas 283\"}": {
+  "lat": -36.6196715,
+  "lon": -64.2949599,
+  "tipo": "building",
+  "nombre": "283, Villegas, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Plumerillo\",\"Luro\"]}": {
+  "lat": -36.6273941,
+  "lon": -64.281294,
+  "tipo": "esquina",
+  "nombre": "Plumerillo y Luro",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Valerga\"}": {
+  "lat": -36.6373725,
+  "lon": -64.2897593,
+  "tipo": "residential",
+  "nombre": "Comisario Valerga, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Pampa\"}": {
+  "lat": -36.6438458,
+  "lon": -64.2844348,
+  "tipo": "neighbourhood",
+  "nombre": "Pampa, Fonavi & Pampa, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Sfondrini\"}": {
+  "lat": -36.618303,
+  "lon": -64.2681703,
+  "tipo": "residential",
+  "nombre": "Carlos Sfondrini, Villa Alonso Este, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"p\":\"Villa Santillán, Santa Rosa\"}": {
+  "lat": -36.6338978,
+  "lon": -64.2914923,
+  "tipo": "suburb",
+  "nombre": "Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "barrio"
  }
 }

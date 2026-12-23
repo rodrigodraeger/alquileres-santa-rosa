@@ -485,5 +485,38 @@
   "alquileres_vistos": null,
   "direcciones": [],
   "nota": "Onofre Rey 824. El perfil de Instagram no tiene enlace a web. Sumada el 14/12/2026"
+ },
+ "boulenaz_bienes_raices": {
+  "nombre": "Guillermo A. Boulenaz Bienes Raíces",
+  "web": "https://boulenazbienesraices.com.ar/",
+  "listado_alquiler": "https://boulenazbienesraices.com.ar/",
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "La portada muestra los destacados, con alquileres y ventas.",
+  "cruce": "parcial",
+  "nota_cruce": "Solo se ven los destacados de la portada. (revisado 23/12/2026)"
+ },
+ "campaninoinmobiliaria": {
+  "nombre": "Campanino Inmobiliaria",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Martín Campanino, col. 819.",
+  "cruce": "no",
+  "nota_cruce": "Sin web. (revisado 23/12/2026)"
+ },
+ "franco_negocios_inmobiliarios": {
+  "nombre": "FRANCO Negocios Inmobiliarios",
+  "web": "https://franconegociosinmobiliarios.com.ar/",
+  "listado_alquiler": "https://franconegociosinmobiliarios.com.ar/?property_status=alquiler",
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Lisandro de la Torre 361.",
+  "cruce": "no",
+  "nota_cruce": "El filtro de alquiler de la web no muestra ningún aviso. (revisado 23/12/2026)"
  }
 }

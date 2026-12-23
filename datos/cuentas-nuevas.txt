@@ -1,12 +1,8 @@
 battistoni.inmobiliaria	Santa Rosa	confirmada	https://inmobiliariabattistoni.com.ar
 clydesbeinottiinmobiliaria	Santa Rosa	confirmada	https://clydesbeinotti.com.ar
 colomboymagliano	Santa Rosa	confirmada	https://colomboymagliano.com.ar
-boulenaz_bienes_raices	Santa Rosa	confirmada	https://boulenazbienesraices.com.ar
 gestionmauriciocalvo	Santa Rosa	confirmada	https://gestiongroup.ar
-campaninoinmobiliaria	Santa Rosa	confirmada
 inmobiliaria.monicaemilio	Santa Rosa	confirmada	https://inmobiliariamonicaemilio.com.ar
-francofiordapropiedades	Santa Rosa	confirmada	https://francofiordapropiedades.com.ar
-franco_negocios_inmobiliarios	Santa Rosa	confirmada	https://franconegociosinmobiliarios.com.ar
 ganaderasalliquelo_sa	Santa Rosa	confirmada	https://ganaderasalliquelo.com
 nicolashus_	Santa Rosa	confirmada	https://nicolashus.com.ar
 leonardolang.inmobiliaria	Santa Rosa	confirmada	https://langcamposypropiedades.com.ar

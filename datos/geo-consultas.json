@@ -1450,5 +1450,104 @@
  },
  "mp784431987536480": {
   "p": "Plan Vial, Santa Rosa"
+ },
+ "DhSihI1m_IU": {
+  "a": "Urquiza 545"
+ },
+ "hist-diaz-zola382": {
+  "a": "Zola 382"
+ },
+ "DhTJ1Yxmp4g": {
+  "a": "Oliver 668"
+ },
+ "DhTHYE2I8yi": {
+  "a": "O'Higgins 154"
+ },
+ "DhS-ltlHVHt": {
+  "x": [
+   "Blanco Encalada",
+   "El Corralero"
+  ]
+ },
+ "hist-chacra-tdf": {
+  "x": [
+   "Tierra del Fuego",
+   "Ferro"
+  ]
+ },
+ "DhS2jO0mnQJ": {
+  "a": "Andrada 116"
+ },
+ "hist-pe-jbj594": {
+  "a": "Juan B. Justo 594"
+ },
+ "hist-pe-donbosco55": {
+  "a": "Don Bosco 55"
+ },
+ "hist-pe-congreso1771": {
+  "a": "Congreso 1771"
+ },
+ "hist-pe-fortin143": {
+  "a": "El Fortín 143"
+ },
+ "hist-pe-misiones78": {
+  "a": "Misiones 78"
+ },
+ "hist-gardon-santafe520": {
+  "a": "Santa Fe 520"
+ },
+ "hist-gardon-rey860": {
+  "a": "Rey 860"
+ },
+ "hist-gardon-avellaneda278": {
+  "a": "Avellaneda 278"
+ },
+ "la63": {
+  "p": "Churrinche, Santa Rosa"
+ },
+ "dest-aimetta-pueyrredon75": {
+  "a": "Pueyrredón 75"
+ },
+ "dest-chacra-edison": {
+  "x": [
+   "Edison",
+   "Zola"
+  ]
+ },
+ "dest-chacra-schmidt": {
+  "x": [
+   "Schmidt",
+   "Palacios"
+  ]
+ },
+ "dest-reale-marquez": {
+  "x": [
+   "Márquez",
+   "Médici"
+  ]
+ },
+ "DhOV5cnGHpI": {
+  "a": "25 de Mayo 345"
+ },
+ "DhN7y3htGVU": {
+  "a": "Villegas 283"
+ },
+ "DhDPyG4lFvi": {
+  "x": [
+   "Plumerillo",
+   "Luro"
+  ]
+ },
+ "DhDQ86Ts0gq": {
+  "a": "Valerga"
+ },
+ "DgnLwU8MJud": {
+  "a": "Pampa"
+ },
+ "web-boulenaz-sfondrini": {
+  "a": "Sfondrini"
+ },
+ "web-boulenaz-santillan": {
+  "p": "Villa Santillán, Santa Rosa"
  }
 }
