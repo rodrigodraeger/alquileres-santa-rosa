@@ -518,5 +518,16 @@
   "nota": "Lisandro de la Torre 361.",
   "cruce": "no",
   "nota_cruce": "El filtro de alquiler de la web no muestra ningún aviso. (revisado 23/12/2026)"
+ },
+ "inmobiliaria.monicaemilio": {
+  "nombre": "Monica Emilio Bienes Raíces",
+  "web": "https://www.inmobiliariamonicaemilio.com.ar/",
+  "listado_alquiler": "https://www.inmobiliariamonicaemilio.com.ar/Alquiler",
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "General Pico 502.",
+  "cruce": "no",
+  "nota_cruce": "La sección de alquiler muestra un solo local, no los departamentos publicados en Instagram. (revisado 23/12/2026)"
  }
 }
