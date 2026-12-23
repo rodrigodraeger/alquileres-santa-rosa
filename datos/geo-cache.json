@@ -2276,5 +2276,26 @@
   "precision": "barrio"
  },
  "{\"a\":\"Lorusso 629\"}": null,
- "{\"x\":[\"Mecca\",\"Territorios Nacionales\"]}": null
+ "{\"x\":[\"Mecca\",\"Territorios Nacionales\"]}": null,
+ "{\"a\":\"Salvador Pérez 144\"}": {
+  "lat": -36.611255,
+  "lon": -64.2791842,
+  "tipo": "place",
+  "nombre": "144, Salvador Pérez, Villa Alonso Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Tierra del Fuego 1056\"}": {
+  "lat": -36.6080833,
+  "lon": -64.2956558,
+  "tipo": "place",
+  "nombre": "1056, Tierra del Fuego, Tomás Mason Norte, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Tupungato 502\"}": {
+  "lat": -36.596798,
+  "lon": -64.2951504,
+  "tipo": "residential",
+  "nombre": "Tupungato, San Cayetano, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ }
 }
