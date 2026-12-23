@@ -2459,5 +2459,33 @@
   "tipo": "suburb",
   "nombre": "Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
   "precision": "barrio"
+ },
+ "{\"x\":[\"General Pico\",\"Escalante\"]}": {
+  "lat": -36.6230711,
+  "lon": -64.2937908,
+  "tipo": "esquina",
+  "nombre": "General Pico y Escalante",
+  "precision": "esquina"
+ },
+ "{\"a\":\"25 de Mayo 655\"}": {
+  "lat": -36.6236601,
+  "lon": -64.2885593,
+  "tipo": "place",
+  "nombre": "655, 25 de Mayo, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Yrigoyen\",\"Moreno\"]}": {
+  "lat": -36.6198506,
+  "lon": -64.2859909,
+  "tipo": "esquina",
+  "nombre": "Yrigoyen y Moreno",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Mitre\",\"Alem\"]}": {
+  "lat": -36.6230703,
+  "lon": -64.2911987,
+  "tipo": "esquina",
+  "nombre": "Mitre y Alem",
+  "precision": "esquina"
  }
 }
