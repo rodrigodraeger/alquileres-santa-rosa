@@ -529,5 +529,108 @@
   "nota": "General Pico 502.",
   "cruce": "no",
   "nota_cruce": "La sección de alquiler muestra un solo local, no los departamentos publicados en Instagram. (revisado 23/12/2026)"
+ },
+ "invierta_inmobiliaria": {
+  "nombre": "Invierta Inmobiliaria",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Su web inviertainmobiliaria.com.ar no responde.",
+  "cruce": "no",
+  "nota_cruce": "No se pudo cruzar porque la web está caída. (revisado 24/12/2026)"
+ },
+ "gestionmauriciocalvo": {
+  "nombre": "Gestión Mauricio Calvo",
+  "web": "https://gestiongroup.ar",
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "La web no muestra un listado de propiedades.",
+  "cruce": "no",
+  "nota_cruce": "La web no tiene listado de alquileres. (revisado 24/12/2026)"
+ },
+ "tierrabuenainmobiliaria": {
+  "nombre": "Tierra Buena Inmobiliaria",
+  "web": "https://tierrabuena.com.ar",
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": 0,
+  "direcciones": [],
+  "nota": "La web muestra ventas; el alquiler de 9 de Julio 98 salió de Instagram.",
+  "cruce": "no",
+  "nota_cruce": "La web no muestra alquileres de vivienda. (revisado 24/12/2026)"
+ },
+ "pspropiedades": {
+  "nombre": "Pablo Segovia Propiedades",
+  "web": "https://ps-propiedades.com.ar",
+  "listado_alquiler": "https://ps-propiedades.com.ar",
+  "portal": null,
+  "alquileres_vistos": 3,
+  "direcciones": [
+   "Complejo Brutt, Villa Alonso",
+   "Moreno esquina Lagos",
+   "Chile casi Ameghino"
+  ],
+  "nota": "Los tres alquileres salieron de la web.",
+  "cruce": "sí",
+  "nota_cruce": "Los avisos cargados son los de la web. (revisado 24/12/2026)"
+ },
+ "masinmobiliaria.lp": {
+  "nombre": "MAS Inmobiliaria",
+  "web": "https://masinmobiliaria.com.ar",
+  "listado_alquiler": "https://masinmobiliaria.com.ar",
+  "portal": null,
+  "alquileres_vistos": 11,
+  "direcciones": [
+   "Padre Donatti 2756",
+   "Sergio López, barrio Río Atuel",
+   "La Rioja 315",
+   "Av. Pedro Luro 1880",
+   "Ayala 327",
+   "Raúl B. Díaz 1056",
+   "Selva Sur 1450",
+   "Padre Buodo 326",
+   "La Cuesta del Sur, Toay",
+   "Sarmiento 267, Toay",
+   "Santiago Álvarez 2074"
+  ],
+  "nota": "Falta revisar su Instagram. Sarmiento 267 y Santiago Álvarez 2074 ya estaban cargados por dominguezdai.",
+  "cruce": "sí",
+  "nota_cruce": "Los avisos cargados son los de la web. (revisado 24/12/2026)"
+ },
+ "mariapicoinmobiliaria": {
+  "nombre": "María Pico Inmobiliaria",
+  "web": "https://www.mariapicoinmobiliaria.com.ar",
+  "listado_alquiler": "https://www.mariapicoinmobiliaria.com.ar",
+  "portal": null,
+  "alquileres_vistos": 3,
+  "direcciones": [
+   "Martín Fierro 1080",
+   "Padre Buodo 27",
+   "Rogers 1076"
+  ],
+  "nota": "Falta revisar su Instagram.",
+  "cruce": "sí",
+  "nota_cruce": "Los avisos cargados son los de la web. (revisado 24/12/2026)"
+ },
+ "brusatti_propiedades": {
+  "nombre": "Brusatti Propiedades",
+  "web": "https://www.brusatti.com.ar",
+  "listado_alquiler": "https://www.brusatti.com.ar",
+  "portal": null,
+  "alquileres_vistos": 5,
+  "direcciones": [
+   "Tito Fuertes 1341",
+   "Oliver 309",
+   "Maldonado 1165",
+   "Plumerillo 156",
+   "Juan XXIII 1532"
+  ],
+  "nota": "La web mezcla avisos de años atrás: se cargaron los publicados desde julio de 2026. Falta revisar su Instagram.",
+  "cruce": "sí",
+  "nota_cruce": "Los avisos cargados son los de la web. (revisado 24/12/2026)"
  }
 }

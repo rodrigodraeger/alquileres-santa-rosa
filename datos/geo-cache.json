@@ -2501,5 +2501,135 @@
   "tipo": "primary",
   "nombre": "Padre Buodo, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
   "precision": "calle"
- }
+ },
+ "{\"a\":\"Rivadavia 692\"}": {
+  "lat": -36.6239309,
+  "lon": -64.2874225,
+  "tipo": "place",
+  "nombre": "692, Rivadavia, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Vuelta de Obligado\",\"Paraná\"]}": {
+  "lat": -36.6019786,
+  "lon": -64.29702,
+  "tipo": "esquina",
+  "nombre": "Vuelta de Obligado y Paraná",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Pecho Colorado, Toay\"}": {
+  "lat": -36.6369625,
+  "lon": -64.3592837,
+  "tipo": "unclassified",
+  "nombre": "Pecho Colorado, Toay, Municipio de Toay, Departamento Toay, La Pampa, 6302, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Alvear 665\"}": {
+  "lat": -36.6166833,
+  "lon": -64.2826245,
+  "tipo": "place",
+  "nombre": "665, Alvear, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Moreno\",\"Hilario Lagos\"]}": {
+  "lat": -36.6188014,
+  "lon": -64.2859861,
+  "tipo": "esquina",
+  "nombre": "Moreno y Hilario Lagos",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Chile\",\"Ameghino\"]}": {
+  "lat": -36.6314575,
+  "lon": -64.2952795,
+  "tipo": "esquina",
+  "nombre": "Chile y Ameghino",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Padre Donatti 2756\"}": null,
+ "{\"a\":\"Sergio López\"}": {
+  "lat": -36.640815,
+  "lon": -64.2652242,
+  "tipo": "tertiary",
+  "nombre": "Sergio López, Kirchner, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Avenida Pedro Luro 1880\"}": {
+  "lat": -36.6358014,
+  "lon": -64.2820246,
+  "tipo": "primary",
+  "nombre": "Avenida Pedro Luro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Ayala 327\"}": {
+  "lat": -36.6201907,
+  "lon": -64.3002402,
+  "tipo": "place",
+  "nombre": "327, Ayala, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Raúl B. Díaz 1056\"}": {
+  "lat": -36.6071356,
+  "lon": -64.2897346,
+  "tipo": "place",
+  "nombre": "1056, Raúl B. Díaz, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Selva Sur 1450\"}": {
+  "lat": -36.6392075,
+  "lon": -64.2663666,
+  "tipo": "place",
+  "nombre": "1450, Jorge Selva Sur, Plan Vial, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Padre Buodo 326\"}": {
+  "lat": -36.6221544,
+  "lon": -64.2785513,
+  "tipo": "primary",
+  "nombre": "Padre Buodo, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Rogers 1076\"}": null,
+ "{\"a\":\"Padre Buodo 27\"}": {
+  "lat": -36.6221544,
+  "lon": -64.2785513,
+  "tipo": "primary",
+  "nombre": "Padre Buodo, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Martín Fierro 1080\"}": {
+  "lat": -36.6259853,
+  "lon": -64.2832468,
+  "tipo": "place",
+  "nombre": "1080, Martín Fierro, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Tito Fuertes 1341\"}": {
+  "lat": -36.5861628,
+  "lon": -64.2980032,
+  "tipo": "place",
+  "nombre": "1341, Tito Fuertes, Villa Germinal, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Oliver 309\"}": {
+  "lat": -36.6200101,
+  "lon": -64.2833673,
+  "tipo": "place",
+  "nombre": "309, Oliver, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Maldonado 1165\"}": {
+  "lat": -36.5974019,
+  "lon": -64.2961434,
+  "tipo": "place",
+  "nombre": "1165, Miguel Maldonado, San Cayetano, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Juan XXIII 1532\"}": {
+  "lat": -36.6358125,
+  "lon": -64.2864416,
+  "tipo": "place",
+  "nombre": "1532, Juan XXIII, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Donatti\",\"Farinatti\"]}": null,
+ "{\"x\":[\"Rogers\",\"Newbery\"]}": null
 }

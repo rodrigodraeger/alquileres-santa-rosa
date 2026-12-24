@@ -1,1 +1,12 @@
 francofiordapropiedades	2026-12-23	solo publica ventas; la sección de alquiler de su web está vacía
+colomboymagliano	2026-12-24	consignataria de hacienda, no es inmobiliaria urbana
+ganaderasalliquelo_sa	2026-12-24	consignataria de hacienda, no es inmobiliaria urbana
+saenzvalientebullrich	2026-12-24	consignataria de hacienda, no es inmobiliaria urbana
+rematespernigotti	2026-12-24	remates de maquinaria de Firmat, Santa Fe
+hugoruesgainmobiliaria	2026-12-24	inmobiliaria de Puan, Buenos Aires
+battistoni.inmobiliaria	2026-12-24	solo publica ventas; su web no tiene alquileres
+clydesbeinottiinmobiliaria	2026-12-24	solo alquila locales comerciales; publica ventas
+leonardolang.inmobiliaria	2026-12-24	solo publica ventas
+nicolashus_	2026-12-24	solo publica ventas y campos
+segurarodriguezinmo	2026-12-24	solo publica ventas, la mayoría en otras localidades
+rivera.inmobiliaria	2026-12-24	casi sin publicaciones; su web no tiene alquileres
