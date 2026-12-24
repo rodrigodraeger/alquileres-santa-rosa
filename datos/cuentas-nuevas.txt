@@ -1,54 +1,15 @@
 abel.bienesraices.lp	Santa Rosa	por nombre
 analiaalmeidapropiedades	Santa Rosa	por nombre
 alonsomatias.inmobiliaria	Santa Rosa	por nombre
-alvarez.inmobiliaria1	Santa Rosa	por nombre
-jorgealvarezneg.inmobiliarios	Santa Rosa	por nombre
-sb_negociosinmobiliarios	Santa Rosa	por nombre
-solbeascoecheasi	Santa Rosa	por nombre
-rominabenbenuto_bienesraices	Santa Rosa	por nombre
-julietabernardiinmo	Santa Rosa	por nombre
-branaspropiedades	Santa Rosa	por nombre
-brusatti_propiedades	Santa Rosa	por nombre	https://brusatti.com.ar
-casadocarinainmobiliaria	Santa Rosa	por nombre
 casuccioinmobiliaria	Santa Rosa	por nombre
 visioninmobiliariasurlp	Santa Rosa	por nombre
 astrid.distel_inmobiliaria	Santa Rosa	por nombre
 dominguezpropiedadesinmob	Santa Rosa	por nombre	https://dominguezpropiedades.com.ar
 etcheverry_byn	Santa Rosa	por nombre
-quehueinmobiliaria	Santa Rosa	por nombre
-garciafiorini	Santa Rosa	por nombre
-flekensteininmobiliaria	Santa Rosa	por nombre
-gonzalez.serviciosinmob	Santa Rosa	por nombre
-negocios.inmobiliiariosmgv	Santa Rosa	por nombre
-carinaherleinpropiedades	Santa Rosa	por nombre
-kenfnegociosinmobiliarios	Santa Rosa	por nombre	https://kenfinmobiliaria.com.ar
-mlluchadministracion	Santa Rosa	por nombre
-celestemaciasbienesraices	Santa Rosa	por nombre
-sergiomartininmobiliaria	Santa Rosa	por nombre
-nicomartinez.inmobiliaria	Santa Rosa	por nombre
 inmobiliaria_martini	Santa Rosa	por nombre
 maximendiara	Santa Rosa	por nombre
 masinmobiliaria.lp	Santa Rosa	por nombre	https://masinmobiliaria.com.ar
-tierraspampeanasinmobiliar	Santa Rosa	por nombre	https://tierraspampeanas.com.ar
-vestalyonpropiedades	Santa Rosa	por nombre
 inmobiliariajuliaotinano	Santa Rosa	por nombre
 palmaffacundo	Santa Rosa	por nombre
-peraltaelero	Santa Rosa	por nombre
-impulso_bienesraices	Santa Rosa	por nombre
-mariapicoinmobiliaria	Santa Rosa	por nombre	https://mariapicoinmobiliaria.com.ar
-pinogalant	Santa Rosa	por nombre	https://pinogalant.com.ar
-puentecamposestancias	Santa Rosa	por nombre	https://puentecamposestancias.com.ar
-quaranta.propiedades	Santa Rosa	por nombre
-nicolasromeroinmobiliaria	Santa Rosa	por nombre
-grpropiedades	Santa Rosa	por nombre
-ruffnegociosinmobiliarios	Santa Rosa	por nombre
-lucas_simoni_realestate	Santa Rosa	por nombre
-pablostaudinger	Santa Rosa	por nombre
-inmobiliariasuarezpuente	Santa Rosa	por nombre
-tapienegociosganaderos	Santa Rosa	por nombre
-pampaurbana.lp	Santa Rosa	por nombre	https://pampaurbana.ar
-lauraviola2020	Santa Rosa	por nombre
-weigelinmobiliaria	Santa Rosa	por nombre
-inmobiliaria_dufourc	Toay	por nombre
 inmobiliria.karina	Toay	por nombre
 perloinmobiliaria	Toay	por nombre	https://perloinmobiliaria.com.ar

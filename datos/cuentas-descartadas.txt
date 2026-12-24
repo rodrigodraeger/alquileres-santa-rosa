@@ -10,3 +10,33 @@ leonardolang.inmobiliaria	2026-12-24	solo publica ventas
 nicolashus_	2026-12-24	solo publica ventas y campos
 segurarodriguezinmo	2026-12-24	solo publica ventas, la mayoría en otras localidades
 rivera.inmobiliaria	2026-12-24	casi sin publicaciones; su web no tiene alquileres
+jorgealvarezneg.inmobiliarios	2026-12-24	solo publica ventas
+solbeascoecheasi	2026-12-24	solo publica ventas
+julietabernardiinmo	2026-12-24	solo publica ventas
+branaspropiedades	2026-12-24	sin publicaciones desde octubre de 2026
+casadocarinainmobiliaria	2026-12-24	sin publicaciones desde octubre de 2026
+quehueinmobiliaria	2026-12-24	solo publica ventas, la mayoría en Quehué
+flekensteininmobiliaria	2026-12-24	publica en Ataliva Roca
+gonzalez.serviciosinmob	2026-12-24	solo publica ventas
+negocios.inmobiliiariosmgv	2026-12-24	solo publica ventas
+carinaherleinpropiedades	2026-12-24	sin publicaciones desde octubre de 2026
+kenfnegociosinmobiliarios	2026-12-24	solo publica ventas y desarrollos
+mlluchadministracion	2026-12-24	solo publica ventas
+celestemaciasbienesraices	2026-12-24	una sola publicación desde octubre, de venta
+sergiomartininmobiliaria	2026-12-24	sin avisos de alquiler desde octubre de 2026
+nicomartinez.inmobiliaria	2026-12-24	su único alquiler (Ameghino y España) ya estaba cargado por otra cuenta; faltó leer 7 publicaciones
+tierraspampeanasinmobiliar	2026-12-24	sin publicaciones desde octubre de 2026
+vestalyonpropiedades	2026-12-24	sin publicaciones desde octubre de 2026
+peraltaelero	2026-12-24	sin avisos de alquiler desde octubre de 2026
+impulso_bienesraices	2026-12-24	sin publicaciones desde octubre de 2026
+quaranta.propiedades	2026-12-24	sin publicaciones desde octubre de 2026; teléfonos de Buenos Aires
+nicolasromeroinmobiliaria	2026-12-24	publica desarrollos en pozo, sin alquileres
+ruffnegociosinmobiliarios	2026-12-24	una sola publicación, sin avisos
+pablostaudinger	2026-12-24	solo publica ventas
+inmobiliariasuarezpuente	2026-12-24	publica ventas y un salón en alquiler
+pampaurbana.lp	2026-12-24	solo publica ventas; su web no tiene alquileres de vivienda
+lauraviola2020	2026-12-24	solo publica ventas
+weigelinmobiliaria	2026-12-24	solo publica ventas
+inmobiliaria_dufourc	2026-12-24	dos publicaciones, anteriores a octubre de 2026
+puentecamposestancias	2026-12-24	campos y estancias
+tapienegociosganaderos	2026-12-24	hacienda e inmuebles rurales

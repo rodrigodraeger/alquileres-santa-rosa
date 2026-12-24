@@ -2956,5 +2956,63 @@
   "tipo": "place",
   "nombre": "500, Alvear, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
   "precision": "exacta"
+ },
+ "{\"a\":\"San Juan 803\"}": {
+  "lat": -36.6126391,
+  "lon": -64.2926079,
+  "tipo": "place",
+  "nombre": "803, San Juan, Tomás Mason Sur, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Crispiniano Fernández 615\"}": {
+  "lat": -36.6110981,
+  "lon": -64.2785465,
+  "tipo": "residential",
+  "nombre": "Crispiniano Fernández, Villa Alonso Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Pichihuinca 762\"}": null,
+ "{\"a\":\"Pasaje Inda\"}": {
+  "lat": -36.6335179,
+  "lon": -64.2785738,
+  "tipo": "residential",
+  "nombre": "Pasaje Julián Inda, Colonia Escalante, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Perú 572\"}": {
+  "lat": -36.6283276,
+  "lon": -64.2932967,
+  "tipo": "residential",
+  "nombre": "Perú, Parque Fitte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Leguizamón 1030\"}": {
+  "lat": -36.6287372,
+  "lon": -64.2874454,
+  "tipo": "place",
+  "nombre": "1030, Onésimo Leguizamón, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Cavero 435\"}": {
+  "lat": -36.6395937,
+  "lon": -64.2765122,
+  "tipo": "place",
+  "nombre": "435, A. Cavero, Colonia Escalante, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Pasaje Gatica 144\"}": null,
+ "{\"a\":\"Marcos Molas\"}": {
+  "lat": -36.6102455,
+  "lon": -64.277985,
+  "tipo": "residential",
+  "nombre": "Marcos Molas, Villa Alonso Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Alsina 235\"}": {
+  "lat": -36.6167677,
+  "lon": -64.294261,
+  "tipo": "place",
+  "nombre": "235, Alsina, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
  }
 }

@@ -612,7 +612,7 @@
    "Padre Buodo 27",
    "Rogers 1076"
   ],
-  "nota": "Falta revisar su Instagram.",
+  "nota": " Instagram revisado el 24/12/2026: coincide con la web.",
   "cruce": "sí",
   "nota_cruce": "Los avisos cargados son los de la web. (revisado 24/12/2026)"
  },
@@ -629,8 +629,71 @@
    "Plumerillo 156",
    "Juan XXIII 1532"
   ],
-  "nota": "La web mezcla avisos de años atrás: se cargaron los publicados desde julio de 2026. Falta revisar su Instagram.",
+  "nota": "La web mezcla avisos de años atrás: se cargaron los publicados desde julio de 2026. Instagram revisado el 24/12/2026: coincide con la web.",
   "cruce": "sí",
   "nota_cruce": "Los avisos cargados son los de la web. (revisado 24/12/2026)"
+ },
+ "alvarez.inmobiliaria1": {
+  "nombre": "Álvarez Inmobiliaria (Hernán Eduardo Álvarez)",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 24/12/2026."
+ },
+ "sb_negociosinmobiliarios": {
+  "nombre": "Stefania Bartel Negocios Inmobiliarios",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 24/12/2026."
+ },
+ "rominabenbenuto_bienesraices": {
+  "nombre": "Romina Benbenuto Bienes Raíces",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 24/12/2026."
+ },
+ "garciafiorini": {
+  "nombre": "García Fiorini Negocios Inmobiliarios",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 24/12/2026."
+ },
+ "pinogalant": {
+  "nombre": "Pino Galant Servicios Inmobiliarios",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 24/12/2026. Su web (pinogalant.com.ar) no listaba alquileres ese día."
+ },
+ "grpropiedades": {
+  "nombre": "Gonzalo Rovira Propiedades",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 24/12/2026."
+ },
+ "lucas_simoni_realestate": {
+  "nombre": "Lucas Simoni Inmobiliaria",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 24/12/2026."
  }
 }
