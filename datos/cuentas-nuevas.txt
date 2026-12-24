@@ -3,7 +3,6 @@ analiaalmeidapropiedades	Santa Rosa	por nombre
 alonsomatias.inmobiliaria	Santa Rosa	por nombre
 alvarez.inmobiliaria1	Santa Rosa	por nombre
 jorgealvarezneg.inmobiliarios	Santa Rosa	por nombre
-inmobiliariaarpigiani	Santa Rosa	por nombre
 sb_negociosinmobiliarios	Santa Rosa	por nombre
 solbeascoecheasi	Santa Rosa	por nombre
 rominabenbenuto_bienesraices	Santa Rosa	por nombre
@@ -13,20 +12,17 @@ brusatti_propiedades	Santa Rosa	por nombre	https://brusatti.com.ar
 casadocarinainmobiliaria	Santa Rosa	por nombre
 casuccioinmobiliaria	Santa Rosa	por nombre
 visioninmobiliariasurlp	Santa Rosa	por nombre
-cumobienesraices	Santa Rosa	por nombre
 astrid.distel_inmobiliaria	Santa Rosa	por nombre
 dominguezpropiedadesinmob	Santa Rosa	por nombre	https://dominguezpropiedades.com.ar
 etcheverry_byn	Santa Rosa	por nombre
 quehueinmobiliaria	Santa Rosa	por nombre
 garciafiorini	Santa Rosa	por nombre
 flekensteininmobiliaria	Santa Rosa	por nombre
-gallegocazauxnegocios	Santa Rosa	por nombre
 gonzalez.serviciosinmob	Santa Rosa	por nombre
 negocios.inmobiliiariosmgv	Santa Rosa	por nombre
 carinaherleinpropiedades	Santa Rosa	por nombre
 kenfnegociosinmobiliarios	Santa Rosa	por nombre	https://kenfinmobiliaria.com.ar
 mlluchadministracion	Santa Rosa	por nombre
-lorda.inmobiliaria	Santa Rosa	por nombre	https://inmobiliarialorda.com
 celestemaciasbienesraices	Santa Rosa	por nombre
 sergiomartininmobiliaria	Santa Rosa	por nombre
 nicomartinez.inmobiliaria	Santa Rosa	por nombre
