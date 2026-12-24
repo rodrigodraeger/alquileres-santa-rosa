@@ -105,15 +105,17 @@
 <body>
 <header class="barra">
   <h1>Alquileres en Santa Rosa</h1>
-  <p>Relevado el __FECHA__ en 41 cuentas de Instagram de inmobiliarias, los clasificados de La Arena y Marketplace de Facebook. Publicaciones desde el 15 de septiembre.</p>
+  <p>Relevado el __FECHA__ en 54 cuentas de Instagram de inmobiliarias, los clasificados de La Arena y Marketplace de Facebook. Publicaciones desde el 15 de septiembre.</p>
 </header>
 <main class="app">
   <section class="panel">
     <div class="filtros">
       <div class="grupo"><span>Dormitorios</span>
+        <label class="op"><input type="checkbox" name="dorm" value="3" checked>3 o más</label>
         <label class="op"><input type="checkbox" name="dorm" value="2" checked>2</label>
         <label class="op"><input type="checkbox" name="dorm" value="1" checked>1</label>
-        <label class="op"><input type="checkbox" name="dorm" value="x">Sin dato</label>
+        <label class="op"><input type="checkbox" name="dorm" value="0" checked>Monoambiente</label>
+        <label class="op"><input type="checkbox" name="dorm" value="x" checked>Sin dato</label>
       </div>
       <div class="grupo"><span>Tipo</span>
         <label class="op"><input type="checkbox" name="tipo" value="Depto" checked>Depto</label>
@@ -183,6 +185,8 @@ leyenda.onAdd = () => {
   const d = L.DomUtil.create('div', 'leyenda');
   d.innerHTML = `<div><span class="pin d2">2D</span>2 dormitorios</div>
     <div><span class="pin d1">1D</span>1 dormitorio</div>
+    <div><span class="pin dx">M</span>monoambiente</div>
+    <div><span class="pin dx">3D</span>3 o más; ? sin dato</div>
     <div><span class="pin d1 arena">LA</span>borde de rayas: La Arena</div>
     <div><span class="pin d1 mp">MP</span>borde de puntos: Marketplace</div>`;
   return d;
@@ -192,7 +196,7 @@ leyenda.addTo(mapa);
 const capa = L.layerGroup().addTo(mapa);
 const marcadores = {};
 
-function etiquetaDorm(f) { return f.dorm ? `${f.dorm}D` : '?D'; }
+function etiquetaDorm(f) { return f.dorm == null ? '?D' : f.dorm === 0 ? 'Mono' : `${f.dorm}D`; }
 
 function popup(f) {
   const m = monto(f);
@@ -201,7 +205,7 @@ function popup(f) {
     <h3>${f.precio ? pesos(f.precio) : 'Sin precio publicado'}</h3>
     ${f.precio_nota ? `<p>${esc(f.precio_nota)}</p>` : ''}
     ${f.total && f.gastos ? `<p><strong>Total aprox.: ${pesos(f.total)}</strong></p>` : ''}
-    <p>${f.dorm ? f.dorm + ' dormitorio' + (f.dorm > 1 ? 's' : '') : 'Dormitorios sin dato'}, ${esc(f.tipo)}</p>
+    <p>${f.dorm == null ? 'Dormitorios sin dato' : f.dorm === 0 ? 'Monoambiente' : f.dorm + ' dormitorio' + (f.dorm > 1 ? 's' : '')}, ${esc(f.tipo)}</p>
     <p>${esc(f.direccion || 'Sin dirección')}${f.localidad === 'Toay' ? ' (Toay)' : ''}</p>
     ${f.detalle ? `<p>${esc(f.detalle)}</p>` : ''}
     ${f.sospecha ? `<p><strong>Sospecha de alquilado:</strong> ${esc(f.sospecha)}.</p>` : ''}
@@ -216,7 +220,7 @@ function pasa(f) {
   const dorms = [...document.querySelectorAll('[name=dorm]:checked')].map(i => i.value);
   const tipos = [...document.querySelectorAll('[name=tipo]:checked')].map(i => i.value);
   const fuentes = [...document.querySelectorAll('[name=fuente]:checked')].map(i => i.value);
-  if (!dorms.includes(f.dorm ? String(f.dorm) : 'x')) return false;
+  if (!dorms.includes(f.dorm == null ? 'x' : String(Math.min(f.dorm, 3)))) return false;
   if (!tipos.includes(f.tipo)) return false;
   if (!fuentes.includes(f.fuente)) return false;
   if (f.localidad === 'Toay' && !$('#verToay').checked) return false;
@@ -260,7 +264,7 @@ function dibujar() {
     const m = monto(f);
     const txt = `${f.fuente === 'La Arena' ? 'LA ' : f.fuente === 'Marketplace' ? 'MP ' : ''}${etiquetaDorm(f)} ${m ? corto(m) : 's/p'}`;
     const cls = `pin ${claseDorm(f)}${f.fuente === 'La Arena' ? ' arena' : f.fuente === 'Marketplace' ? ' mp' : ''}${f.precision === 'barrio' ? ' aprox' : ''}`;
-    const chico = f.dorm || '?';
+    const chico = f.dorm == null ? '?' : f.dorm || 'M';
     const mk = L.marker([f.lat, f.lon], { icon: L.divIcon({ html: `<div class="${cls}"><span class="largo">${txt}</span><span class="corto">${chico}</span></div>`, iconSize: [0, 0] }), riseOnHover: true })
       .bindPopup(() => popup(f), { maxWidth: 300 });
     mk.on('click', () => seleccionar(f.id, true));
@@ -278,7 +282,7 @@ function dibujar() {
     return `<div class="fila" data-id="${esc(f.id)}">
       ${f.foto ? `<img src="${esc(f.foto)}" alt="" loading="lazy">` : `<div class="sinfoto">${f.fuente === 'La Arena' ? 'Aviso de diario' : 'Sin foto'}</div>`}
       <div>
-        <div><span class="etq ${f.dorm === 2 ? 'd2' : f.dorm === 1 ? 'd1' : ''}">${f.dorm ? f.dorm + ' dorm.' : 'Dorm. s/d'}</span><span class="etq">${esc(f.tipo)}</span>${f.lat == null ? '<span class="etq">Sin mapa</span>' : ''}${f.sospecha ? '<span class="etq">Sospecha de alquilado</span>' : ''}</div>
+        <div><span class="etq ${f.dorm === 2 ? 'd2' : f.dorm === 1 ? 'd1' : ''}">${f.dorm == null ? 'Dorm. s/d' : f.dorm === 0 ? 'Monoambiente' : f.dorm + ' dorm.'}</span><span class="etq">${esc(f.tipo)}</span>${f.lat == null ? '<span class="etq">Sin mapa</span>' : ''}${f.sospecha ? '<span class="etq">Sospecha de alquilado</span>' : ''}</div>
         <div class="precio">${m ? pesos(m) : 'Sin precio'}</div>
         ${extra ? `<div class="total">${extra}</div>` : ''}
         <div class="dir">${esc(f.direccion || 'Sin dirección')}${f.localidad === 'Toay' ? ', Toay' : ''}</div>

@@ -2,6 +2,8 @@
 
 Mapa de alquileres de Santa Rosa y Toay armado con lo que publican las inmobiliarias en Instagram y los clasificados de La Arena. La página es `alquileres.html`; se arma con `node datos/armar.js`.
 
+De Instagram y de las webs se cargan todos los alquileres mensuales de vivienda, de monoambiente a 3 dormitorios o más (`dorm: 0` es monoambiente, `null` es sin dato). El recorte a 1 y 2 dormitorios vale solo para Marketplace.
+
 ## Relevamiento: hacerlo completo cada vez
 
 Cada vez que se actualiza el mapa se revisan **todas** estas fuentes, no solo los posteos nuevos:

@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 
 const DIR = __dirname;
-const FECHA = '2026-12-23';
+const FECHA = '2026-12-24';
 const PLAZA = { lat: -36.62030, lon: -64.29060 }; // Plaza San Martín
 
 const leer = f => fs.readFileSync(path.join(DIR, f), 'utf8');
@@ -170,7 +170,7 @@ const html = leer('plantilla.html')
   .replace('/*DATOS*/[]', JSON.stringify(disponibles))
   .replace('/*ALQUILADOS*/[]', JSON.stringify(registro))
   .replace('/*PLAZA*/{}', JSON.stringify(PLAZA))
-  .replace(/__FECHA__/g, '23 de diciembre de 2026');
+  .replace(/__FECHA__/g, '24 de diciembre de 2026');
 fs.writeFileSync(path.join(DIR, '..', 'alquileres.html'), html);
 
 const n = disponibles.length, ubic = disponibles.filter(f => f.lat).length;
