@@ -704,5 +704,19 @@
   "publicado": null,
   "primera_vez": "2026-12-22",
   "ultima_vez": "2026-12-23"
+ },
+ {
+  "id": "1511756824343529",
+  "anunciante": "Particular",
+  "tipo": "depto",
+  "dorm": 1,
+  "precio": null,
+  "precio_nota": "En Marketplace figura \"$630\"",
+  "direccion": null,
+  "detalle": "El aviso solo dice que es un departamento de 1 dormitorio",
+  "contacto": null,
+  "publicado": null,
+  "primera_vez": "2026-12-23",
+  "ultima_vez": "2026-12-23"
  }
 ]

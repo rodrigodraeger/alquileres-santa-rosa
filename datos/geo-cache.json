@@ -2487,5 +2487,19 @@
   "tipo": "esquina",
   "nombre": "Mitre y Alem",
   "precision": "esquina"
+ },
+ "{\"a\":\"España, Toay\"}": {
+  "lat": -36.6676058,
+  "lon": -64.3689816,
+  "tipo": "residential",
+  "nombre": "España, Mattiauda, Aguas Buenas, Toay, Municipio de Toay, Departamento Toay, La Pampa, 6303, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Padre Buodo 174\"}": {
+  "lat": -36.6221544,
+  "lon": -64.2785513,
+  "tipo": "primary",
+  "nombre": "Padre Buodo, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
  }
 }
