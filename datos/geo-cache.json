@@ -2631,5 +2631,19 @@
   "precision": "exacta"
  },
  "{\"x\":[\"Donatti\",\"Farinatti\"]}": null,
- "{\"x\":[\"Rogers\",\"Newbery\"]}": null
+ "{\"x\":[\"Rogers\",\"Newbery\"]}": null,
+ "{\"a\":\"Paraná 596\"}": {
+  "lat": -36.601944,
+  "lon": -64.289582,
+  "tipo": "place",
+  "nombre": "596, Río Paraná, Villa Uhalde, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"La Rioja 746\"}": {
+  "lat": -36.6120171,
+  "lon": -64.2911211,
+  "tipo": "residential",
+  "nombre": "La Rioja, Tomás Mason Sur, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ }
 }
