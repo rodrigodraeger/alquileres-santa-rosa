@@ -525,7 +525,7 @@
   "a": "Emilio Zola 328"
  },
  "DfXrc7Bm-VE": {
-  "a": "Juan B. Justo 208"
+  "a": "Juan Bautista Justo 208"
  },
  "DfTA2Z2DQaL": {
   "a": "Comisario Valerga 567"
@@ -777,7 +777,7 @@
   "a": "Beltrán 1254"
  },
  "Df4suWflcXY": {
-  "a": "San Martín Este 678"
+  "a": "Avenida San Martín 678"
  },
  "Df5c_oTo2D0": {
   "a": "Pampa 164"
@@ -1479,7 +1479,7 @@
   "a": "Andrada 116"
  },
  "hist-pe-jbj594": {
-  "a": "Juan B. Justo 594"
+  "a": "Juan Bautista Justo 594"
  },
  "hist-pe-donbosco55": {
   "a": "Don Bosco 55"
@@ -1851,7 +1851,7 @@
   "a": "Crispiniano Fernández 615"
  },
  "Dg-DIGJkRsO": {
-  "a": "Pichihuinca 762"
+  "a": "Mayor Pichi Huinca 762"
  },
  "Dgd2_M6kYzh": {
   "a": "Pasaje Inda"
@@ -1876,5 +1876,11 @@
  },
  "DfNr28ttLZd": {
   "a": "Alsina 235"
+ },
+ "la40": {
+  "a": "Luis Pasteur 1000"
+ },
+ "hist-marusich-8": {
+  "a": "Mariano Rosas 180"
  }
 }

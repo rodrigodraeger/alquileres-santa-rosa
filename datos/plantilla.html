@@ -99,13 +99,15 @@
     .panel { border-right: 0; }
     .lista, .comparar { overflow: visible; }
     .barra { padding: 10px 16px; }
+    .pop { max-height: calc(55vh - 90px); overflow-y: auto; }
+    #mapa:has(.leaflet-popup) :is(.leyenda, .leaflet-control-zoom) { display: none; }
   }
 </style>
 </head>
 <body>
 <header class="barra">
   <h1>Alquileres en Santa Rosa</h1>
-  <p>Relevado el __FECHA__ en 54 cuentas de Instagram de inmobiliarias, los clasificados de La Arena y Marketplace de Facebook. Publicaciones desde el 15 de septiembre.</p>
+  <p>Relevado el __FECHA__ en 54 cuentas de Instagram de inmobiliarias, los clasificados de La Arena y Marketplace de Facebook, y el __FECHA_WEBS__ en las webs de las inmobiliarias. Publicaciones desde el 15 de septiembre.</p>
 </header>
 <main class="app">
   <section class="panel">
@@ -210,9 +212,9 @@ function popup(f) {
     ${f.detalle ? `<p>${esc(f.detalle)}</p>` : ''}
     ${f.sospecha ? `<p><strong>Sospecha de alquilado:</strong> ${esc(f.sospecha)}.</p>` : ''}
     <p>${esc(f.cuenta)}, ${f.fechaVista ? 'visto por primera vez el' : 'publicado el'} ${fechaTxt(f.fecha)}${f.web === 'figura' ? '<br>Sigue publicado en la web de la inmobiliaria' : ''}${f.contacto && f.contacto !== '[FALTA DATO]' ? `<br>Contacto: ${esc(f.contacto)}` : ''}</p>
-    ${f.precision && f.precision !== 'exacta' ? `<p>Ubicación aproximada (${f.precision === 'esquina' ? 'por esquina' : f.precision === 'calle' ? 'sobre la calle' : 'por barrio'})</p>` : ''}
+    ${f.precision && f.precision !== 'exacta' ? `<p>Ubicación aproximada (${{ ficha: 'según el mapa de su web', altura: 'por la altura de la calle', esquina: 'por esquina', calle: 'sobre la calle', barrio: 'por barrio' }[f.precision]})</p>` : ''}
     ${f.duplicadoDe ? `<p>Es el mismo aviso que publica otra inmobiliaria.</p>` : ''}
-    <p><a href="${esc(f.link)}" target="_blank" rel="noopener">${f.fuente === 'La Arena' ? 'Ver clasificados de La Arena' : f.fuente === 'Marketplace' ? 'Ver aviso en Marketplace' : f.origen ? `Ver perfil (salió en ${f.origen === 'historia' ? 'una historia' : 'una destacada'})` : 'Ver publicación en Instagram'}</a></p>
+    <p><a href="${esc(f.link)}" target="_blank" rel="noopener">${f.fuente === 'La Arena' ? 'Ver clasificados de La Arena' : f.fuente === 'Marketplace' ? 'Ver aviso en Marketplace' : f.origen === 'web' && !f.link.includes('instagram.com') ? 'Ver aviso en la web de la inmobiliaria' : f.origen && f.origen !== 'web' ? `Ver perfil (salió en ${f.origen === 'historia' ? 'una historia' : 'una destacada'})` : 'Ver publicación en Instagram'}</a></p>
   </div>`;
 }
 
@@ -239,15 +241,18 @@ function ordenar(a, b) {
 
 function claseDorm(f) { return f.dorm === 2 ? 'd2' : f.dorm === 1 ? 'd1' : 'dx'; }
 
+// En el teléfono el mapa está arriba de la lista: tocar un pin no baja hasta la fila y tocar una fila sube hasta el mapa
+const angosto = matchMedia('(max-width: 800px)');
 function seleccionar(id, desdeMapa) {
   document.querySelectorAll('.fila.activa').forEach(e => e.classList.remove('activa'));
   document.querySelectorAll('.pin.activo').forEach(e => e.classList.remove('activo'));
   const fila = document.querySelector(`.fila[data-id="${CSS.escape(id)}"]`);
-  if (fila) { fila.classList.add('activa'); if (desdeMapa) fila.scrollIntoView({ block: 'nearest' }); }
+  if (fila) { fila.classList.add('activa'); if (desdeMapa && !angosto.matches) fila.scrollIntoView({ block: 'nearest' }); }
   const mk = marcadores[id];
   if (mk) {
     mk.getElement()?.querySelector('.pin')?.classList.add('activo');
     if (!desdeMapa) mapa.setView(mk.getLatLng(), Math.max(mapa.getZoom(), 16));
+    if (!desdeMapa && angosto.matches) mapa.getContainer().scrollIntoView();
     mk.openPopup();
   }
 }

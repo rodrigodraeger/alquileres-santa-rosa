@@ -34,7 +34,7 @@ nicolasromeroinmobiliaria	2026-12-24	publica desarrollos en pozo, sin alquileres
 ruffnegociosinmobiliarios	2026-12-24	una sola publicación, sin avisos
 pablostaudinger	2026-12-24	solo publica ventas
 inmobiliariasuarezpuente	2026-12-24	publica ventas y un salón en alquiler
-pampaurbana.lp	2026-12-24	solo publica ventas; su web no tiene alquileres de vivienda
+pampaurbana.lp	2026-12-24	en Instagram solo publica ventas; su web tiene un alquiler, ya cargado
 lauraviola2020	2026-12-24	solo publica ventas
 weigelinmobiliaria	2026-12-24	solo publica ventas
 inmobiliaria_dufourc	2026-12-24	dos publicaciones, anteriores a octubre de 2026
