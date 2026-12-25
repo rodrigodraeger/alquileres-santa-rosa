@@ -27,5 +27,12 @@
  "Df5MFCGo6_M": {"lat":-36.631,"lon":-64.3065,"precision":"barrio","nota":"Barrio Butaló sobre Santiago Álvarez"},
  "web-normavilla-chaco": {"lat":-36.614883,"lon":-64.2833266,"precision":"ficha","nota":"Mapa de la web de la inmobiliaria"},
  "web-pampaurbana-peron": {"lat":-36.6462075,"lon":-64.3292925,"precision":"ficha","nota":"Mapa de la web de la inmobiliaria"},
- "DhA0E9eiAUP": {"lat":-36.65408,"lon":-64.332067,"precision":"altura","localidad":"Toay"}
+ "DhA0E9eiAUP": {"lat":-36.65408,"lon":-64.332067,"precision":"altura","localidad":"Toay"},
+ "DfmwL0UITgl": {"lat":-36.6717821,"lon":-64.3770955,"precision":"altura","nota":"25 de Mayo entre Bv. Brown y Sáenz Peña, Toay"},
+ "DfWAlqVoWf0": {"lat":-36.6757149,"lon":-64.3753464,"precision":"altura","nota":"Independencia entre Av. 9 de Julio y Balcarce, Toay"},
+ "DfOWp2SkW90": {"lat":-36.6822869,"lon":-64.3835909,"precision":"esquina","nota":"Tucumán e Independencia, Toay"},
+ "DeM_yZ4mOLL": {"lat":-36.6803817,"lon":-64.3811922,"precision":"altura","nota":"Independencia entre Belgrano y Moreno, Toay"},
+ "DgvZ20FmNlD": {"lat":-36.6773347,"lon":-64.3773786,"precision":"altura","nota":"Independencia entre Mitre y Sarmiento, Toay"},
+ "web-mas-245044": {"lat":-36.6405385,"lon":-64.2775379,"precision":"altura","nota":"Sergio López entre Márquez y Schmidt"},
+ "DhD9Ax4AGWj": {"lat":-36.6102323,"lon":-64.2810597,"precision":"esquina","nota":"Marcos Molas y Av. Spinetto"}
 }
