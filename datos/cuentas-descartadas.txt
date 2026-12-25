@@ -10,7 +10,7 @@ leonardolang.inmobiliaria	2026-12-24	solo publica ventas
 nicolashus_	2026-12-24	solo publica ventas y campos
 segurarodriguezinmo	2026-12-24	solo publica ventas, la mayoría en otras localidades
 rivera.inmobiliaria	2026-12-24	casi sin publicaciones; su web no tiene alquileres
-jorgealvarezneg.inmobiliarios	2026-12-24	solo publica ventas
+jorgealvarezneg.inmobiliarios	2026-12-24	publica en Villa María, Córdoba (homónimo)
 solbeascoecheasi	2026-12-24	solo publica ventas
 julietabernardiinmo	2026-12-24	solo publica ventas
 branaspropiedades	2026-12-24	sin publicaciones desde octubre de 2026
