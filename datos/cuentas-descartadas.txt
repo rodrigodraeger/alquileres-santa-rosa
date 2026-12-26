@@ -40,3 +40,11 @@ weigelinmobiliaria	2026-12-24	solo publica ventas
 inmobiliaria_dufourc	2026-12-24	dos publicaciones, anteriores a octubre de 2026
 puentecamposestancias	2026-12-24	campos y estancias
 tapienegociosganaderos	2026-12-24	hacienda e inmuebles rurales
+analiaalmeidapropiedades	2026-12-26	en Santa Rosa solo publica ventas; sus alquileres son de Colonia Barón
+astrid.distel_inmobiliaria	2026-12-26	publica consejos y lotes de otras localidades
+inmobiliaria_martini	2026-12-26	un solo aviso desde septiembre, un campo
+maximendiara	2026-12-26	cuenta personal; la de la firma es mendiara.negociosinmobiliarios
+masinmobiliaria.lp	2026-12-26	en Instagram no publica avisos; salen de su web, que ya se lee
+palmaffacundo	2026-12-26	solo publica ventas
+inmobiliria.karina	2026-12-26	solo publica ventas
+perloinmobiliaria	2026-12-26	publica ventas y un alquiler por día en Toay

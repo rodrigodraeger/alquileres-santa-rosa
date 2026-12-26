@@ -708,5 +708,77 @@
   "nota": "En Instagram solo publica ventas.",
   "cruce": "sí",
   "nota_cruce": "El listado de alquileres trae un solo aviso. (revisado 25/12/2026)"
+ },
+ "abel.bienesraices.lp": {
+  "nombre": "Abel Bienes Raíces",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 26/12/2026."
+ },
+ "alonsomatias.inmobiliaria": {
+  "nombre": "Alonso Servicios Inmobiliarios",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 26/12/2026."
+ },
+ "casuccioinmobiliaria": {
+  "nombre": "Inmobiliaria Casuccio",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 26/12/2026."
+ },
+ "visioninmobiliariasurlp": {
+  "nombre": "Visión Inmobiliaria Sur",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 26/12/2026. Su web (visioninmo.ar) no listaba alquileres ese día."
+ },
+ "dominguezpropiedadesinmob": {
+  "nombre": "Domínguez Propiedades",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 26/12/2026."
+ },
+ "etcheverry_byn": {
+  "nombre": "Etcheverry Bienes & Negocios",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 26/12/2026."
+ },
+ "inmobiliariajuliaotinano": {
+  "nombre": "Inmobiliaria María Julia Otiñano",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 26/12/2026."
+ },
+ "mendiara.negociosinmobiliarios": {
+  "nombre": "Mendiara Negocios Inmobiliarios",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Avisos cargados desde Instagram el 26/12/2026."
  }
 }

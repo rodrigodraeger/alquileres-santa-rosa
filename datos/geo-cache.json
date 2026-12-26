@@ -3098,5 +3098,89 @@
   "tipo": "esquina",
   "nombre": "Juan XXIII y Ameghino",
   "precision": "esquina"
+ },
+ "{\"a\":\"Enriqueta Schmidt Sur 462\"}": {
+  "lat": -36.6300656,
+  "lon": -64.2593665,
+  "tipo": "place",
+  "nombre": "462, Enriqueta Schmidt Sur, Villa Hilda, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Entre Ríos 144\"}": {
+  "lat": -36.6157161,
+  "lon": -64.2794323,
+  "tipo": "place",
+  "nombre": "144, Entre Ríos, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Mariano Pascual 1021\"}": {
+  "lat": -36.6383041,
+  "lon": -64.2856812,
+  "tipo": "place",
+  "nombre": "1021, Mariano Pascual, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Paul Harris 731\"}": {
+  "lat": -36.6284107,
+  "lon": -64.2731059,
+  "tipo": "place",
+  "nombre": "731, Paul Harris, Bella Vista, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Almirante Brown 1420\"}": {
+  "lat": -36.6036557,
+  "lon": -64.2870754,
+  "tipo": "place",
+  "nombre": "1420, Almirante Brown, Villa Uhalde, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Centeno 145\"}": {
+  "lat": -36.618275,
+  "lon": -64.2989059,
+  "tipo": "place",
+  "nombre": "145, Centeno, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Lope de Vega 257\"}": {
+  "lat": -36.6273866,
+  "lon": -64.2843443,
+  "tipo": "place",
+  "nombre": "257, Lope de Vega, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"O'Higgins\",\"Rivadavia\"]}": {
+  "lat": -36.6241045,
+  "lon": -64.2873124,
+  "tipo": "esquina",
+  "nombre": "O'Higgins y Rivadavia",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Alberdi\",\"Edison\"]}": {
+  "lat": -36.62838,
+  "lon": -64.2895166,
+  "tipo": "esquina",
+  "nombre": "Alberdi y Edison",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Wilde 570\"}": {
+  "lat": -36.6311588,
+  "lon": -64.2855613,
+  "tipo": "place",
+  "nombre": "570, Eduardo Wilde, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Duarte 550\"}": {
+  "lat": -36.608307430168985,
+  "lon": -64.27434982180644,
+  "tipo": "altura",
+  "nombre": "miguel duarte 550",
+  "precision": "altura"
+ },
+ "{\"x\":[\"Perú\",\"Uruguay\"]}": {
+  "lat": -36.6253471,
+  "lon": -64.2929684,
+  "tipo": "esquina",
+  "nombre": "Perú y Uruguay",
+  "precision": "esquina"
  }
 }
