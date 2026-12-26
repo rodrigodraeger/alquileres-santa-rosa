@@ -1,6 +1,7 @@
 // Uso: node armar.js  (junta La Arena + Instagram + Marketplace + geo-cache.json y escribe ../alquileres.html)
 const fs = require('fs');
 const path = require('path');
+const { cerrar } = require('./clave.js');
 
 const DIR = __dirname;
 const FECHA = '2026-12-25';
@@ -172,7 +173,9 @@ const html = leer('plantilla.html')
   .replace('/*PLAZA*/{}', JSON.stringify(PLAZA))
   .replace(/__FECHA__/g, '24 de diciembre de 2026')
   .replace(/__FECHA_WEBS__/g, '25');
-fs.writeFileSync(path.join(DIR, '..', 'alquileres.html'), html);
+fs.writeFileSync(path.join(DIR, '..', 'alquileres.html'), cerrar(html));
+// Copia abierta para probar en esta máquina; .gitignore la deja afuera del repo
+fs.writeFileSync(path.join(DIR, '..', 'sin-clave.html'), html);
 
 const n = disponibles.length, ubic = disponibles.filter(f => f.lat).length;
 console.log(`${n} avisos disponibles, ${ubic} en el mapa, ${n - ubic} sin ubicación, ${disponibles.filter(f => f.foto).length} con foto`);

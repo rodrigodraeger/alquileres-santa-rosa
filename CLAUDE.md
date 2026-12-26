@@ -41,6 +41,14 @@ Si algo marcado `retirado` vuelve a aparecer en la web o en Instagram como dispo
 - si no publica alquileres, es de otra firma o es una cuenta personal, se borra de `cuentas-nuevas.txt` y se anota en `datos/cuentas-descartadas.txt` con el motivo en pocas palabras;
 - si Instagram pide frenar o muestra un aviso de actividad inusual, se corta la revisión de cuentas nuevas y queda para el día siguiente.
 
+## Contraseña
+
+La página publicada pide contraseña para abrir. `armar.js` la escribe cifrada con la parte pública de `datos/clave.json` (función `cerrar` de `datos/clave.js`), así que para actualizar el mapa no hace falta conocer la contraseña ni hay que pedirla, y no va escrita en ningún archivo del repo. La pantalla de entrada es `datos/entrada.html`.
+
+Para probar los cambios, `armar.js` deja además una copia abierta en `sin-clave.html`. No se sube: está en `.gitignore`.
+
+Para cambiarla: `CLAVE='...' node datos/clave.js`, copiar `datos/clave.json` al otro mapa (alquileres y ventas usan la misma, para que no la pida dos veces) y correr `node datos/armar.js` en los dos. `_config.yml` hace que GitHub Pages no sirva `datos/` ni este archivo.
+
 ## Datos
 
 - `datos/ig-AAAA-MM-DD.jsonl`: un aviso por línea (`cuenta`, `sc`, `fecha`, `tipo`, `dorm`, `precio`, `precio_nota`, `direccion`, `estado`, `detalle`, `contacto`, opcionales `origen`, `web`, `excluir`).
