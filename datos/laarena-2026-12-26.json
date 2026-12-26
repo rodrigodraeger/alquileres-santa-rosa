@@ -18,14 +18,13 @@
   "anunciante": "Particular",
   "tipo": "depto",
   "dorm": 1,
-  "precio": 550000,
+  "precio": 530000,
   "direccion": "Villa Santillán oeste",
-  "texto": "Comedor, dormitorio, patio con parrilla. Persona sola o estudiante.",
+  "texto": "Comedor, dormitorio, patio con parrilla. Persona sola o estudiante. Otro con muebles y electrodomésticos a $620.000.",
   "contacto": "2954-618008",
   "primera_vez": "2026-11-29",
-  "ultima_vez": "2026-12-14",
-  "precio_nota": "$550.000 + municipales; con muebles y electrodomésticos $620.000",
-  "estado": "sospecha"
+  "ultima_vez": "2026-12-26",
+  "precio_nota": "+ municipales"
  },
  {
   "fuente": "La Arena",
@@ -64,7 +63,8 @@
   "texto": "Departamento céntrico, 1 dormitorio, planta alta, 45 m². Sin depósito.",
   "contacto": "2954-581865",
   "primera_vez": "2026-11-07",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-23",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -90,7 +90,7 @@
   "texto": "Dormitorio, cocina y baño, para persona sola o pareja sola, sin mascotas.",
   "contacto": "2954 325566",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-26"
  },
  {
   "fuente": "La Arena",
@@ -102,7 +102,7 @@
   "texto": "1 dormitorio con placard, living comedor, cocina, lavadero, patio. Sin mascotas, máximo 2 adultos.",
   "contacto": "2954-575477",
   "primera_vez": "2026-11-29",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-26"
  },
  {
   "fuente": "La Arena",
@@ -114,7 +114,7 @@
   "texto": "1 dormitorio, cocina-comedor, aire acondicionado, terraza, sin mascotas.",
   "contacto": "2954-529495",
   "primera_vez": "2026-11-02",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-26"
  },
  {
   "fuente": "La Arena",
@@ -126,7 +126,7 @@
   "texto": "A estudiantes: 2 ambientes, baño, cocina y patio. El 20/12 sale como: departamento céntrico para estudiantes, 1 dormitorio, living comedor, cocina, baño y patio, Cel. 2954 623499",
   "contacto": "2954-723499",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-26"
  },
  {
   "fuente": "La Arena",
@@ -178,7 +178,8 @@
   "texto": "1 dormitorio, baño, cocina comedor. Solo WhatsApp.",
   "contacto": "2954-625085",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-23",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -190,7 +191,7 @@
   "texto": "1 dormitorio a 8 cuadras de plaza San Martín, luminoso, placard, comedor, cocina, cochera opcional.",
   "contacto": "2954-469014",
   "primera_vez": "2026-11-19",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-26"
  },
  {
   "fuente": "La Arena",
@@ -203,7 +204,8 @@
   "texto": "2 dormitorios, comedor, balcón.",
   "contacto": "389371 / 15-543026 (9 a 13 h)",
   "primera_vez": "2026-11-02",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-23",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -216,7 +218,8 @@
   "texto": "1 dormitorio, dúplex, terraza.",
   "contacto": "428923 / 15-543026 (9 a 13 h)",
   "primera_vez": "2026-11-02",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-23",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -334,7 +337,8 @@
   "texto": "Depto ideal estudiante. El 20/12 sale como: Dueña, excelente ubicación, 25 de Mayo y San Martín, depto., cocina, baño, living, habitación",
   "contacto": "2954-550446",
   "primera_vez": "2026-11-19",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-23",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -439,7 +443,7 @@
   "texto": "1 dormitorio, cocina comedor, baño y balcón, con ascensor.",
   "contacto": "2954-326676",
   "primera_vez": "2026-11-07",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-26"
  },
  {
   "fuente": "La Arena",
@@ -491,7 +495,7 @@
   "texto": "1 dormitorio con placard, patio con parrilla. Pío XII casi Ameghino. $540.000 más servicios municipales.",
   "contacto": "2954 15474874",
   "primera_vez": "2026-11-13",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-26"
  },
  {
   "fuente": "La Arena",
@@ -530,7 +534,7 @@
   "texto": "Dúplex: living comedor, cocina, 2 dormitorios. $550.000.",
   "contacto": "2954-666030",
   "primera_vez": "2026-11-13",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-26"
  },
  {
   "fuente": "La Arena",
@@ -760,7 +764,7 @@
  {
   "fuente": "La Arena",
   "primera_vez": "2026-12-20",
-  "ultima_vez": "2026-12-23",
+  "ultima_vez": "2026-12-26",
   "anunciante": "Dueño",
   "tipo": "depto",
   "dorm": 1,
@@ -773,7 +777,7 @@
  {
   "fuente": "La Arena",
   "primera_vez": "2026-12-20",
-  "ultima_vez": "2026-12-23",
+  "ultima_vez": "2026-12-26",
   "anunciante": "GH Inmobiliaria",
   "tipo": "depto",
   "dorm": 1,
@@ -786,7 +790,7 @@
  {
   "fuente": "La Arena",
   "primera_vez": "2026-12-20",
-  "ultima_vez": "2026-12-23",
+  "ultima_vez": "2026-12-26",
   "anunciante": "GH Inmobiliaria",
   "tipo": "depto",
   "dorm": 1,
@@ -799,7 +803,7 @@
  {
   "fuente": "La Arena",
   "primera_vez": "2026-12-20",
-  "ultima_vez": "2026-12-23",
+  "ultima_vez": "2026-12-26",
   "anunciante": "Particular",
   "tipo": "depto",
   "dorm": 1,
@@ -812,7 +816,7 @@
  {
   "fuente": "La Arena",
   "primera_vez": "2026-12-22",
-  "ultima_vez": "2026-12-23",
+  "ultima_vez": "2026-12-26",
   "anunciante": "Particular",
   "tipo": "depto",
   "dorm": null,
@@ -833,6 +837,110 @@
   "contacto": "2954-15326676",
   "texto": "Sobre Churrinche, 3 dormitorios, 2 baños, garage para 2 autos. $900.000 + servicios",
   "primera_vez": "2026-12-23",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-26"
+ },
+ {
+  "fuente": "La Arena",
+  "primera_vez": "2026-12-26",
+  "ultima_vez": "2026-12-26",
+  "precio": 1000000,
+  "precio_nota": null,
+  "anunciante": "Particular",
+  "tipo": "casa",
+  "dorm": 3,
+  "direccion": "Barrio Inti Hué",
+  "texto": "3 dormitorios, 2 baños, living, comedor y cocina, ambientes amplios, parque de 720 m². Dos garantías.",
+  "contacto": "2954 573207"
+ },
+ {
+  "fuente": "La Arena",
+  "primera_vez": "2026-12-26",
+  "ultima_vez": "2026-12-26",
+  "precio": null,
+  "precio_nota": null,
+  "anunciante": "Particular",
+  "tipo": "casa",
+  "dorm": 2,
+  "direccion": "Mendoza al 400",
+  "texto": "A 6 cuadras del centro, 3 ambientes, dos habitaciones, una con altillo chico. Cocina, living comedor amplio, aire acondicionado, alarma. Solo WhatsApp.",
+  "contacto": "2954 479183"
+ },
+ {
+  "fuente": "La Arena",
+  "primera_vez": "2026-12-26",
+  "ultima_vez": "2026-12-26",
+  "precio": null,
+  "precio_nota": null,
+  "anunciante": "Alonso H.",
+  "tipo": "depto",
+  "dorm": 2,
+  "direccion": "Don Bosco 330",
+  "texto": "Céntrico, 2 dormitorios, 2 baños, amplio, luminoso, primera calidad.",
+  "contacto": "2954-314335"
+ },
+ {
+  "fuente": "La Arena",
+  "primera_vez": "2026-12-26",
+  "ultima_vez": "2026-12-26",
+  "precio": null,
+  "precio_nota": null,
+  "anunciante": "Dueño",
+  "tipo": "depto",
+  "dorm": 0,
+  "direccion": "Av. Belgrano Sur 367",
+  "texto": "Monoambiente, ideal para estudiantes.",
+  "contacto": "2954 550329 / 564463"
+ },
+ {
+  "fuente": "La Arena",
+  "primera_vez": "2026-12-26",
+  "ultima_vez": "2026-12-26",
+  "precio": 450000,
+  "precio_nota": null,
+  "anunciante": "GH Inmobiliaria",
+  "tipo": "depto",
+  "dorm": 0,
+  "direccion": "Sobre La Rioja",
+  "texto": "Monoambiente amplio.",
+  "contacto": "15474874 / 154436400"
+ },
+ {
+  "fuente": "La Arena",
+  "primera_vez": "2026-12-26",
+  "ultima_vez": "2026-12-26",
+  "precio": 450000,
+  "precio_nota": null,
+  "anunciante": "GH Inmobiliaria",
+  "tipo": "depto",
+  "dorm": 0,
+  "direccion": "Sobre Pico",
+  "texto": "Céntrico. Monoambiente con cocina y baño.",
+  "contacto": "15474874 / 1544364001"
+ },
+ {
+  "fuente": "La Arena",
+  "primera_vez": "2026-12-26",
+  "ultima_vez": "2026-12-26",
+  "precio": 500000,
+  "precio_nota": null,
+  "anunciante": "GH Inmobiliaria",
+  "tipo": "depto",
+  "dorm": 0,
+  "direccion": "Sobre Don Bosco",
+  "texto": "Monoambiente amplio.",
+  "contacto": "15474874 / 1544364001"
+ },
+ {
+  "fuente": "La Arena",
+  "primera_vez": "2026-12-26",
+  "ultima_vez": "2026-12-26",
+  "precio": null,
+  "precio_nota": null,
+  "anunciante": "Particular",
+  "tipo": "depto",
+  "dorm": 0,
+  "direccion": "Juan XXIII casi Ameghino",
+  "texto": "Monoambiente impecable, luminoso, amplio, cerca de la universidad, ideal estudiante. WhatsApp.",
+  "contacto": "2954-554083"
  }
 ]

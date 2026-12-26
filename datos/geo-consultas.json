@@ -1882,5 +1882,32 @@
  },
  "hist-marusich-8": {
   "a": "Mariano Rosas 180"
+ },
+ "la64": {
+  "p": "Inti Hué"
+ },
+ "la65": {
+  "a": "Mendoza 400"
+ },
+ "la66": {
+  "a": "Don Bosco 330"
+ },
+ "la67": {
+  "a": "Avenida Belgrano Sur 367"
+ },
+ "la68": {
+  "a": "La Rioja"
+ },
+ "la69": {
+  "a": "General Pico"
+ },
+ "la70": {
+  "a": "Don Bosco"
+ },
+ "la71": {
+  "x": [
+   "Juan XXIII",
+   "Ameghino"
+  ]
  }
 }

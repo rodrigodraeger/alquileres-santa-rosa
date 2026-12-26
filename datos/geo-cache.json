@@ -3049,5 +3049,54 @@
   "tipo": "place",
   "nombre": "1000, Luis Pasteur, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
   "precision": "exacta"
+ },
+ "{\"p\":\"Inti Hué\"}": {
+  "lat": -36.6436645,
+  "lon": -64.3185655,
+  "tipo": "suburb",
+  "nombre": "Inti Hue, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "barrio"
+ },
+ "{\"a\":\"Mendoza 400\"}": {
+  "lat": -36.6113584,
+  "lon": -64.2870675,
+  "tipo": "place",
+  "nombre": "400, Mendoza, Tomás Mason Sur, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Avenida Belgrano Sur 367\"}": {
+  "lat": -36.6239978,
+  "lon": -64.2756353,
+  "tipo": "place",
+  "nombre": "367, Avenida Belgrano Sur, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"La Rioja\"}": {
+  "lat": -36.6041244,
+  "lon": -64.291064,
+  "tipo": "residential",
+  "nombre": "La Rioja, Tomás Mason Norte, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"General Pico\"}": {
+  "lat": -36.6193268,
+  "lon": -64.2937669,
+  "tipo": "tertiary",
+  "nombre": "General Pico, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Don Bosco\"}": {
+  "lat": -36.6241089,
+  "lon": -64.2989798,
+  "tipo": "residential",
+  "nombre": "Don Bosco, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"x\":[\"Juan XXIII\",\"Ameghino\"]}": {
+  "lat": -36.629922,
+  "lon": -64.2933706,
+  "tipo": "esquina",
+  "nombre": "Juan XXIII y Ameghino",
+  "precision": "esquina"
  }
 }
