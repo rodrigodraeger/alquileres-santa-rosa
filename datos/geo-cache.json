@@ -3238,5 +3238,26 @@
   "tipo": "esquina",
   "nombre": "Garay Vivas y Tierno",
   "precision": "esquina"
+ },
+ "{\"a\":\"Loro Barranquero 520, Toay\"}": {
+  "lat": -36.6400275,
+  "lon": -64.3416007,
+  "tipo": "living_street",
+  "nombre": "Loro Barranquero, Toay, Municipio de Toay, Departamento Toay, La Pampa, L6302, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Lordi 1454\"}": {
+  "lat": -36.638505479002106,
+  "lon": -64.29166611967388,
+  "tipo": "altura",
+  "nombre": "victor lordi 1454",
+  "precision": "altura"
+ },
+ "{\"a\":\"Don Bosco 223\"}": {
+  "lat": -36.6242049,
+  "lon": -64.2941862,
+  "tipo": "place",
+  "nombre": "223, Don Bosco, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
  }
 }
