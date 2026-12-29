@@ -23,7 +23,7 @@
   "texto": "Comedor, dormitorio, patio con parrilla. Persona sola o estudiante. Otro con muebles y electrodomésticos a $620.000.",
   "contacto": "2954-618008",
   "primera_vez": "2026-11-29",
-  "ultima_vez": "2026-12-26",
+  "ultima_vez": "2026-12-28",
   "precio_nota": "+ municipales"
  },
  {
@@ -90,7 +90,8 @@
   "texto": "Dormitorio, cocina y baño, para persona sola o pareja sola, sin mascotas.",
   "contacto": "2954 325566",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-26"
+  "ultima_vez": "2026-12-26",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -102,7 +103,7 @@
   "texto": "1 dormitorio con placard, living comedor, cocina, lavadero, patio. Sin mascotas, máximo 2 adultos.",
   "contacto": "2954-575477",
   "primera_vez": "2026-11-29",
-  "ultima_vez": "2026-12-26"
+  "ultima_vez": "2026-12-28"
  },
  {
   "fuente": "La Arena",
@@ -114,7 +115,8 @@
   "texto": "1 dormitorio, cocina-comedor, aire acondicionado, terraza, sin mascotas.",
   "contacto": "2954-529495",
   "primera_vez": "2026-11-02",
-  "ultima_vez": "2026-12-26"
+  "ultima_vez": "2026-12-26",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -126,7 +128,7 @@
   "texto": "A estudiantes: 2 ambientes, baño, cocina y patio. El 20/12 sale como: departamento céntrico para estudiantes, 1 dormitorio, living comedor, cocina, baño y patio, Cel. 2954 623499",
   "contacto": "2954-723499",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-26"
+  "ultima_vez": "2026-12-28"
  },
  {
   "fuente": "La Arena",
@@ -191,7 +193,7 @@
   "texto": "1 dormitorio a 8 cuadras de plaza San Martín, luminoso, placard, comedor, cocina, cochera opcional.",
   "contacto": "2954-469014",
   "primera_vez": "2026-11-19",
-  "ultima_vez": "2026-12-26"
+  "ultima_vez": "2026-12-28"
  },
  {
   "fuente": "La Arena",
@@ -443,7 +445,8 @@
   "texto": "1 dormitorio, cocina comedor, baño y balcón, con ascensor.",
   "contacto": "2954-326676",
   "primera_vez": "2026-11-07",
-  "ultima_vez": "2026-12-26"
+  "ultima_vez": "2026-12-26",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -495,7 +498,8 @@
   "texto": "1 dormitorio con placard, patio con parrilla. Pío XII casi Ameghino. $540.000 más servicios municipales.",
   "contacto": "2954 15474874",
   "primera_vez": "2026-11-13",
-  "ultima_vez": "2026-12-26"
+  "ultima_vez": "2026-12-26",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -534,7 +538,8 @@
   "texto": "Dúplex: living comedor, cocina, 2 dormitorios. $550.000.",
   "contacto": "2954-666030",
   "primera_vez": "2026-11-13",
-  "ultima_vez": "2026-12-26"
+  "ultima_vez": "2026-12-26",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -764,7 +769,7 @@
  {
   "fuente": "La Arena",
   "primera_vez": "2026-12-20",
-  "ultima_vez": "2026-12-26",
+  "ultima_vez": "2026-12-28",
   "anunciante": "Dueño",
   "tipo": "depto",
   "dorm": 1,
@@ -785,7 +790,8 @@
   "precio_nota": null,
   "direccion": "Sobre Ameghino",
   "texto": "1 dormitorio, baño, cocina-comedor",
-  "contacto": "15474874 / 154436400"
+  "contacto": "15474874 / 154436400",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -798,7 +804,8 @@
   "precio_nota": null,
   "direccion": "Emilio Zola y José Ingenieros",
   "texto": "Departamento interno, 1 dormitorio, baño, cocina-comedor, patio y entrada para auto",
-  "contacto": "2954 15474874"
+  "contacto": "2954 15474874",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -811,7 +818,8 @@
   "precio_nota": "+ expensas + impuestos municipales",
   "direccion": "Microcentro",
   "texto": "Cocina, comedor, baño, dormitorio con placard y balcón a la calle",
-  "contacto": "2954 600670"
+  "contacto": "2954 600670",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -824,7 +832,8 @@
   "precio_nota": null,
   "direccion": "Victoria 445, planta baja, dpto A",
   "texto": "Comedor cocina, baño y patio, para estudiante o persona sola, a pasos de la terminal. El aviso no aclara los dormitorios.",
-  "contacto": "2954-596386"
+  "contacto": "2954-596386",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -837,12 +846,13 @@
   "contacto": "2954-15326676",
   "texto": "Sobre Churrinche, 3 dormitorios, 2 baños, garage para 2 autos. $900.000 + servicios",
   "primera_vez": "2026-12-23",
-  "ultima_vez": "2026-12-26"
+  "ultima_vez": "2026-12-26",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
   "primera_vez": "2026-12-26",
-  "ultima_vez": "2026-12-26",
+  "ultima_vez": "2026-12-28",
   "precio": 1000000,
   "precio_nota": null,
   "anunciante": "Particular",
@@ -855,7 +865,7 @@
  {
   "fuente": "La Arena",
   "primera_vez": "2026-12-26",
-  "ultima_vez": "2026-12-26",
+  "ultima_vez": "2026-12-28",
   "precio": null,
   "precio_nota": null,
   "anunciante": "Particular",
@@ -868,7 +878,7 @@
  {
   "fuente": "La Arena",
   "primera_vez": "2026-12-26",
-  "ultima_vez": "2026-12-26",
+  "ultima_vez": "2026-12-28",
   "precio": null,
   "precio_nota": null,
   "anunciante": "Alonso H.",
@@ -881,7 +891,7 @@
  {
   "fuente": "La Arena",
   "primera_vez": "2026-12-26",
-  "ultima_vez": "2026-12-26",
+  "ultima_vez": "2026-12-28",
   "precio": null,
   "precio_nota": null,
   "anunciante": "Dueño",
@@ -902,7 +912,8 @@
   "dorm": 0,
   "direccion": "Sobre La Rioja",
   "texto": "Monoambiente amplio.",
-  "contacto": "15474874 / 154436400"
+  "contacto": "15474874 / 154436400",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -915,7 +926,8 @@
   "dorm": 0,
   "direccion": "Sobre Pico",
   "texto": "Céntrico. Monoambiente con cocina y baño.",
-  "contacto": "15474874 / 1544364001"
+  "contacto": "15474874 / 1544364001",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -928,12 +940,13 @@
   "dorm": 0,
   "direccion": "Sobre Don Bosco",
   "texto": "Monoambiente amplio.",
-  "contacto": "15474874 / 1544364001"
+  "contacto": "15474874 / 1544364001",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
   "primera_vez": "2026-12-26",
-  "ultima_vez": "2026-12-26",
+  "ultima_vez": "2026-12-28",
   "precio": null,
   "precio_nota": null,
   "anunciante": "Particular",

@@ -3182,5 +3182,61 @@
   "tipo": "esquina",
   "nombre": "Perú y Uruguay",
   "precision": "esquina"
+ },
+ "{\"a\":\"Ríos Pampeanos 1180\"}": {
+  "lat": -36.5991654,
+  "lon": -64.2671671,
+  "tipo": "place",
+  "nombre": "1180, Ríos Pampeanos, Villa Ermelinda, Chadileuvú, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Avenida San Martín\",\"25 de Mayo\"]}": {
+  "lat": -36.620892,
+  "lon": -64.2885815,
+  "tipo": "esquina",
+  "nombre": "Avenida San Martín y 25 de Mayo",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Avenida San Martín 342\"}": {
+  "lat": -36.6210487,
+  "lon": -64.2867721,
+  "tipo": "place",
+  "nombre": "342, Avenida San Martín, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Victoria\",\"Pueyrredón\"]}": {
+  "lat": -36.6167086,
+  "lon": -64.2773689,
+  "tipo": "esquina",
+  "nombre": "Victoria y Pueyrredón",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Santa Cruz 83\"}": {
+  "lat": -36.6083138,
+  "lon": -64.2830118,
+  "tipo": "place",
+  "nombre": "83, Santa Cruz, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Avenida Spinetto 1155\"}": {
+  "lat": -36.60499448641934,
+  "lon": -64.28100901669494,
+  "tipo": "altura",
+  "nombre": "avenida agustin spinetto 1155",
+  "precision": "altura"
+ },
+ "{\"a\":\"Avenida Perón 1900\"}": {
+  "lat": -36.6307892,
+  "lon": -64.3108974,
+  "tipo": "place",
+  "nombre": "1900, Avenida Juan Domingo Perón, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Garay Vivas\",\"Tierno\"]}": {
+  "lat": -36.6367686,
+  "lon": -64.2804169,
+  "tipo": "esquina",
+  "nombre": "Garay Vivas y Tierno",
+  "precision": "esquina"
  }
 }
