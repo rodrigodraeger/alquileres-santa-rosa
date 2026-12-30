@@ -1548,7 +1548,7 @@
   "a": "Sfondrini"
  },
  "web-boulenaz-santillan": {
-  "p": "Villa Santillán, Santa Rosa"
+  "a": "Lope de Vega 911"
  },
  "DhAqr8MDbDr": {
   "x": [
@@ -2029,5 +2029,56 @@
  },
  "dest-reale-donbosco223": {
   "a": "Don Bosco 223"
+ },
+ "DhihcO4FtCA": {
+  "a": "Rivadavia 438"
+ },
+ "Dhhw49kIINW": {
+  "a": "Salvador Pérez 157"
+ },
+ "DhiSL-8oHXW": {
+  "x": [
+   "Neuquén",
+   "Joaquín Ferro"
+  ]
+ },
+ "DhiQOdooPHp": {
+  "x": [
+   "Fiorucci",
+   "Allan Kardec"
+  ]
+ },
+ "DhiNN3wj7ja": {
+  "a": "La Chilladora"
+ },
+ "DhiJFjCoANE": {
+  "x": [
+   "25 de Mayo",
+   "Mansilla"
+  ]
+ },
+ "DhiRUidIM-1": {
+  "a": "Pestalozzi 1235"
+ },
+ "DhiZ0JqIOEv": {
+  "p": "Plan Vial, Santa Rosa"
+ },
+ "hist-vision-antartida": {
+  "x": [
+   "Antártida Argentina",
+   "Tito Fuertes"
+  ]
+ },
+ "hist-ferrari-argvalle1": {
+  "a": "Argentino Valle 136"
+ },
+ "la72": {
+  "a": "Estrada"
+ },
+ "la73": {
+  "a": "Escalante"
+ },
+ "mp2729362307516826": {
+  "a": "Pilcomayo 415"
  }
 }

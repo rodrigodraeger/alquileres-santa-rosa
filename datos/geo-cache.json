@@ -3259,5 +3259,89 @@
   "tipo": "place",
   "nombre": "223, Don Bosco, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
   "precision": "exacta"
+ },
+ "{\"a\":\"Lope de Vega 911\"}": {
+  "lat": -36.632465,
+  "lon": -64.2906954,
+  "tipo": "place",
+  "nombre": "911, Lope de Vega, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Rivadavia 438\"}": {
+  "lat": -36.6209866,
+  "lon": -64.2872954,
+  "tipo": "altura",
+  "nombre": "rivadavia 438",
+  "precision": "altura"
+ },
+ "{\"a\":\"Salvador Pérez 157\"}": {
+  "lat": -36.6111877,
+  "lon": -64.2791072,
+  "tipo": "place",
+  "nombre": "157, Salvador Pérez, Villa Alonso Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Neuquén\",\"Joaquín Ferro\"]}": {
+  "lat": -36.6103834,
+  "lon": -64.2885234,
+  "tipo": "esquina",
+  "nombre": "Neuquén y Joaquín Ferro",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Fiorucci\",\"Allan Kardec\"]}": {
+  "lat": -36.635812,
+  "lon": -64.2792287,
+  "tipo": "esquina",
+  "nombre": "Fiorucci y Allan Kardec",
+  "precision": "esquina"
+ },
+ "{\"a\":\"La Chilladora\"}": {
+  "lat": -36.6310665,
+  "lon": -64.3057897,
+  "tipo": "residential",
+  "nombre": "La Chilladora, Butaló II, Butaló, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"x\":[\"25 de Mayo\",\"Mansilla\"]}": {
+  "lat": -36.6177581,
+  "lon": -64.2885666,
+  "tipo": "esquina",
+  "nombre": "25 de Mayo y Mansilla",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Pestalozzi 1235\"}": {
+  "lat": -36.6371047,
+  "lon": -64.2907606,
+  "tipo": "place",
+  "nombre": "1235, José Pestalozzi, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Antártida Argentina\",\"Tito Fuertes\"]}": {
+  "lat": -36.5861584,
+  "lon": -64.2963947,
+  "tipo": "esquina",
+  "nombre": "Antártida Argentina y Tito Fuertes",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Estrada\"}": {
+  "lat": -36.6005129,
+  "lon": -64.2858736,
+  "tipo": "residential",
+  "nombre": "Estrada, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Escalante\"}": {
+  "lat": -36.623073,
+  "lon": -64.2996337,
+  "tipo": "residential",
+  "nombre": "Escalante, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Pilcomayo 415\"}": {
+  "lat": -36.6000701,
+  "lon": -64.3023402,
+  "tipo": "tertiary",
+  "nombre": "Pilcomayo, Gobernador Ananía, San Cayetano, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
  }
 }

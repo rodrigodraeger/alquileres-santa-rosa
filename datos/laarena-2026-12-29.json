@@ -23,7 +23,7 @@
   "texto": "Comedor, dormitorio, patio con parrilla. Persona sola o estudiante. Otro con muebles y electrodomésticos a $620.000.",
   "contacto": "2954-618008",
   "primera_vez": "2026-11-29",
-  "ultima_vez": "2026-12-28",
+  "ultima_vez": "2026-12-29",
   "precio_nota": "+ municipales"
  },
  {
@@ -63,8 +63,7 @@
   "texto": "Departamento céntrico, 1 dormitorio, planta alta, 45 m². Sin depósito.",
   "contacto": "2954-581865",
   "primera_vez": "2026-11-07",
-  "ultima_vez": "2026-12-23",
-  "estado": "sospecha"
+  "ultima_vez": "2026-12-29"
  },
  {
   "fuente": "La Arena",
@@ -103,7 +102,7 @@
   "texto": "1 dormitorio con placard, living comedor, cocina, lavadero, patio. Sin mascotas, máximo 2 adultos.",
   "contacto": "2954-575477",
   "primera_vez": "2026-11-29",
-  "ultima_vez": "2026-12-28"
+  "ultima_vez": "2026-12-29"
  },
  {
   "fuente": "La Arena",
@@ -112,11 +111,10 @@
   "dorm": 1,
   "precio": null,
   "direccion": "Av. Luro 1600",
-  "texto": "1 dormitorio, cocina-comedor, aire acondicionado, terraza, sin mascotas.",
+  "texto": "1 dormitorio, cocina-comedor, aire acondicionado, terraza, sin mascotas. El 29/12 sale como planta baja, contrafrente.",
   "contacto": "2954-529495",
   "primera_vez": "2026-11-02",
-  "ultima_vez": "2026-12-26",
-  "estado": "sospecha"
+  "ultima_vez": "2026-12-29"
  },
  {
   "fuente": "La Arena",
@@ -128,7 +126,7 @@
   "texto": "A estudiantes: 2 ambientes, baño, cocina y patio. El 20/12 sale como: departamento céntrico para estudiantes, 1 dormitorio, living comedor, cocina, baño y patio, Cel. 2954 623499",
   "contacto": "2954-723499",
   "primera_vez": "2026-12-03",
-  "ultima_vez": "2026-12-28"
+  "ultima_vez": "2026-12-29"
  },
  {
   "fuente": "La Arena",
@@ -193,7 +191,8 @@
   "texto": "1 dormitorio a 8 cuadras de plaza San Martín, luminoso, placard, comedor, cocina, cochera opcional.",
   "contacto": "2954-469014",
   "primera_vez": "2026-11-19",
-  "ultima_vez": "2026-12-28"
+  "ultima_vez": "2026-12-28",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -769,7 +768,7 @@
  {
   "fuente": "La Arena",
   "primera_vez": "2026-12-20",
-  "ultima_vez": "2026-12-28",
+  "ultima_vez": "2026-12-29",
   "anunciante": "Dueño",
   "tipo": "depto",
   "dorm": 1,
@@ -852,7 +851,7 @@
  {
   "fuente": "La Arena",
   "primera_vez": "2026-12-26",
-  "ultima_vez": "2026-12-28",
+  "ultima_vez": "2026-12-29",
   "precio": 1000000,
   "precio_nota": null,
   "anunciante": "Particular",
@@ -865,7 +864,7 @@
  {
   "fuente": "La Arena",
   "primera_vez": "2026-12-26",
-  "ultima_vez": "2026-12-28",
+  "ultima_vez": "2026-12-29",
   "precio": null,
   "precio_nota": null,
   "anunciante": "Particular",
@@ -886,7 +885,8 @@
   "dorm": 2,
   "direccion": "Don Bosco 330",
   "texto": "Céntrico, 2 dormitorios, 2 baños, amplio, luminoso, primera calidad.",
-  "contacto": "2954-314335"
+  "contacto": "2954-314335",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -899,7 +899,8 @@
   "dorm": 0,
   "direccion": "Av. Belgrano Sur 367",
   "texto": "Monoambiente, ideal para estudiantes.",
-  "contacto": "2954 550329 / 564463"
+  "contacto": "2954 550329 / 564463",
+  "estado": "sospecha"
  },
  {
   "fuente": "La Arena",
@@ -954,6 +955,33 @@
   "dorm": 0,
   "direccion": "Juan XXIII casi Ameghino",
   "texto": "Monoambiente impecable, luminoso, amplio, cerca de la universidad, ideal estudiante. WhatsApp.",
-  "contacto": "2954-554083"
+  "contacto": "2954-554083",
+  "estado": "sospecha"
+ },
+ {
+  "fuente": "La Arena",
+  "primera_vez": "2026-12-29",
+  "ultima_vez": "2026-12-29",
+  "precio_nota": "+ impuestos",
+  "anunciante": "Inmobiliaria Patagonia",
+  "contacto": "2954-813304 / 399864",
+  "tipo": "casa",
+  "dorm": 3,
+  "precio": 650000,
+  "direccion": "Sobre Estrada",
+  "texto": "Casa, 3 habitaciones, con patio."
+ },
+ {
+  "fuente": "La Arena",
+  "primera_vez": "2026-12-29",
+  "ultima_vez": "2026-12-29",
+  "precio_nota": "+ impuestos",
+  "anunciante": "Inmobiliaria Patagonia",
+  "contacto": "2954-813304 / 399864",
+  "tipo": "depto",
+  "dorm": 1,
+  "precio": 500000,
+  "direccion": "Sobre Escalante",
+  "texto": "Departamento, 1 dormitorio."
  }
 ]
