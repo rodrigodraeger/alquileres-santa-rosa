@@ -3343,5 +3343,47 @@
   "tipo": "tertiary",
   "nombre": "Pilcomayo, Gobernador Ananía, San Cayetano, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
   "precision": "calle"
+ },
+ "{\"a\":\"Raúl B. Díaz 2800\"}": {
+  "lat": -36.58834803003452,
+  "lon": -64.2896666492545,
+  "tipo": "altura",
+  "nombre": "raul b. diaz 2800",
+  "precision": "altura"
+ },
+ "{\"a\":\"Emilio Zola 1426\"}": {
+  "lat": -36.6390148,
+  "lon": -64.2915608,
+  "tipo": "place",
+  "nombre": "1426, Emilio Zola, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Realicó 2095\"}": {
+  "lat": -36.6343189,
+  "lon": -64.3100791,
+  "tipo": "place",
+  "nombre": "2095, Realicó, Villaparque, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Luther King\",\"Congreso\"]}": {
+  "lat": -36.6293335,
+  "lon": -64.274431,
+  "tipo": "esquina",
+  "nombre": "Luther King y Congreso",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Avenida San Martín Oeste 772\"}": {
+  "lat": -36.62090097552657,
+  "lon": -64.30138886781582,
+  "tipo": "altura",
+  "nombre": "avenida san martin oeste 772",
+  "precision": "altura"
+ },
+ "{\"a\":\"Caseros 1174\"}": {
+  "lat": -36.6074355,
+  "lon": -64.2970848,
+  "tipo": "place",
+  "nombre": "1174, Caseros, Zona Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
  }
 }

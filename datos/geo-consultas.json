@@ -1887,24 +1887,21 @@
   "p": "Inti Hué"
  },
  "la65": {
-  "a": "Mendoza 400"
- },
- "la66": {
   "a": "Don Bosco 330"
  },
- "la67": {
+ "la66": {
   "a": "Avenida Belgrano Sur 367"
  },
- "la68": {
+ "la67": {
   "a": "La Rioja"
  },
- "la69": {
+ "la68": {
   "a": "General Pico"
  },
- "la70": {
+ "la69": {
   "a": "Don Bosco"
  },
- "la71": {
+ "la70": {
   "x": [
    "Juan XXIII",
    "Ameghino"
@@ -2072,13 +2069,49 @@
  "hist-ferrari-argvalle1": {
   "a": "Argentino Valle 136"
  },
- "la72": {
+ "la71": {
   "a": "Estrada"
  },
- "la73": {
+ "la72": {
   "a": "Escalante"
  },
  "mp2729362307516826": {
   "a": "Pilcomayo 415"
+ },
+ "la73": {
+  "a": "Raúl B. Díaz 2800"
+ },
+ "Dhkzoaamqzy": {
+  "a": "Salvador Pérez 157"
+ },
+ "DhlSN2ln-Ic": {
+  "x": [
+   "Fiorucci",
+   "Allan Kardec"
+  ]
+ },
+ "DhlGCdDGr32": {
+  "a": "Emilio Zola 1426"
+ },
+ "DhkuLdmGpxB": {
+  "a": "Realicó 2095"
+ },
+ "DhjTKULFsA0": {
+  "x": [
+   "Luther King",
+   "Congreso"
+  ]
+ },
+ "hist-fernandez-sanmartin772": {
+  "a": "Avenida San Martín Oeste 772"
+ },
+ "web-moranvillabr-9": {
+  "a": "Pío XII 759"
+ },
+ "mp1582644970341575": {
+  "a": "Caseros 1174"
+ },
+ "mp1314833474428326": {
+  "a": "Chaco 1042"
  }
 }
