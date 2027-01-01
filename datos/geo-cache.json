@@ -3385,5 +3385,12 @@
   "tipo": "place",
   "nombre": "1174, Caseros, Zona Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
   "precision": "exacta"
+ },
+ "{\"a\":\"González 566\"}": {
+  "lat": -36.611563,
+  "lon": -64.2773896,
+  "tipo": "place",
+  "nombre": "566, Gobernador González, Villa Alonso Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
  }
 }

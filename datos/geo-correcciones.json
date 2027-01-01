@@ -34,5 +34,6 @@
  "DeM_yZ4mOLL": {"lat":-36.6803817,"lon":-64.3811922,"precision":"altura","nota":"Independencia entre Belgrano y Moreno, Toay"},
  "DgvZ20FmNlD": {"lat":-36.6773347,"lon":-64.3773786,"precision":"altura","nota":"Independencia entre Mitre y Sarmiento, Toay"},
  "web-mas-245044": {"lat":-36.6405385,"lon":-64.2775379,"precision":"altura","nota":"Sergio López entre Márquez y Schmidt"},
- "DhD9Ax4AGWj": {"lat":-36.6102323,"lon":-64.2810597,"precision":"esquina","nota":"Marcos Molas y Av. Spinetto"}
+ "DhD9Ax4AGWj": {"lat":-36.6102323,"lon":-64.2810597,"precision":"esquina","nota":"Marcos Molas y Av. Spinetto"},
+ "Df9qYRxlceG": {"lat":-36.62267,"lon":-64.29644,"precision":"altura","nota":"Joaquín V. González 566: el geocodificador devuelve Gobernador González; interpolado entre el 490 y el 649"}
 }
